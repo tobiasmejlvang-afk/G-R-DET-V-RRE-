@@ -78,8 +78,12 @@ function link(key){
  const [url,label,glyph]=toolLinks[key];
  return '<a class="tool-link" data-link="'+key+'" href="'+url+'">'+icon(glyph)+label+'</a>';
 }
+function installLink(){
+ if(GDVapi.isStandalone || !/^https?:$/.test(globalThis.location?.protocol))return '';
+ return '<a data-install class="tool-link" href="Installer.html">'+icon('hent')+'Installér spillet</a>';
+}
 function hero(){
- return '<section class="stage"><div class="hero"><span class="pill label">MED BJARNE BRANDVARM</span>'+picture('logo','Gør det værre!')+'<h2>Dårlige forklaringer.<br>Endnu dårligere selskab.</h2>'+btn('setup','Start et spil','btn','frem')+'</div><div class="poster"><div class="star"></div>'+picture('bjarne','Bjarne Brandvarm trykker på kortbunken')+'</div></section><div class="hosts">'+hosts.map(h=>btn('about:'+h,face(h)+'<span><b>'+themes[h].host+'</b><small>'+modes[h]+'</small></span>','preview','frem','data-host="'+h+'"')).join('')+'</div>'+
+ return '<section class="stage"><div class="hero"><span class="pill label">MED BJARNE BRANDVARM</span>'+picture('logo','Gør det værre!')+'<h2>Dårlige forklaringer.<br>Endnu dårligere selskab.</h2>'+btn('setup','Start et spil','btn','frem')+installLink()+'</div><div class="poster"><div class="star"></div>'+picture('bjarne','Bjarne Brandvarm trykker på kortbunken')+'</div></section><div class="hosts">'+hosts.map(h=>btn('about:'+h,face(h)+'<span><b>'+themes[h].host+'</b><small>'+modes[h]+'</small></span>','preview','frem','data-host="'+h+'"')).join('')+'</div>'+
   (GDVapi.isStandalone?'':'<div class="tools">'+link('gallery')+link('editor')+link('print')+'</div>');
 }
 function active(){

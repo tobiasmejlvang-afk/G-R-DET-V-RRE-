@@ -6,6 +6,7 @@
 <title>GØR DET VÆRRE! · Bjarne Brandvarm og venner</title>
 <meta name="application-version" content="1.1.1">
 <meta name="theme-color" content="#160919">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><script defer src="./install.js"></script>
 <link rel="icon" href="01-Logo/Bjarne-64.png">
 <link rel="stylesheet" href="10-Designsystem/temaer.css">
 <style>
@@ -103,6 +104,11 @@ body{--ink:var(--background);--yellow:var(--action);--cream:var(--text);--pink:v
 .header a,.asset-links a,.taglinks a,.library footer a,.case a{min-height:48px;min-width:48px}
 @media(max-width:700px){.hero .tagline{isolation:isolate;position:relative;text-shadow:0 2px 6px #160514,0 0 12px #160514}.hero .tagline::before{content:"";position:absolute;inset:-1.25rem -.6rem;z-index:-1;background:radial-gradient(ellipse,#180914e8 0%,#18091499 45%,transparent 73%)}.hero .tagline span{color:#ffb6cf}}
 }
+
+[data-install]{display:inline-flex;align-items:center;gap:8px;min-height:48px;margin-top:12px;font-weight:bold;color:var(--yellow);text-decoration:none}
+[data-install] svg{width:21px;height:21px}
+.gdv-installed [data-install],.gdv-file [data-install]{display:none}
+@media(display-mode:standalone){[data-install]{display:none}}
 </style></head>
 <body>
 <svg style="position:absolute;width:0;height:0" aria-hidden="true"><symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12H21M13 4L21 12L13 20" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
@@ -135,6 +141,7 @@ body{--ink:var(--background);--yellow:var(--action);--cream:var(--text);--pink:v
 <a class="play" href="Spil.html"><svg viewBox="0 0 20 24" fill="currentColor" aria-hidden="true"><path d="M2 1Q0 0 0 3V21Q0 24 3 22L19 13Q21 12 19 10Z"/></svg>Spil nu</a>
 <a class="minor" href="05-Grafik/Rekvisitter.html#par">Træk to ting <svg aria-hidden="true"><use href="#arrow"/></svg></a>
 </div>
+<a data-install href="Installer.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Installér spillet</a>
 </div>
 <figure class="hero-link"><img src="02-Figurer/bjarne.png" width="1199" height="1312" alt="Bjarne Brandvarm med guldtand og fingeren på den glødende kortbunke"><span class="age">18+</span></figure>
 </div>

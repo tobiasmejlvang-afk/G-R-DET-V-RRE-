@@ -1,5 +1,10 @@
 # GØR DET VÆRRE! · 1.1.1
 
+## Installation på telefon og tablet
+
+- Webappen har sin egen installationsside, appikoner og en startadresse, der åbner spillet direkte.
+- De 144 kort, spillets grafik og lyde kan bruges uden net efter første vellykkede indlæsning. Browseren gemmer fortsat runderne lokalt.
+
 ## Webrettelse efter udgivelsen af 1.1.1
 
 - Rekvisitkassen og Kortværkstedet viser nu de 200 motiver direkte fra siden. Det forebygger manglende billeder, når mange motiver skal vises samtidig.

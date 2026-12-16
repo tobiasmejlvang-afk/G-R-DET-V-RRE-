@@ -6,6 +6,12 @@ For 3–8 voksne på én skærm. I kan spille med eller uden alkohol. Et pas kos
 
 [Spil nu](https://tobiasmejlvang-afk.github.io/G-R-DET-V-RRE-/Spil.html) · [Forside og værktøjer](https://tobiasmejlvang-afk.github.io/G-R-DET-V-RRE-/) · [Hent 1.1.1](https://github.com/tobiasmejlvang-afk/G-R-DET-V-RRE-/releases/tag/v1.1.1)
 
+## Installér på Android
+
+Åbn [installationssiden](https://tobiasmejlvang-afk.github.io/G-R-DET-V-RRE-/Installer.html) i en almindelig Chrome-fane. Vælg **⋮ → Installer og opret genvej → Installer**. Når siden viser **Klar til at spille offline**, kan du spille alle 144 kort uden net. Print og værktøjer kræver net ved brug af webappen.
+
+Åbn i den samme browser og profil for at fortsætte et gemt spil. Behold webstedsdata. ZIP-filen og den separate HTML-fil er til manuel brug og kan ikke installeres som en Android-app.
+
 ## Kort til højtlæsning
 
 Alle kort i denne tekstudgave er omskrevet. Spil direkte i [Spil.html](Spil.html) eller åbn [forsiden](Start.html). Kortsamlingen har samme kortnumre, rekvisitter og svarplaceringer som i 1.1.0.

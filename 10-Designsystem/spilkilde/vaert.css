@@ -83,3 +83,9 @@ nav .age{min-width:0}
 @keyframes ring{0%{filter:drop-shadow(6px 0 10px var(--accent));transform:rotate(-1.5deg)}42%{filter:drop-shadow(-5px 0 12px var(--edge));transform:rotate(1deg)}100%{transform:none;filter:none}}
 body[data-motion=off] *,body[data-motion=off] *::before,body[data-motion=off] *::after{transition:none!important;animation:none!important}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.hero [data-install]{color:var(--text);min-height:44px;min-width:min(278px,100%);font-size:1rem}
+.hero [data-install] svg{color:var(--action);width:20px;height:20px}
+.gdv-installed [data-install]{display:none}
+@media(display-mode:standalone){.hero [data-install]{display:none}}
+@media(max-width:760px){.hero [data-install]{margin-top:7px}}

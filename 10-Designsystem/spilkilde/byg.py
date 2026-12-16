@@ -1,6 +1,6 @@
 """Pak spillet som én offline HTML-fil med Python 3.10+."""
 from pathlib import Path
-import argparse, base64, json, re
+import argparse, base64, hashlib, json, re
 here=Path(__file__).resolve().parent
 base=here.parents[1]
 def uri(path):
@@ -70,7 +70,18 @@ const data='''+js(data)+';\n'+(here/'spil.js').read_text(encoding='utf-8')+'</sc
 out=out.replace('</style>',extra_css+'</style>',1).replace('<script>\nconst data=','<script>'+rules+'</script>\n<script>\nconst data=',1)
 out=out.replace('<title>Gør det værre!','<meta name="application-version" content="1.1.1"><title>GØR DET VÆRRE!')
 if 'window.GDV' not in out and 'root.GDV' not in out:raise RuntimeError('Fælles validering mangler')
-(base/'Spil.html').write_text(out,encoding='utf-8')
+# Den selvstændige HTML-fil skal stadig fungere uden eksterne filer.
+install_head='<link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><script defer src="./install.js"></script>'
+(base/'Spil.html').write_text(out.replace('<title>',install_head+'<title>',1),encoding='utf-8')
+# Skift kun offlinebibliotek ved ændringer af de filer, appen gemmer.
+worker=base/'sw.js'
+code=worker.read_text(encoding='utf-8')
+paths=re.search(r'const resources = \[(.*?)\]\.map',code,re.S)[1]
+digest=hashlib.sha256()
+for path in re.findall(r"'([^']+)'",paths):
+    digest.update((base/path).read_bytes())
+code=re.sub(r"const cacheName = prefix \+ '[^']+';", "const cacheName = prefix + '"+digest.hexdigest()[:16]+"';", code)
+worker.write_text(code, encoding='utf-8', newline='\n')
 if args.portable:
     if args.portable.resolve() == (base/'Spil.html').resolve():raise ValueError('Vælg en separat fil')
     args.portable.write_text(out.replace('isStandalone:false','isStandalone:true',1), encoding='utf-8')
