@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GØR DET VÆRRE! · Bjarne Brandvarm og venner</title>
-<meta name="application-version" content="1.1.0">
+<meta name="application-version" content="1.1.1">
 <meta name="theme-color" content="#160919">
 <link rel="icon" href="01-Logo/Bjarne-64.png">
 <link rel="stylesheet" href="10-Designsystem/temaer.css">
@@ -98,7 +98,7 @@ body{--ink:var(--background);--yellow:var(--action);--cream:var(--text);--pink:v
 @media(max-width:700px){.paper-grid{grid-template-columns:1fr}.header nav a:first-child{display:none!important}.hero .meta{flex-wrap:wrap;justify-content:center;letter-spacing:.045em;gap:9px}.paper .intro{font-size:1rem}.paper .oblique{max-width:100%}.wrap .case>img{object-fit:contain}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
-/* Betjening 1.1.0 */
+/* Betjening 1.1.1 */
 @media screen{a,button,select,input:not([type=checkbox]){min-width:48px;min-height:48px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ffe061;outline-offset:3px}
 .header a,.asset-links a,.taglinks a,.library footer a,.case a{min-height:48px;min-width:48px}
 @media(max-width:700px){.hero .tagline{isolation:isolate;position:relative;text-shadow:0 2px 6px #160514,0 0 12px #160514}.hero .tagline::before{content:"";position:absolute;inset:-1.25rem -.6rem;z-index:-1;background:radial-gradient(ellipse,#180914e8 0%,#18091499 45%,transparent 73%)}.hero .tagline span{color:#ffb6cf}}
@@ -119,7 +119,7 @@ body{--ink:var(--background);--yellow:var(--action);--cream:var(--text);--pink:v
 <rect width="1440" height="820" fill="url(#tone)" mask="url(#dots)"/>
 </svg>
 <header class="wrap header">
-<div class="stamp"><img src="04-Komponenter/ikoner/chili.svg" alt="">Festspil<span class="sep">/</span><b>1.1.0</b></div>
+<div class="stamp"><img src="04-Komponenter/ikoner/chili.svg" alt="">Festspil<span class="sep">/</span><b>1.1.1</b></div>
 <nav aria-label="Genveje">
 <a href="05-Grafik/Rekvisitter.html">Rekvisitkassen</a>
 <a href="06-Kort/Kortvaerksted.html">Kortværksted</a>
@@ -161,6 +161,8 @@ body{--ink:var(--background);--yellow:var(--action);--cream:var(--text);--pink:v
 <span class="micro">Print og del · PDF</span><h2>Spil på <strong>papir.</strong></h2>
 <p class="intro">Tryk på et ark for at åbne det. Brug pilen for at hente en kopi. Print kortene på A4 i faktisk størrelse, og fold facit ind under kortet.</p>
 <div class="paper-grid"><article><a class="openpdf" href="07-Print/36-kort.pdf"><img alt="" src="04-Komponenter/ikoner/print.svg"><span><b>36 spillekort</b><small>12 ark · 3 kort pr. side</small></span></a><a class="savepdf" title="Hent 36 spillekort" aria-label="Hent 36 spillekort som PDF" href="07-Print/36-kort.pdf" download><img alt="" src="04-Komponenter/ikoner/hent.svg"></a></article>
+<article><a class="openpdf" href="07-Print/Under-disken-108-kort.pdf"><img alt="" src="04-Komponenter/ikoner/print.svg"><span><b>Under disken · 18+</b><small>108 kort · 36 ark</small></span></a><a class="savepdf" title="Hent Under disken · 18+" aria-label="Hent Under disken · 18+ som PDF" href="07-Print/Under-disken-108-kort.pdf" download><img alt="" src="04-Komponenter/ikoner/hent.svg"></a></article>
+<article><a class="openpdf" href="07-Print/Alle-144-kort.pdf"><img alt="" src="04-Komponenter/ikoner/print.svg"><span><b>Alle 144 kort</b><small>Begge pakker · 48 ark</small></span></a><a class="savepdf" title="Hent Alle 144 kort" aria-label="Hent Alle 144 kort som PDF" href="07-Print/Alle-144-kort.pdf" download><img alt="" src="04-Komponenter/ikoner/hent.svg"></a></article>
 <article><a class="openpdf" href="07-Print/Blanke-kort.pdf"><img alt="" src="04-Komponenter/ikoner/skriv.svg"><span><b>Blanke kort</b><small>1 ark til jeres egne idéer</small></span></a><a class="savepdf" title="Hent blanke kort" aria-label="Hent blanke kort som PDF" href="07-Print/Blanke-kort.pdf" download><img alt="" src="04-Komponenter/ikoner/hent.svg"></a></article>
 <article><a class="openpdf" href="07-Print/Pointark.pdf"><img alt="" src="04-Komponenter/ikoner/point.svg"><span><b>Pointark</b><small>2 spil på samme side</small></span></a><a class="savepdf" title="Hent pointark" aria-label="Hent pointark som PDF" href="07-Print/Pointark.pdf" download><img alt="" src="04-Komponenter/ikoner/hent.svg"></a></article>
 <article><a class="openpdf" href="07-Print/Stemmekort.pdf"><img alt="" src="04-Komponenter/ikoner/afstemning.svg"><span><b>Stemmekort</b><small>8 sæt med svar 1, 2 og 3</small></span></a><a class="savepdf" title="Hent stemmekort" aria-label="Hent stemmekort som PDF" href="07-Print/Stemmekort.pdf" download><img alt="" src="04-Komponenter/ikoner/hent.svg"></a></article>
@@ -206,8 +208,8 @@ body{--ink:var(--background);--yellow:var(--action);--cream:var(--text);--pink:v
 </article>
 </div>
 <div class="tokens"><span class="swatch" aria-hidden="true"></span><h3>10 · Designsystem</h3><div class="taglinks"><a href="10-Designsystem/temaer.json" download>Farver i JSON</a><a href="10-Designsystem/temaer.css" download>Temaer i CSS</a><a href="06-Kort/kort.json" download>36 kort i JSON</a></div></div>
-<div class="tokens"><span class="swatch" aria-hidden="true"></span><h3>Under disken · 18+</h3><div class="taglinks"><a href="06-Kort/Under-disken-18plus.json" download>Hent 108 voksenkort</a><a href="Spil.html">Vælg pakke i spillet</a></div></div>
-<footer><span>GØR DET VÆRRE! · 1.1.0 · 36 grundkort og 108 valgfrie voksenkort</span><a href="#start">Til toppen <svg class="forward" aria-hidden="true"><use href="#arrow"/></svg></a></footer>
+<div class="tokens"><span class="swatch" aria-hidden="true"></span><h3>Under disken · 18+</h3><div class="taglinks"><a href="06-Kort/Under-disken-18plus.json" download>Hent 108 voksenkort som JSON</a><a href="Spil.html">Vælg pakke i spillet</a></div></div>
+<footer><span>GØR DET VÆRRE! · 1.1.1 · 36 grundkort og 108 valgfrie voksenkort</span><a href="#start">Til toppen <svg class="forward" aria-hidden="true"><use href="#arrow"/></svg></a></footer>
 </div></section>
 </main>
 </body></html>

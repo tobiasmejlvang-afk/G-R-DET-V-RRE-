@@ -1,3 +1,12 @@
+# GØR DET VÆRRE! · 1.1.1
+
+## Kort til højtlæsning
+
+- Alle 36 grundkort og 108 kort i Under disken har fået ny ordlyd. Den hemmelige tekst beskriver, hvad der skete. Åbningen hjælper fortælleren i gang, og sidste replik kommer efter gættet.
+- Bjarne giver fortælleren en opgave. Finn giver vidnet en rolle og en replik eller et spørgsmål. Connie sætter en ny person på det fiktive opkald.
+- Kortnumre, værter, de seks rekvisitter og facitnummeret på hvert kort er bevaret. Egne importerede kort beholder deres egen ordlyd.
+- Værksted, spil og trykfiler bruger den samme tekst. Voksenpakken findes nu også på tryk.
+
 # GØR DET VÆRRE! · 1.1.0
 
 Web- og offlineudgave på grundlag af designpakke 1.1. Grundkortene, de oprindelige trykfiler og bonusspillet er bevaret. De 108 kort fra den medfølgende JSON er et separat tilvalg.

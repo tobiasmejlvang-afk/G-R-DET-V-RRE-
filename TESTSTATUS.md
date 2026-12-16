@@ -1,3 +1,15 @@
+# Teststatus · GØR DET VÆRRE! 1.1.1
+
+## Kort til højtlæsning
+
+- De seks tekstfelter til situation, hemmelighed, spørgsmål, åbning, benspænd og slutreplik er ændret på alle 144 kort. 207 af 432 svar har fået ny ordlyd. Kontrollen mod 1.1.0 bekræfter uændrede ID’er, værter, facitnumre, rækkefølge og rekvisitter.
+- Alle 36 grundkort og 108 voksenkort er kørt gennem den lokale spilmotor i Edge. De 108 kort blev testet i ni delbunker med 12 i hver. Kontrollen omfattede 864 billedplaceringer, facit og point. Der blev også spillet en blandet omgang med otte fiktive spillere over 24 ture.
+- Fælles validering, simulering af 72 spil med 792 ture og prøver af lokal lagring bestod.
+- Tekstudtræk fra de printklare ark blev sammenholdt med alle kort. Hver af de 48 sider i det samlede sæt har tre kort. Stikprøver fra alle tre værter er gennemset visuelt.
+- Vurderingen af ordlyden er redaktionel. Kortene er ikke afprøvet med et rigtigt festpublikum. Skærmene er simuleret, og der er ikke udført en fysisk prøveudskrift.
+
+---
+
 # Teststatus · GØR DET VÆRRE! 1.1.0
 
 Lokal afprøvning, 16. december 2026. Testspillerne og kortene til importprøverne var fiktive.

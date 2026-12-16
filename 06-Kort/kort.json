@@ -2,8 +2,8 @@
   {
     "id": "B01",
     "host": "bjarne",
-    "scene": "Du ringer til lægevagten.",
-    "secret": "Du sidder fast i en havestol.",
+    "scene": "Du ringer til lægevagten. Du kan ikke komme fri.",
+    "secret": "Du stak din bare røv ned i en havestol. Nu følger stolen med, når du rejser dig.",
     "items": [
       "Svupper",
       "Glidecreme",
@@ -12,22 +12,22 @@
       "Spejl",
       "Grilltang"
     ],
-    "question": "Hvor sidder du fast?",
+    "question": "Hvad sidder du fast i?",
     "answers": [
       "I hundelemmen",
       "I en havestol",
       "I tørretumbleren"
     ],
     "correct": 1,
-    "opening": "Jeg har prøvet med glidecreme. Nu sidder jeg bare fast lidt længere inde.",
-    "twist": "Det er din svigermor Birthe, der tager telefonen. Sig »Hej igen, Birthe«, og forklar, hvorfor det er hendes svupper.",
-    "punch": "Jeg kommer stadig til søndagsfrokost. Jeg har selv stol med."
+    "opening": "Jeg kan godt selv gå derind. Hvor bred er jeres dør?",
+    "twist": "Din svigermor Birthe tager telefonen. Forklar hende, hvorfor det var så vigtigt, at du var nøgen.",
+    "punch": "Birthe, jeg kommer stadig til søndagsfrokost. Jeg har selv en stol med."
   },
   {
     "id": "B02",
     "host": "bjarne",
-    "scene": "Du vil have pengene tilbage i byggemarkedet.",
-    "secret": "Du har brugt en slibemaskine som brystmassager.",
+    "scene": "Byggemarkedet vil vide, hvad du brugte værktøjet til.",
+    "secret": "Du brugte en slibemaskine til at massere dine bryster ude på terrassen.",
     "items": [
       "Bon",
       "Bikinitop",
@@ -36,22 +36,22 @@
       "Forlængerledning",
       "To plastre"
     ],
-    "question": "Hvad havde du gang i ude på terrassen?",
+    "question": "Hvad lavede du på terrassen?",
     "answers": [
-      "Du voksede ben med malertape",
-      "Du føntørrede røv med en løvblæser",
-      "Du fik massage med en slibemaskine"
+      "Jeg voksede ben med malertape",
+      "Jeg tørrede røv med en løvblæser",
+      "Jeg fik massage med en slibemaskine"
     ],
     "correct": 2,
-    "opening": "Det prikker stadig lidt, men jeg har aldrig været så glat.",
-    "twist": "Bjarne lægger en pose savsmuld på disken. Hvad skrev du om den i din anmeldelse med fem stjerner?",
-    "punch": "Er det virkelig nødvendigt, at I kalder på ham fra grovslibning over højttaleren?"
+    "opening": "Der stod, at den var skånsom mod sarte overflader. Prøv lige at se her.",
+    "twist": "Ekspedienten læser din anmeldelse op. »Fem stjerner. Nu kan kæresten undværes.« Forklar de fem stjerner.",
+    "punch": "Så pegede hun på min venstre pat. »Skal den højre også være i højglans?«"
   },
   {
     "id": "B03",
     "host": "bjarne",
-    "scene": "Viceværten står i din stue med et målebånd.",
-    "secret": "Du har revet gardinstangen ned under et privat stripshow.",
+    "scene": "Din vicevært står med din knækkede gardinstang.",
+    "secret": "Du øvede et stripshow til din date. Midt i nummeret knækkede gardinstangen.",
     "items": [
       "Kimono",
       "Lyskæde",
@@ -60,22 +60,22 @@
       "Gulvmoppe",
       "Sikkerhedsnål"
     ],
-    "question": "Hvorfor hang du i gardinstangen?",
+    "question": "Hvad lavede du oppe i gardinstangen?",
     "answers": [
-      "Du øvede striptease",
-      "Du flygtede fra en hveps",
-      "Du trænede til et forhindringsløb"
+      "Jeg øvede mig i at strippe",
+      "Jeg flygtede fra en hveps",
+      "Jeg trænede til et forhindringsløb"
     ],
     "correct": 0,
-    "opening": "Det gik egentlig fint, indtil jeg skulle vende røven ud mod gården.",
-    "twist": "Din underbo banker på med en rosenbuket. Hvorfor har han skrevet »Tak for i år« på kortet?",
-    "punch": "Jeg tager stadig 200 for en privatdans. Du får bare lidt mere dagslys nu."
+    "opening": "Jeg har jo set min mor hænge otte kilo velour op på den uden problemer.",
+    "twist": "Underboen har stukket 200 kroner ind ad brevsprækken. Forklar, hvorfor han beder om en kvittering.",
+    "punch": "Min date bad om en privat forestilling. Så røg gardinerne, og vi fik hele gården med."
   },
   {
     "id": "B04",
     "host": "bjarne",
-    "scene": "Du forsøger at komme ind på et diskotek igen.",
-    "secret": "Du har givet håndtørreren en lapdance.",
+    "scene": "Dørmanden har smidt dig ud midt i din lapdance.",
+    "secret": "Du gav håndtørreren på diskotekets toilet en lapdance.",
     "items": [
       "Læbepomade",
       "Pailletjakke",
@@ -84,22 +84,22 @@
       "Hårlak",
       "Garderobenummer"
     ],
-    "question": "Hvem eller hvad fik en lapdance?",
+    "question": "Hvad dansede du op ad?",
     "answers": [
-      "En mannequin i garderoben",
+      "En plastikdukke i garderoben",
       "En håndtørrer på toilettet",
       "DJ’ens røgmaskine"
     ],
     "correct": 1,
-    "opening": "Jeg syntes, der var en kemi. Så snart jeg kom tæt på, skete der noget.",
-    "twist": "Bjarne viser dig et skilt med teksten »Maks. 30 sekunder«. Hvor tit måtte du begynde forfra?",
-    "punch": "Jeg har datet værre. Den stoppede i det mindste, når jeg trak mig væk."
+    "opening": "Jeg har aldrig givet en lapdance til nogen, der var så svær at få øjenkontakt med.",
+    "twist": "Dørmanden kræver entré for to. Forklar, hvorfor din dansepartner står på gæstelisten.",
+    "punch": "Hver gang jeg spredte benene, pustede den. Jeg har været på værre dates."
   },
   {
     "id": "B05",
     "host": "bjarne",
-    "scene": "Du er til syn med bilen mandag morgen.",
-    "secret": "Du har monteret en diskokugle i stedet for et bakspejl.",
+    "scene": "Bilen skal til syn. Dit bakspejl er væk.",
+    "secret": "Du har hængt en diskokugle op i stedet for bakspejlet.",
     "items": [
       "Sugekop",
       "Sminkespejl",
@@ -108,22 +108,22 @@
       "Solbriller",
       "Sølvpapir"
     ],
-    "question": "Hvad har du erstattet bakspejlet med?",
+    "question": "Hvad har du sat op i stedet?",
     "answers": [
       "En diskokugle",
-      "Et billede af din egen røv",
+      "Et foto af min bare røv",
       "Et periskop"
     ],
     "correct": 0,
-    "opening": "Jeg kan stadig se, når der kommer nogen bagfra. Nogle gange ser jeg flere hundrede.",
-    "twist": "Synsmanden holder din g-streng op. Hvor i bilens instruktionsbog står der, at den skal sidde dér?",
-    "punch": "Han skrev »fejl på udsyn«. Jeg skrev »dårlig stemning«."
+    "opening": "Jeg kan stadig se, når nogen kommer bagfra. Det er faktisk hele idéen.",
+    "twist": "Synsmanden holder din g-streng op. Hvorfor står den på listen over reservedele?",
+    "punch": "Han ville se mig bakke. Så ramte solen kuglen, og nu står han og danser i synshallen."
   },
   {
     "id": "B06",
     "host": "bjarne",
-    "scene": "Du skal forklare et køb på firmakortet.",
-    "secret": "Du har lejet en stripper til dit eget 10-årsjubilæum på lageret.",
+    "scene": "Chefen vil se regningen fra dit jubilæum på lageret.",
+    "secret": "Du hyrede en stripper til dit eget tiårsjubilæum på lageret.",
     "items": [
       "Palleløfter",
       "Festhat",
@@ -132,22 +132,22 @@
       "Glitter",
       "Fløjte"
     ],
-    "question": "Hvad dækkede posten »ekstern aflæsning«?",
+    "question": "Hvad købte du til jubilæet?",
     "answers": [
-      "En container med sexlegetøj",
-      "En erotisk truckkalender",
-      "En stripper til jubilæet"
+      "En container fuld af sexlegetøj",
+      "En kalender med nøgne truckførere",
+      "Et stripshow på lageret"
     ],
     "correct": 2,
-    "opening": "Jeg spurgte faktisk, om vi selv kunne klare det. Ingen på aftenholdet meldte sig.",
-    "twist": "Revisoren vil have en forklaring på linjen »Tillæg for kulde«. Hvad foregik der i frysehuset?",
-    "punch": "Han beholdt sikkerhedsskoene på. Vi har altså stadig 412 dage uden arbejdsskader."
+    "opening": "Jeg spurgte først, om nogen på aftenholdet kunne klare det. Så så jeg dem i omklædningen.",
+    "twist": "På regningen står der »Tillæg for frost«. Forklar, hvad fanden der foregik i fryserummet.",
+    "punch": "Han smed alt undtagen sikkerhedsskoene. Vi er altså på dag 412 uden en arbejdsskade."
   },
   {
     "id": "B07",
     "host": "bjarne",
-    "scene": "Du har lånt fælleshuset i weekenden.",
-    "secret": "Du brugte ostefondue som kropsmaling til en romantisk aften.",
+    "scene": "I skal gøre rent i fælleshuset efter jeres date.",
+    "secret": "I malede hinandens kroppe med ostefondue. Nu hænger dugen fast på din røv.",
     "items": [
       "Pensel",
       "Brødkurv",
@@ -156,22 +156,22 @@
       "Grydehandske",
       "Badesvamp"
     ],
-    "question": "Hvad smurte du din date ind i?",
+    "question": "Hvad smurte I hinanden ind i?",
     "answers": [
       "Selvbruner",
       "Ostefondue",
-      "En hel bøtte hønsesalat"
+      "Hønsesalat"
     ],
     "correct": 1,
-    "opening": "Jeg fulgte en schweizisk opskrift. Det der med brystvorterne fandt vi selv på.",
-    "twist": "Bjarne finder en lamineret seddel med »Vend efter to minutter«. Hvor sad den?",
-    "punch": "Det sværeste var at slå op. Vi hang stadig sammen med en tråd af emmentaler."
+    "opening": "Vi havde lagt et lagen på gulvet. Vi havde bare ikke tænkt på, at nogen skulle vende sig.",
+    "twist": "På din røv sidder en seddel med ordene »Vend efter to minutter«. Forklar, hvem der holdt øje med tiden.",
+    "punch": "Vi prøvede at kysse farvel. Nu står vi i hver sin ende af gangen med en ostetråd imellem os."
   },
   {
     "id": "B08",
     "host": "bjarne",
-    "scene": "Du har fået en klage fra campingpladsen.",
-    "secret": "Du har brugt servicebygningens møntvaskeri til at sælge brugte underbukser.",
+    "scene": "Campingpladsen har lukket din butik i møntvaskeriet.",
+    "secret": "Du solgte dine brugte underbukser til campisterne. De betalte ekstra for dem fra i går.",
     "items": [
       "Polet",
       "Tørresnor",
@@ -180,22 +180,22 @@
       "Vaskekurv",
       "Duftlys"
     ],
-    "question": "Hvad solgte du i vaskeriet?",
+    "question": "Hvad solgte du mellem vaskemaskinerne?",
     "answers": [
       "Nøgenkalendere",
-      "Sokker med din eks’ ansigt",
+      "Sokker med et foto af min eks",
       "Brugte underbukser"
     ],
     "correct": 2,
-    "opening": "Der stod selvbetjening. Det var åbenbart dér, vi misforstod hinanden.",
-    "twist": "Lejrchefen har fundet et loyalitetskort i din lomme. Hvad får man ved det tiende klip?",
-    "punch": "Det er altså den første forretning, jeg har haft, hvor en vask er en reklamation."
+    "opening": "Jeg pressede ikke nogen. De fleste bad selv om at få et par ekstra med hjem til konen.",
+    "twist": "Lejrchefen har fundet dit klippekort. Fortæl, hvad stamkunderne får gratis ved det tiende klip.",
+    "punch": "Jeg har kun fået én klage. En eller anden idiot havde vasket dem."
   },
   {
     "id": "B09",
     "host": "bjarne",
-    "scene": "Du bliver stoppet ved udgangen fra et spaophold.",
-    "secret": "Du har taget stedets vandfaste højttaler med hjem i badebukserne.",
+    "scene": "En ansat i spaen peger på bulen i dine badebukser.",
+    "secret": "Du har gemt spaens trådløse højttaler i badebukserne for at tage den med hjem.",
     "items": [
       "Bademåtte",
       "Oplader",
@@ -204,22 +204,22 @@
       "Ispose",
       "Hængelås"
     ],
-    "question": "Hvad buler ud i dine badebukser?",
+    "question": "Hvad har du proppet ned i badebukserne?",
     "answers": [
       "En højttaler",
       "En elektrisk sæbedispenser",
-      "En sammenfoldet badekåbe"
+      "En sammenrullet badekåbe"
     ],
     "correct": 0,
-    "opening": "Jeg troede ærligt talt, at det her var en del af pakken for to.",
-    "twist": "Bjarne giver dig et nøgleskilt med nummer 69. Hvorfor har du allerede et magen til?",
-    "punch": "Alt var gået fint, hvis min pik ikke pludselig havde sagt »Bluetooth tilsluttet«."
+    "opening": "Ja, den er stor. Nej, jeg synes ikke, du skal kalde dine kolleger herover.",
+    "twist": "Den ansatte vil se, hvor du fik den fra. Vis det med hænderne uden at rejse dig.",
+    "punch": "Jeg var næsten ude. Så sagde min pik »Bluetooth tilsluttet«."
   },
   {
     "id": "B10",
     "host": "bjarne",
-    "scene": "Du holder tale til generalforsamlingen i roklubben.",
-    "secret": "Du har omdannet klubbens bådebro til en drive-in for nudister i kajak.",
+    "scene": "Roklubben kræver svar efter lørdagens kø ved broen.",
+    "secret": "Du solgte pølser fra bådebroen til nøgne kajakroere. De bestilte fra vandet.",
     "items": [
       "Gummistøvler",
       "Kikkert",
@@ -228,22 +228,22 @@
       "Fiskekasse",
       "Solcreme"
     ],
-    "question": "Hvad foregik der på bådebroen?",
+    "question": "Hvad skete der nede på bådebroen?",
     "answers": [
-      "Speeddate for fraskilte",
-      "Drive-in for nøgne kajakroere",
+      "Speeddating for fraskilte",
+      "En pølsebod for nøgne kajakroere",
       "En protest mod våddragter"
     ],
     "correct": 1,
-    "opening": "Vi startede med fire stamkunder. Så kom der et indslag i lokalradioen.",
-    "twist": "Bjarne har fundet et par grillhandsker med dit navn i. Hvorfor var de en del af uniformen?",
-    "punch": "Vi droppede de varme retter efter den første omgang suppe med store kødboller."
+    "opening": "Det gik fint, indtil lokalradioen sagde, at man bare kunne komme, som man var.",
+    "twist": "Formanden har et foto af dig i gummistøvler og bar røv. Forklar, hvorfor det var jeres uniform.",
+    "punch": "Vi måtte ændre skiltet. Der var for mange, der misforstod »Vis os din pølse og få gratis brød«."
   },
   {
     "id": "B11",
     "host": "bjarne",
-    "scene": "Du kommer for sent til nytårskuren på rådhuset.",
-    "secret": "Du har fået dine håndjern låst fast i en indkøbsvogn.",
+    "scene": "Du møder op på rådhuset i håndjern efter en date.",
+    "secret": "Din date lænkede dig til en indkøbsvogn. Du trak den med hele vejen til rådhuset.",
     "items": [
       "Tikrone",
       "Høj hat",
@@ -252,22 +252,22 @@
       "Kransekage",
       "Nøglebundt"
     ],
-    "question": "Hvad har du slæbt med gennem gågaden?",
+    "question": "Hvad sidder du lænket fast til?",
     "answers": [
       "En indkøbsvogn",
       "Et cykelstativ",
       "En postkasse"
     ],
     "correct": 0,
-    "opening": "Min date sagde »Jeg giver dig lige fem minutter til at tænke over det« i går klokken elleve.",
-    "twist": "Bjarne lægger en kvittering fra en natkiosk på bordet. Hvorfor er der købt to engangsregnslag?",
-    "punch": "Jeg havde glemt nøglen. Min date kunne kun huske, hvor vi havde stillet de andre 47 vogne."
+    "opening": "Min date bad mig vente i fem minutter. Det var i går aftes.",
+    "twist": "Borgmesteren genkender dine håndjern. Fortæl, hvorfor hans initialer står på dem.",
+    "punch": "Min date beholdt nøglen. Nu løber en dame fra Netto efter mig og råber »Du har glemt din tier!«"
   },
   {
     "id": "B12",
     "host": "bjarne",
-    "scene": "Din date vil vide, hvorfor du har købt en hel palle.",
-    "secret": "Du har bestilt 600 kondomer med dit ansigt på emballagen.",
+    "scene": "Din date står i døren. Bagved står en hel palle.",
+    "secret": "Du har bestilt 600 kondompakker med dit eget fjæs på.",
     "items": [
       "Stempelpude",
       "Portrætfoto",
@@ -276,22 +276,22 @@
       "Lommeregner",
       "Prøvepakke"
     ],
-    "question": "Hvad er der på pallen?",
+    "question": "Hvad har du bestilt 600 af?",
     "answers": [
       "Spiselige trusser",
       "Brystvorteplastre",
-      "Kondomer med dit portræt"
+      "Kondompakker med mit ansigt på"
     ],
     "correct": 2,
-    "opening": "Trykkeren sagde, at det kom til at ligne mig. Det var før han fik målene.",
-    "twist": "Bjarne spørger, hvem der har godkendt sloganet »Skuffer kun første gang«. Forsvar det som en reklamechef.",
-    "punch": "Det værste er, at far har taget to æsker med på arbejde for at vise, hvad jeg er blevet til."
+    "opening": "Det var enten to til fuld pris eller en hel palle med mit eget design. Jeg er jo ikke idiot.",
+    "twist": "På kassen står der »Skuffer kun første gang«. Brug sloganet i din bedste salgstale.",
+    "punch": "Mor har sat en pakke op på køleskabet. Lige ved siden af mit svømmebevis."
   },
   {
     "id": "F01",
     "host": "finn",
-    "scene": "Du er til bryllup.",
-    "secret": "Du forklædte en nøgen toastmaster.",
+    "scene": "Til brylluppet beder bruden dig om at forklæde nogen.",
+    "secret": "Toastmasteren stod splitterragende nøgen. Du måtte forklæde ham inden næste tale.",
     "items": [
       "Fjerboa",
       "Gaffatape",
@@ -300,22 +300,22 @@
       "Blomsterkrans",
       "Reserveskjorte"
     ],
-    "question": "Hvem forklædte du?",
+    "question": "Hvem forsøgte du at forklæde?",
     "answers": [
       "Brudens eks",
       "En stjålet flamingo",
       "En nøgen toastmaster"
     ],
     "correct": 2,
-    "opening": "Fjerboaen kan jeg forklare. Til det med gaffatapen vil jeg gerne have en advokat.",
-    "twist": "Sidemanden er bryllupsfotografen og skal gøre sætningen færdig. »Lige før blitzen gik af, så jeg …«",
-    "punch": "De fattede først mistanke, da han slog på glasset uden at bruge hænderne."
+    "opening": "Bruden sagde, jeg skulle gøre noget. Hun sagde ikke, det skulle være kønt.",
+    "twist": "Du er bryllupsfotografen. Gør sætningen færdig. »Lige da jeg tog billedet, så jeg …«",
+    "punch": "Han slog på glasset for at få ro. Det fik han. Han havde begge hænder over hovedet."
   },
   {
     "id": "F02",
     "host": "finn",
-    "scene": "Du er blevet smidt ud fra et keramikkursus.",
-    "secret": "Du lavede en afstøbning af din pik til en meget personlig fødselsdagsgave.",
+    "scene": "Du er smidt ud af keramikholdet på grund af en gave.",
+    "secret": "Du lavede en afstøbning af din pik. Den skulle være en fødselsdagsgave.",
     "items": [
       "Gips",
       "Føntørrer",
@@ -324,22 +324,22 @@
       "Målebånd",
       "Gavepapir"
     ],
-    "question": "Hvilken kropsdel var model for din gave?",
+    "question": "Hvad lavede du en afstøbning af?",
     "answers": [
-      "Din pik",
-      "Dit venstre bryst",
-      "Din eks’ bagdel"
+      "Min pik",
+      "Mit venstre bryst",
+      "Min eks’ røv"
     ],
     "correct": 0,
-    "opening": "Jeg bestilte en afstøbning i naturlig størrelse. Jeg vil ikke høre mere om svind under tørring.",
-    "twist": "Sidemakkeren spiller keramiklærer. Fortæl resten af holdet, hvad der skete, da leret endelig gav slip.",
-    "punch": "Hun solgte min som æggebæger. Med plads til et vagtelæg."
+    "opening": "Jeg bad om naturlig størrelse. Så nu gider jeg ikke høre mere om, at ler krymper.",
+    "twist": "Du er keramiklæreren. Fortæl, hvad der fløj gennem lokalet, da leret endelig slap.",
+    "punch": "Min kæreste bruger den som knage. Der kan lige hænge en våd g-streng."
   },
   {
     "id": "F03",
     "host": "finn",
-    "scene": "Du melder et tab på campingpladsens kontor.",
-    "secret": "Du savner dine lyserøde håndjern efter en fest i forteltet.",
+    "scene": "Til campingbanko skal du efterlyse noget fra festen i går.",
+    "secret": "Dine lyserøde håndjern er væk. Du så dem sidst på Hans fra plads 14.",
     "items": [
       "Nøgle",
       "Lommelygte",
@@ -348,22 +348,22 @@
       "Læderrem",
       "Kassen til et ur"
     ],
-    "question": "Hvad skal de efterlyse til banko?",
+    "question": "Hvad skal bankoværten efterlyse?",
     "answers": [
       "En hjemmelavet pisk",
-      "Lyserøde håndjern",
-      "En g-streng med navn i"
+      "Et par lyserøde håndjern",
+      "En g-streng med mit navn i"
     ],
     "correct": 1,
-    "opening": "Der er et lille mærke på den ene side, hvor Hans prøvede med tænderne.",
-    "twist": "Sidemanden er bankovært. Gentag én sætning fra efterlysningen, der fik seks gæster til at rejse sig samtidigt.",
-    "punch": "Tak for hjælpen. Hvis I også finder nøglen, kan Hans godt tænke sig at komme ud af forteltet."
+    "opening": "Der er tandmærker i den ene ende. Hans på plads 14 kan bekræfte, at de var der i forvejen.",
+    "twist": "Du styrer bankospillet. Hvad sagde du i mikrofonen, lige før seks mænd råbte i kor, at det var deres?",
+    "punch": "Vi fandt håndjernene. De sad stadig på Hans. Nu mangler vi bare at finde Hans’ bukser."
   },
   {
     "id": "F04",
     "host": "finn",
-    "scene": "Du har lånt byens flagstang uden at spørge.",
-    "secret": "Du ville øve poledance til din første optræden ved byfesten.",
+    "scene": "Byens flagstang knækkede under din generalprøve.",
+    "secret": "Du øvede dig i poledance på torvet. Flagstangen knækkede, da du svingede dig rundt.",
     "items": [
       "Pink badekåbe",
       "To karabinhager",
@@ -372,22 +372,22 @@
       "Foldestol",
       "Højhælede sko"
     ],
-    "question": "Hvad øvede du dig på?",
+    "question": "Hvad øvede du til byfesten?",
     "answers": [
-      "At klatre nøgen",
+      "Nøgenklatring",
       "Et tryllenummer",
       "Poledance"
     ],
     "correct": 2,
-    "opening": "Det skulle have været et kort nummer. Jeg havde ikke regnet med al den modvind.",
-    "twist": "Sidemakkeren er borgmester og udpeger en enkelt ting på torvet, der nu skal erstattes. Forklar skaden.",
-    "punch": "Dommerne gav mig ti for kunsten og tre for selve nedfiringen."
+    "opening": "Jeg havde regnet med lidt modvind. Jeg havde ikke regnet med hele byrådet.",
+    "twist": "Du er borgmester. Nævn én ting på torvet, som kommunen nu skal betale for at få skiftet.",
+    "punch": "Jeg nåede én omgang. Nu flager de på halv stang, uanset hvem der har fødselsdag."
   },
   {
     "id": "F05",
     "host": "finn",
-    "scene": "Du har bedt hotellet om en ekstra regning.",
-    "secret": "Du har købt sengens hovedgærde for at slippe for at fortælle, hvem der skrev på det.",
+    "scene": "Du vil købe noget fra hotelværelset, inden I rejser.",
+    "secret": "I skrev navnene på alle jeres sexpartnere på hovedgærdet. Nu vil du købe det med hjem.",
     "items": [
       "Kuglepen",
       "Pletfjerner",
@@ -396,22 +396,22 @@
       "Unbrakonøgle",
       "Håndjern"
     ],
-    "question": "Hvad købte du med hjem fra værelse 17?",
+    "question": "Hvad vil du købe af hotellet?",
     "answers": [
       "Badekarret",
       "Sengens hovedgærde",
       "Lysekronen"
     ],
     "correct": 1,
-    "opening": "Jeg går ud fra, at identiteten på øvrige gæster stadig er en privatsag?",
-    "twist": "Din sidemand er hotellets pedel. Sig to ord fra den besked, du fandt under oprydningen. Gæsten må forklare resten.",
-    "punch": "Vi ville bare have sat en streg for hver gang. Så fik hun den idé, at der også skulle navne på."
+    "opening": "Er der rabat, hvis jeg selv skiller det ad og tager det med ud ad bagtrappen?",
+    "twist": "Du gør rent på hotellet. Læs de to mest pinlige ord op fra det, du fandt på værelse 17.",
+    "punch": "Vi skrev ét navn for hver, vi havde knaldet. Jeg var færdig før hende. Det er jeg som regel."
   },
   {
     "id": "F06",
     "host": "finn",
-    "scene": "Din cykel har været på forsiden af lokalavisen.",
-    "secret": "Du har prøvekørt en ny sadel med indbygget vibrator.",
+    "scene": "Din prøvetur på cykel er endt på forsiden af avisen.",
+    "secret": "Du testede en sadel med vibrator. Du kørte hele gågaden tynd på højeste trin.",
     "items": [
       "Cykelbukser",
       "Reservedel",
@@ -420,22 +420,22 @@
       "Gummihandsker",
       "Cykelkurv"
     ],
-    "question": "Hvad testede du på gågaden?",
+    "question": "Hvilket ekstraudstyr prøvede du?",
     "answers": [
-      "En vibrerende sadel",
-      "Et horn med en stønnefunktion",
-      "En automatisk bukseopløfter"
+      "En sadel med vibrator",
+      "Et horn, der stønner",
+      "Et styr, der trækker bukserne op"
     ],
     "correct": 0,
-    "opening": "Jeg kørte tre runder mere, end jeg skulle. Der er jo ingen grund til at aflevere et halvt stykke arbejde.",
-    "twist": "Sidemakkeren sælger cykler. Gengiv den sætning, du råbte efter kunden, da du så, hvor stærkt det gik.",
-    "punch": "Man skal op på 25 kilometer i timen for at få den helt store tur. Min kondi har aldrig været bedre."
+    "opening": "Cykelhandleren sagde én tur rundt om blokken. Jeg var altså lige ved at være der.",
+    "twist": "Du solgte cyklen. Hvad råbte du, da kunden for sjette gang susede forbi butikken med lukkede øjne?",
+    "punch": "Ved 25 i timen slår motoren fra. Det er også cirka dér, jeg kommer."
   },
   {
     "id": "F07",
     "host": "finn",
-    "scene": "Din eks vil have hunden tilbage efter weekenden.",
-    "secret": "Du har tilmeldt hunden en konkurrence i at ligne sin ejer.",
+    "scene": "Din eks vil vide, hvorfor hunden har en medalje på.",
+    "secret": "Du meldte hunden til en konkurrence om at ligne sin ejer. I vandt uden at klæde jer ud.",
     "items": [
       "Paryk",
       "Falske tænder",
@@ -444,22 +444,22 @@
       "Roset",
       "Fløjte"
     ],
-    "question": "Hvad vandt hunden førstepræmie i?",
+    "question": "Hvad vandt hunden førstepræmie for?",
     "answers": [
       "At ligne en kendt",
-      "At se mest tømmermændsramt ud",
+      "At ligne en med tømmermænd",
       "At ligne sin ejer"
     ],
     "correct": 2,
-    "opening": "Jeg synes faktisk, at ligheden er en kompliment. Især omkring øjnene.",
-    "twist": "Din sidemand er dommer og nævner en uvane, der afgjorde finalen. Forklar, hvor hunden har lært den.",
-    "punch": "Du får den på mandag. Fotografen skal lige være sikker på, hvem af os der skal have pengene."
+    "opening": "Helt ærligt, jeg troede, de ville bruge lidt længere tid på at vælge en vinder.",
+    "twist": "Du sad i dommerpanelet. Fortæl, hvilken pinlig vane der afgjorde finalen.",
+    "punch": "Vi har begge to hængepatter og en våd snude. Men hvem fanden har fortalt dommeren, at vi deler frisør?"
   },
   {
     "id": "F08",
     "host": "finn",
-    "scene": "Du har holdt et uanmeldt kursus i fitnesscentret.",
-    "secret": "Du har undervist i erotisk stolegymnastik i frokostpausen.",
+    "scene": "Dit frokosthold i fitnesscentret er blevet lukket.",
+    "secret": "Du underviste i erotisk stolegymnastik. Det blev lidt for frækt til et åbent hold.",
     "items": [
       "Svedbånd",
       "Sammenklappelig stol",
@@ -468,22 +468,22 @@
       "Pude",
       "Klokke"
     ],
-    "question": "Hvad stod der på kursusplanen?",
+    "question": "Hvad underviste du i?",
     "answers": [
       "Erotisk stolegymnastik",
-      "Styrketræning for bagdelen",
+      "Træning for stramme baller",
       "Salsa for nyskilte"
     ],
     "correct": 0,
-    "opening": "Det startede som en gratis prøvetime. Så tog Jørgen en bunke femmere op af sokken.",
-    "twist": "Din sidemand var på første række. Find på et navn til den sidste øvelse. Instruktøren skal forklare navnet.",
-    "punch": "Jørgen er ikke kommet for kondiens skyld. Han har lige meldt sig som stol på tirsdag."
+    "opening": "Det var en gratis prøvetime. Alligevel stod Jørgen klar med en stak tyvere.",
+    "twist": "Du var med på første række. Hvad kaldte instruktøren den øvelse, der fik Jørgen til at rive bukserne?",
+    "punch": "Jørgen vil gerne med igen på tirsdag. Denne gang har han meldt sig som stol."
   },
   {
     "id": "F09",
     "host": "finn",
-    "scene": "Du er kaldt til møde hos den lokale bedemand.",
-    "secret": "Du har forudbestilt din egen begravelse som et surprise-party.",
+    "scene": "Bedemanden har spørgsmål til din egen begravelse.",
+    "secret": "Du vil have en overraskelsesfest. Gæsterne må først opdage i kirken, at du er død.",
     "items": [
       "Balloner",
       "Målebånd",
@@ -492,22 +492,22 @@
       "Gæsteliste",
       "Kransekage"
     ],
-    "question": "Hvad skal bedemanden arrangere?",
+    "question": "Hvad har du bestilt hos bedemanden?",
     "answers": [
       "En prøvebegravelse med buffet",
       "En overraskelsesbegravelse",
       "En bisættelse med gætteleg"
     ],
     "correct": 1,
-    "opening": "Hvis folk ved, hvad der skal foregå, dukker de sgu ikke op. Det kender jeg fra min 40-års.",
-    "twist": "Sidemanden er bedemand. Fortæl, hvilken usædvanlig ting der gemmer sig i prisen for den store pakke.",
-    "punch": "Jeg fik det ned på halv pris ved at love, at det var gæsterne, der skulle springe frem."
+    "opening": "Til min 40-års kom der seks. Denne gang skal folk sgu blive til kaffen.",
+    "twist": "Du er bedemand. Fortæl, hvad familien får med i prisen, hvis de vælger luksuspakken.",
+    "punch": "Præsten har lovet at åbne låget, når de råber »Surprise!« Jeg har lovet at se overrasket ud."
   },
   {
     "id": "F10",
     "host": "finn",
-    "scene": "Du er blevet bedt om at tømme dit skab på arbejdet.",
-    "secret": "Du har drevet en lille biks med erotiske lydbøger indtalt på vestjysk.",
+    "scene": "Chefen har opdaget, at du sælger lydfiler i pausen.",
+    "secret": "Du indtaler frække lydbøger på vestjysk. Dine kolleger køber dem i frokostpausen.",
     "items": [
       "Mikrofon",
       "Prislabel",
@@ -516,22 +516,22 @@
       "USB-nøgle",
       "Manuskript"
     ],
-    "question": "Hvad har du solgt i pausen?",
+    "question": "Hvad kan man købe hos dig?",
     "answers": [
       "Ringetoner med chefens stemme",
-      "Meditation for skifteholdsfolk",
-      "Vestjysk sengekantslitteratur"
+      "Meditation for natholdet",
+      "Frække lydbøger på vestjysk"
     ],
     "correct": 2,
-    "opening": "Jeg indtalte det først på rigsdansk. Der var ingen, der troede på, jeg mente det.",
-    "twist": "Din sidemand er en fast kunde. Sig, hvad der står på den eneste anmeldelse med bare én stjerne.",
-    "punch": "Min bestseller er på syv timer. De første seks går med at få ham til at indrømme, han er lidt interesseret."
+    "opening": "Jeg glemte at slå Bluetooth fra i kantinen. Det var sådan, jeg fik de første tolv kunder.",
+    "twist": "Du er fast kunde. Læs din anmeldelse op. Hvorfor gav du kun én stjerne?",
+    "punch": "Syv timers vestjysk porno. De første seks går med at få ham til at indrømme, at han da godt ku’."
   },
   {
     "id": "F11",
     "host": "finn",
-    "scene": "Din udlejer har fundet en ombygning i kælderen.",
-    "secret": "Du lavede en swingerklub i det gamle cykelrum.",
+    "scene": "Udlejeren vil vide, hvor alle cyklerne er blevet af.",
+    "secret": "Du har lavet cykelkælderen om til en swingerklub. I åbnede i fredags.",
     "items": [
       "Nøgleskål",
       "Diskolys",
@@ -540,22 +540,22 @@
       "En stor madras",
       "Skohylde"
     ],
-    "question": "Hvad åbnede fredag aften?",
+    "question": "Hvad har du åbnet i cykelkælderen?",
     "answers": [
       "Et yogastudie",
       "En swingerklub",
       "Danmarks mindste vandrehjem"
     ],
     "correct": 1,
-    "opening": "Vi har skam overholdt husordenen. Der stod udtrykkeligt, at alle skulle tage skoene af.",
-    "twist": "Sidemanden er ny lejer. Fortæl, hvad du fik udleveret ved indgangen, og hvad du troede, det skulle bruges til.",
-    "punch": "Man kunne aflevere sine nøgler ved døren. Så var der en, der tog en ladcykel med hjem."
+    "opening": "Vi følger skam husordenen. Folk tager skoene af, inden de går ind.",
+    "twist": "Du er ny i opgangen. Hvad fik du stukket i hånden, da du gik ned for at hente din cykel?",
+    "punch": "Vi smed nøglerne i en skål. Jeg gik ned med min kone og kom op med en elcykel."
   },
   {
     "id": "F12",
     "host": "finn",
-    "scene": "Du deltager i en alvorlig klagesag på færgen.",
-    "secret": "Du har brugt kaptajnens højttaler til at slå op med din kæreste.",
+    "scene": "Du har lånt mikrofonen på færgen. Nu klager folk.",
+    "secret": "Du slog op med din kæreste over højttaleren. Alle på færgen hørte det.",
     "items": [
       "Søsygepose",
       "Ringæske",
@@ -564,22 +564,22 @@
       "Sanghæfte",
       "Billet"
     ],
-    "question": "Hvad bekendtgjorde du for passagererne?",
+    "question": "Hvad sagde du til din kæreste over højttaleren?",
     "answers": [
-      "At forholdet var slut",
-      "At du havde været utro",
-      "At du ville giftes igen"
+      "»Jeg går fra dig«",
+      "»Jeg har været dig utro«",
+      "»Skal vi gifte os igen?«"
     ],
     "correct": 0,
-    "opening": "Jeg ville have, at der skulle være vidner. Men jeg havde ikke helt regnet med to busser fra Herning.",
-    "twist": "Sidemanden var kaptajn. Gentag én besked, der kom over anlægget lige bagefter. Få den til at passe ind i din historie.",
-    "punch": "Så tog hun mikrofonen. Nu er der 214 mennesker, der ved, hvor hurtigt jeg kommer i havn."
+    "opening": "Jeg ville gerne have et par vidner. Jeg havde ikke lige set de to busser fra Herning.",
+    "twist": "Du er kaptajnen. Gentag den besked, du sendte ud til passagererne lige bagefter.",
+    "punch": "Så tog hun mikrofonen. Nu ved hele færgen, at jeg plejer at komme, før vi når ud af havnen."
   },
   {
     "id": "C01",
     "host": "connie",
-    "scene": "Du ringer til naboen.",
-    "secret": "Du har lappet Preben, din oppustelige sexdukke.",
+    "scene": "Du ringer til naboen for at aflevere hans cykelpumpe.",
+    "secret": "Du har lappet din oppustelige sexdukke, Preben. Nu holder han på luften.",
     "items": [
       "Cykelpumpe",
       "Lappegrej",
@@ -588,22 +588,22 @@
       "Sæbevand",
       "Klemme"
     ],
-    "question": "Hvad har du lappet?",
+    "question": "Hvad var der hul i?",
     "answers": [
       "En oppustelig sexdukke",
       "Et oppusteligt spabad",
       "Et par latexunderbukser"
     ],
     "correct": 0,
-    "opening": "Hej, det er mig fra nummer 12. Det holder tæt nu, men jeg ville lige vaske mundstykket.",
-    "twist": "Hele grundejerforeningen er på linjen. Formanden spørger, om det så er slut med de lyde om natten.",
-    "punch": "Jeg vil gerne have ført til referat, at Preben ikke er fremlejer."
+    "opening": "Hej, det er mig fra nummer 12. Tak for lån. Jeg vasker lige mundstykket, inden du får den igen.",
+    "twist": "Hele grundejerforeningen lytter med. Svar formanden, der spørger, om der så bliver stille om natten.",
+    "punch": "Og så vil jeg gerne have ført til referat, at Preben er en dukke. Jeg fremlejer ikke et værelse."
   },
   {
     "id": "C02",
     "host": "connie",
-    "scene": "Du vil klage over din nye seng.",
-    "secret": "Din nye seng læser jeres samlede vægt højt, hver gang I dyrker sex.",
+    "scene": "Du ringer til sengebutikken. Din nye seng larmer.",
+    "secret": "Hver gang I knalder, siger sengen højt, hvad I vejer tilsammen.",
     "items": [
       "Fjernbetjening",
       "Målebånd",
@@ -612,22 +612,22 @@
       "Sok",
       "Ørepropper"
     ],
-    "question": "Hvad gør sengen, når I går til den?",
+    "question": "Hvad gør sengen, så snart I går i gang?",
     "answers": [
-      "Spiller nationalsangen",
-      "Ringer til din mor",
-      "Siger jeres vægt højt"
+      "Den spiller nationalsangen",
+      "Den ringer til min mor",
+      "Den råber vores samlede vægt"
     ],
     "correct": 2,
-    "opening": "Den holder fint til to mennesker. Vi ville bare ønske, vi kunne slå kommentatoren fra.",
-    "twist": "Dit løbehold lytter med. Birgit vil høre, om der er en funktion, der tæller det med som motion.",
-    "punch": "Vi kan leve med tallet. Det er det lange »puha« bagefter, jeg klager over."
+    "opening": "Hej. Hvor slår man lyden fra? Vi kan jo ikke knalde, uden at hele opgangen hører det.",
+    "twist": "Nu lytter din underbo med. Han har lige fået nattevagt. Aftal, hvornår han kan sove i fred.",
+    "punch": "Tallet kan jeg godt leve med. Det er det lange »puha« bagefter, jeg er træt af."
   },
   {
     "id": "C03",
     "host": "connie",
-    "scene": "Du lægger en besked hos tatovøren.",
-    "secret": "Der står »Kun for præster« på din røv. Der skulle have stået »Kun for gæster«.",
+    "scene": "Du ringer til tatovøren. Han har skrevet forkert.",
+    "secret": "På din røv står der »Kun for præster«. Du bad om »Kun for gæster«.",
     "items": [
       "Spejl",
       "Rød kuglepen",
@@ -636,22 +636,22 @@
       "Pude",
       "Rabatkupon"
     ],
-    "question": "Hvor sidder stavefejlen?",
+    "question": "Hvor sidder tatoveringen med fejlen?",
     "answers": [
       "På inderlåret",
       "På røven",
       "På brystet"
     ],
     "correct": 1,
-    "opening": "Jeg er glad for skrifttypen. Det er den nye målgruppe, der bekymrer mig.",
-    "twist": "Menighedsrådet er kommet med på linjen. Formanden spørger, om tilbuddet gælder hele sognet.",
-    "punch": "Der står »Kun for præster« på min røv. Én lille stavefejl, og nu har jeg en venteliste."
+    "opening": "Hej. Skrifttypen er skideflot, men du har inviteret de helt forkerte mennesker.",
+    "twist": "Menighedsrådet er med på linjen. Fortæl formanden, om invitationen gælder hele sognet.",
+    "punch": "Nu står der »Kun for præster« på min røv. Og jeg har lige fået min første ansøgning om en fast stilling."
   },
   {
     "id": "C04",
     "host": "connie",
-    "scene": "Du ringer til viceværten om en dobbeltbooking.",
-    "secret": "Din kæreste havde booket vaskekælderen til en fræk aften for to.",
+    "scene": "Du ringer til viceværten. To par har booket samme tid.",
+    "secret": "I havde booket vaskekælderen til en fræk aften. Så dukkede et andet par op.",
     "items": [
       "Vaskemiddel",
       "Badekåbe",
@@ -660,22 +660,22 @@
       "Gummimåtte",
       "Bordlampe"
     ],
-    "question": "Hvor havde I planlagt en fræk aften?",
+    "question": "Hvor ville I knalde i fred?",
     "answers": [
       "I vaskekælderen",
       "I cykelskuret",
       "På tagterrassen"
     ],
     "correct": 0,
-    "opening": "Vi troede, vi havde tre kvarter for os selv. Så kom der en mand i træsko med et lagen.",
-    "twist": "Ejendommens pensionistklub lytter. Erik spørger, om det er noget, man booker på den samme tavle.",
-    "punch": "Jeg vil bare sige, at »finvask« er et helvedes misvisende navn på det program."
+    "opening": "Vi stod lige der i bar røv. Så kom der to i træsko og spurgte, om vi snart var færdige.",
+    "twist": "Erik fra pensionistklubben lytter. Forklar ham, hvordan man booker en hel aften for to.",
+    "punch": "Næste gang vælger vi finvask. Under centrifugeringen kom jeg to gange og tabte en ørering."
   },
   {
     "id": "C05",
     "host": "connie",
-    "scene": "Du vil ændre din seneste ordre fra bageren.",
-    "secret": "Du har bestilt en kage formet som et par bryster til en fratrædelsesreception.",
+    "scene": "Du ringer til bageren om kagen til chefens afsked.",
+    "secret": "Du har bestilt en kage formet som to bryster med et kirsebær på hvert.",
     "items": [
       "Flødeskum",
       "Papæske",
@@ -684,22 +684,22 @@
       "Portræt",
       "Sukkerperler"
     ],
-    "question": "Hvad forestiller kagen?",
+    "question": "Hvad skal kagen ligne?",
     "answers": [
       "En bar røv",
       "Et par bryster",
-      "En meget lang penis"
+      "En meterlang pik"
     ],
     "correct": 1,
-    "opening": "Jeg får nok alligevel brug for to ekstra hænder, når jeg skal bære den ind.",
-    "twist": "Din afgående chef er på linjen. Hun vil vide, hvordan du har fået fat i de præcise mål.",
-    "punch": "Du kan bare skære dem op som normalt. Jeg skal nok selv tage det med mandlerne i midten."
+    "opening": "Kan vi stadig nå at ændre den? Min chef vil have et billede af kagen på firmaets hjemmeside.",
+    "twist": "Din chef lytter med. Hun har set skitsen. Forklar, hvordan du fik fat i de præcise mål.",
+    "punch": "Jeg kom ind med kagen. Chefen klappede. »Endelig en, der kan huske, jeg er en D-skål!«"
   },
   {
     "id": "C06",
     "host": "connie",
-    "scene": "Du taler med taxiselskabets hittegodskontor.",
-    "secret": "Du glemte dit aftagelige overskæg på bagsædet efter en aften som pornodetektiv.",
+    "scene": "Du ringer til taxaselskabet efter en kostumefest.",
+    "secret": "Du var klædt ud som pornodetektiv. Dit falske overskæg ligger stadig i taxaen.",
     "items": [
       "Limstift",
       "Lommespejl",
@@ -708,22 +708,22 @@
       "Kam",
       "Sort handske"
     ],
-    "question": "Hvad faldt af dig i taxaen?",
+    "question": "Hvad faldt af dig på bagsædet?",
     "answers": [
-      "Et kunstigt øjenbryn",
-      "En hårtot fra parykken",
+      "Et falsk øjenbryn",
+      "En tot af min paryk",
       "Et falsk overskæg"
     ],
     "correct": 2,
-    "opening": "Hvis I finder en sort, behåret stribe på bagsædet, vil jeg gerne lige høres, inden I støvsuger.",
-    "twist": "Din kørelærer lytter. Han vil vide, om du stadig benytter den teknik, han lærte dig til at bakke ind.",
-    "punch": "Jeg kan godt bevise, det er mit. Der mangler en halv centimeter, hvor min date nyste."
+    "opening": "Har I støvsuget bilen? Jeg glemte noget sort og behåret på bagsædet. Jeg skal bruge det i aften.",
+    "twist": "Chaufføren lytter med. Han vil vide, hvorfor din date også leder efter sine underbukser.",
+    "punch": "Det er mit overskæg. Der mangler en tot til venstre. Den sidder stadig i min dates lynlås."
   },
   {
     "id": "C07",
     "host": "connie",
-    "scene": "Du ringer til ejendomsmægleren efter et åbent hus.",
-    "secret": "Du har glemt din vibrator i bestikskuffen under oprydningen.",
+    "scene": "Du ringer til mægleren efter åbent hus. Noget summer.",
+    "secret": "Du gemte din vibrator i bestikskuffen. Nu kan køberne høre den ude fra entréen.",
     "items": [
       "Batterier",
       "Grydeske",
@@ -732,22 +732,22 @@
       "Muffinform",
       "Lommelygte"
     ],
-    "question": "Hvor har du gemt det, der summer?",
+    "question": "Hvor i køkkenet ligger vibratoren?",
     "answers": [
       "I emhætten",
       "I bestikskuffen",
       "I fryseren"
     ],
     "correct": 1,
-    "opening": "Det fulgte ikke med, da jeg købte lejligheden. Jeg vil gerne have, at det fremgår af salgsopstillingen.",
-    "twist": "Køberne lytter med. De byder 25.000 over prisen, hvis du vil lade den blive og vise, hvordan den virker.",
-    "punch": "Jeg burde have lagt den sammen med stavblenderen. Så havde de ikke spurgt."
+    "opening": "Hvis de spørger, hvad der summer, så sig, at jeg henter den. Den følger ikke med lejligheden.",
+    "twist": "Køberne lytter med. De byder 25.000 ekstra, hvis du giver en demonstration. Giv dem et modbud.",
+    "punch": "Jeg kunne høre, det var tredje gear. Alle teskeerne spillede med."
   },
   {
     "id": "C08",
     "host": "connie",
-    "scene": "Du ringer til dit forsikringsselskab.",
-    "secret": "Din robotstøvsuger er kørt ud på altanen med en dildo på ryggen.",
+    "scene": "Du ringer til forsikringen. Der ligger en dildo i gården.",
+    "secret": "Du spændte dildoen fast på din robotstøvsuger. Den kørte ud på altanen og tabte den.",
     "items": [
       "Velcrobånd",
       "Mobiloplader",
@@ -756,22 +756,22 @@
       "Moppe",
       "Fodskammel"
     ],
-    "question": "Hvad forsvandt ud på altanen?",
+    "question": "Hvad havde du spændt dildoen fast på?",
     "answers": [
       "En robotstøvsuger",
       "En fjernstyret bil",
       "En elektrisk kørestol"
     ],
     "correct": 0,
-    "opening": "Jeg havde aldrig forestillet mig, at den selv kunne komme over dørtrinnet. Og slet ikke med passager.",
-    "twist": "Connie har fat i din nabo nedenunder. Han vil gerne vide, om han kan beholde den ene af delene.",
-    "punch": "Der står faktisk i appen, at den har gjort 43 kvadratmeter og én underbo tilfreds."
+    "opening": "Jeg troede ikke, den kunne klare dørtrinnet. Og slet ikke med en halv meter gummi på ryggen.",
+    "twist": "Din underbo er nu med i røret. Forklar, hvorfor han skal kvittere for modtagelsen.",
+    "punch": "Appen påstår, den har klaret hele stuen. Underboen siger, den også nåede at ordne ham."
   },
   {
     "id": "C09",
     "host": "connie",
-    "scene": "Du efterlyser en bestemt lyd hos en radiovært.",
-    "secret": "Du vil have en skuespillers falske orgasme som lyd på dit vækkeur.",
+    "scene": "Du ringer til radiostudiet, da hørespillet er slut.",
+    "secret": "Du vil vækkes af skuespillerens falske orgasme. Du mangler bare optagelsen.",
     "items": [
       "Optager",
       "En gammel telefon",
@@ -780,22 +780,22 @@
       "Hovedtelefoner",
       "Sangbog"
     ],
-    "question": "Hvilken lyd skal vække dig i morgen?",
+    "question": "Hvilken lyd vil du bruge som vækkeur?",
     "answers": [
-      "Et voldsomt snork",
-      "En højlydt prut",
+      "Et øredøvende snork",
+      "En rigtig lang prut",
       "En falsk orgasme"
     ],
     "correct": 2,
-    "opening": "Jeg hørte det i jeres hørespil. Nu kan jeg næsten ikke vente med at stå op.",
-    "twist": "Connie lukker skuespilleren ind i studiet. Forklar, hvorfor lyden skal vare mindst 30 sekunder.",
-    "punch": "Nu gider jeg faktisk vågne. Jeg ligger bare og trykker »udsæt« med ni minutters mellemrum."
+    "opening": "Hej. Kan I sende mig de sidste ti sekunder? Helst uden ham, der går direkte over til vejrudsigten.",
+    "twist": "Nu lytter skuespilleren med. Bed om en længere udgave, der kan få dig ud af sengen på en mandag.",
+    "punch": "Min kæreste hørte straks, at orgasmen var falsk. »Det er jo den, jeg bruger om tirsdagen.«"
   },
   {
     "id": "C10",
     "host": "connie",
-    "scene": "Du ringer til din ven om lørdagens udklædningsfest.",
-    "secret": "Du mødte op i en heldragt med et kæmpe hul bagpå.",
+    "scene": "Du ringer til en ven om billederne fra kostumefesten.",
+    "secret": "Din heldragt var flækket over røven. Det opdagede du først på fællesbilledet.",
     "items": [
       "Sikkerhedsnåle",
       "Paryk",
@@ -804,22 +804,22 @@
       "Sakseetui",
       "Bælte"
     ],
-    "question": "Hvor var der hul i dragten?",
+    "question": "Hvor var din dragt flækket?",
     "answers": [
       "Lige på røven",
-      "Lige i skridtet",
-      "Midt på brystet"
+      "Midt i skridtet",
+      "Foran på brystet"
     ],
     "correct": 0,
-    "opening": "Set forfra vandt jeg førstepræmien. Så bad fotografen mig om at vende mig.",
-    "twist": "Connie har koblet din nye svigerfar på. Han spørger, om det er det samme billede, han har set på sit dartsted.",
-    "punch": "Jeg var klædt ud som månen. Det var egentlig meningen, at det kun skulle være en halv."
+    "opening": "Slet det billede. Jeg kunne bare mærke, det trak. Jeg anede ikke, at man kunne se så meget.",
+    "twist": "Din nye svigerfar lytter med. Forklar ham, hvorfor det billede nu hænger over dartskiven på kroen.",
+    "punch": "Jeg var klædt ud som en halvmåne. Så bukkede jeg mig, og det blev fuldmåne."
   },
   {
     "id": "C11",
     "host": "connie",
-    "scene": "Du vil opsige et abonnement hos en netbutik.",
-    "secret": "Du får en ny buttplug i postkassen hver måned.",
+    "scene": "Du ringer til en sexbutik for at opsige dit abonnement.",
+    "secret": "Du får en ny buttplug hver måned. Hver gang er den lidt større end den sidste.",
     "items": [
       "Målebånd",
       "Haveslange",
@@ -828,22 +828,22 @@
       "Glidecreme",
       "Dørstopper"
     ],
-    "question": "Hvad bliver sendt til dig hver måned?",
+    "question": "Hvad kommer der med posten hver måned?",
     "answers": [
       "En dildo",
       "En buttplug",
       "Et sæt brystklemmer"
     ],
     "correct": 1,
-    "opening": "Jeg troede, at »voks med opgaven« var noget, I skrev for sjov.",
-    "twist": "Postbuddet lytter med. Han spørger, om du vil overveje at skifte til en større postkasse inden påske.",
-    "punch": "Jeg har nået december. Jeg kan nu holde en terrassedør åben i stiv kuling."
+    "opening": "Hej. Jeg vil gerne melde mig ud. Nu forstår jeg, hvad I mener med »Voks med opgaven«.",
+    "twist": "Postbuddet lytter med. Fortæl, hvor decemberpakken skal hen, hvis den ikke kan komme ind ad døren.",
+    "punch": "Den fra januar passede fint i røven. Den fra december holder nu min terrassedør åben i stiv kuling."
   },
   {
     "id": "C12",
     "host": "connie",
-    "scene": "Du er ved at bestille en sang til guldbrylluppet.",
-    "secret": "Du har booket en operasanger til at synge din fars første sms til din mor.",
+    "scene": "Du bestiller en operasanger til dine forældres guldbryllup.",
+    "secret": "Sangeren skal synge den allerførste sms, din far sendte til din mor.",
     "items": [
       "Guldramme",
       "Tastatur",
@@ -852,15 +852,15 @@
       "Papirlommetørklæde",
       "Sangskjuler"
     ],
-    "question": "Hvad har du sat musik til?",
+    "question": "Hvad skal operasangeren synge?",
     "answers": [
-      "En erotisk indkøbsliste",
+      "En fræk indkøbsliste",
       "Et brev fra kommunen",
-      "Din fars første sms til din mor"
+      "Min fars første sms til min mor"
     ],
     "correct": 2,
-    "opening": "Der er kun fire ord, så jeg tænker, at vi gentager omkvædet et par gange.",
-    "twist": "Connie forbinder dig med hele familien. Din mor hævder, at den oprindelige tekst også indeholdt tre billeder.",
-    "punch": "Han sang »Er du stadig vågen?« i syv minutter. Det er personlig rekord for far."
+    "opening": "Ja, hele teksten er på fire ord. Kan du få det til at vare, til de har båret isen ind?",
+    "twist": "Nu lytter din mor med. Hun vil have fællessang. Fortæl hende, hvem der skal tage de høje toner.",
+    "punch": "Han sang »Er du stadig vågen?« i syv minutter. Så længe har far aldrig holdt mor vågen."
   }
 ]

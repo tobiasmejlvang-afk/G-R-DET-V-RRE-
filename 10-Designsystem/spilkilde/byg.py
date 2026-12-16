@@ -8,7 +8,7 @@ def uri(path):
  return 'data:'+mime+';base64,'+base64.b64encode(path.read_bytes()).decode('ascii')
 def doc(path):return (base/path).read_text(encoding="utf-8")
 def js(j):return json.dumps(j,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
-cli=argparse.ArgumentParser(description='Byg GØR DET VÆRRE! 1.1.0 lokalt')
+cli=argparse.ArgumentParser(description='Byg GØR DET VÆRRE! 1.1.1 lokalt')
 cli.add_argument('--tools-only', action='store_true',help='Opdatér kun galleri og kortværksted')
 cli.add_argument('--game-only', action='store_true',help='Opdatér kun spillet')
 cli.add_argument('--portable', type=Path, help='Ekstra selvstændig HTML uden eksterne genveje')
@@ -57,10 +57,10 @@ out='''<!doctype html><html lang="da"><head><meta charset="UTF-8"><meta name="vi
 <script>
 const data='''+js(data)+';\n'+(here/'spil.js').read_text(encoding='utf-8')+'</script></body></html>'
 out=out.replace('</style>',extra_css+'</style>',1).replace('<script>\nconst data=','<script>'+rules+'</script>\n<script>\nconst data=',1)
-out=out.replace('<title>Gør det værre!','<meta name="application-version" content="1.1.0"><title>GØR DET VÆRRE!')
+out=out.replace('<title>Gør det værre!','<meta name="application-version" content="1.1.1"><title>GØR DET VÆRRE!')
 if 'window.GDV' not in out and 'root.GDV' not in out:raise RuntimeError('Fælles validering mangler')
 (base/'Spil.html').write_text(out,encoding='utf-8')
 if args.portable:
     if args.portable.resolve() == (base/'Spil.html').resolve():raise ValueError('Vælg en separat fil')
     args.portable.write_text(out.replace('isStandalone:false','isStandalone:true',1), encoding='utf-8')
-print('GØR DET VÆRRE! 1.1.0',len(data['cards']),'+',len(data['adult']),'kort')
+print('GØR DET VÆRRE! 1.1.1',len(data['cards']),'+',len(data['adult']),'kort')

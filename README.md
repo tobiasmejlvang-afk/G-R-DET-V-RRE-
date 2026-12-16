@@ -1,20 +1,28 @@
-# GØR DET VÆRRE! · 1.1.0
+# GØR DET VÆRRE! · 1.1.1
 
 **Dårlige forklaringer. Endnu dårligere selskab.**
 
 For 3–8 voksne på én skærm. I kan spille med eller uden alkohol. Et pas koster aldrig point.
 
-## Spil i browseren
+[Spil nu](https://tobiasmejlvang-afk.github.io/G-R-DET-V-RRE-/Spil.html) · [Forside og værktøjer](https://tobiasmejlvang-afk.github.io/G-R-DET-V-RRE-/) · [Hent 1.1.1](https://github.com/tobiasmejlvang-afk/G-R-DET-V-RRE-/releases/tag/v1.1.1)
 
-[Start GØR DET VÆRRE!](https://tobiasmejlvang-afk.github.io/G-R-DET-V-RRE-/Spil.html) · [Forside og værktøjer](https://tobiasmejlvang-afk.github.io/G-R-DET-V-RRE-/) · [Hent version 1.1.0](https://github.com/tobiasmejlvang-afk/G-R-DET-V-RRE-/releases/tag/v1.1.0)
+## Kort til højtlæsning
 
-På web skal filen hentes første gang. Vil du spille uden forbindelse, så hent den selvstændige HTML-fil til din enhed. Webudgaven og lokale filer har hver deres browserlager. Tag egne kort med som JSON.
+Alle kort i denne tekstudgave er omskrevet. Spil direkte i [Spil.html](Spil.html) eller åbn [forsiden](Start.html). Kortsamlingen har samme kortnumre, rekvisitter og svarplaceringer som i 1.1.0.
+
+- [Grundpakken til print](07-Print/36-kort.pdf) indeholder 36 kort.
+- [Under disken til print](07-Print/Under-disken-108-kort.pdf) indeholder 108 kort.
+- [Begge pakker til print](07-Print/Alle-144-kort.pdf) indeholder alle 144 kort på 48 A4-ark.
+
+Læs situationen, spørgsmålet og de tre svar højt. Åbningsreplikken er et forslag. Giv fortælleren et benspænd, hvis I har lyst. Med Finn læser vidnet sin egen opgave. Med Connie spiller fortælleren et telefonopkald og får en ny lytter. Vent med slutreplikken til efter afsløringen.
+
+Kortfilerne i 06-Kort kan også indlæses i en ældre udgave via **Egne kort**. Har I selv redigeret et kort med samme nummer, så gem jeres egen kopi som JSON først. Vælg **Egne kort uden grundpakken**, hvis I kun vil trække fra den fil, I har indlæst.
 
 ## Kom i gang
 
 Pak hele ZIP-filen ud. Åbn [Start.html](Start.html) i en nyere browser med JavaScript. Herfra er der adgang til spil, kortværksted, rekvisitter, print, invitationer og designguide.
 
-Vil I kun spille, kan I åbne [Spil.html](Spil.html) direkte. Den separate fil `Gor-det-vaerre-1.1.0.html` kan også kopieres alene til en telefon eller tablet. Vælg en browser til at åbne filen, hvis filhåndteringens forhåndsvisning ikke afvikler JavaScript. Alle spillets kort, billeder, skrifter, ikoner og lyde ligger i filen. Genveje til de øvrige værktøjer findes i den komplette pakke.
+Vil I kun spille, kan I åbne [Spil.html](Spil.html) direkte. Den separate fil `Gor-det-vaerre-1.1.1.html` kan også kopieres alene til en telefon eller tablet. Vælg en browser til at åbne filen, hvis filhåndteringens forhåndsvisning ikke afvikler JavaScript. Alle spillets kort, billeder, skrifter, ikoner og lyde ligger i filen. Genveje til de øvrige værktøjer findes i den komplette pakke.
 
 1. Tryk **Start et spil** og skriv navnene i bordrækkefølge. Tilføj op til otte spillere.
 2. Vælg 1–3 omgange. Med **Alle tre** og tre omgange får hver spiller en tur med hver vært i den fulde grundpakke.
@@ -42,22 +50,23 @@ Gem altid en ekstra JSON-kopi af jeres egne kort. Lokal lagring kan være knytte
 
 ## Print og ekstra materiale
 
-[Print og invitationer](Start.html#materialer) samler grundkort, blanke kort, stemmekort, pointark, regler, 8 A4-ark med 200 rekvisitbrikker og en redigerbar invitation. Print i faktisk størrelse. De 108 ekstrakort er digitale. Se også [designguiden](Designguide.pdf) og det oprindelige bonusspil [Kvitteringen, tak!](12-Bonus/Kvitteringen-tak.html).
+[Print og invitationer](Start.html#materialer) samler grundkort, blanke kort, stemmekort, pointark, regler, 8 A4-ark med 200 rekvisitbrikker og en redigerbar invitation. Print i faktisk størrelse. Grundkortene og de 108 ekstrakort kan printes hver for sig eller samlet. Se også [designguiden](Designguide.pdf) og det oprindelige bonusspil [Kvitteringen, tak!](12-Bonus/Kvitteringen-tak.html).
 
 ## Genbyg og kontrollér
 
 Spillet kan spilles direkte. Kun genbygning kræver Python 3.10 eller nyere. Kør fra mappen med `Start.html`. På Windows kan `python` erstattes med `py -3`.
 
 ```text
-python 10-Designsystem/spilkilde/byg.py --portable Gor-det-vaerre-1.1.0.html
+python 10-Designsystem/spilkilde/byg.py --portable Gor-det-vaerre-1.1.1.html
 node tests/kortdata.cjs
 node tests/spilmotor.cjs
 node tests/lagring.cjs
 python tests/medier.py .
+python 10-Designsystem/spilkilde/tryk.py
 python tests/tryk.py
 ```
 
-Byggeren opdaterer `Spil.html` og de markerede datablokke i galleriet og værkstedet. Redigér spillet i `10-Designsystem/spilkilde`, reglerne i `10-Designsystem/kortdata.js` og kortfilerne i `06-Kort`. Illustrationernes katalog er `05-Grafik/rekvisitter.json`. Brug `--game-only` eller `--tools-only` ved afgrænsede ændringer. Medietesten kræver Pillow og printtesten pypdf. Skriftlicenser findes i `03-Skrifter`.
+Byggeren opdaterer `Spil.html` og de markerede datablokke i galleriet og værkstedet. Redigér spillet i `10-Designsystem/spilkilde`, reglerne i `10-Designsystem/kortdata.js` og kortfilerne i `06-Kort`. Illustrationernes katalog er `05-Grafik/rekvisitter.json`. Brug `--game-only` eller `--tools-only` ved afgrænsede ændringer. Medietesten kræver Pillow og printtesten pypdf. Nye PDF-filer dannes med reportlab og pypdf. Skriftlicenser findes i `03-Skrifter`.
 
 Til den valgfrie browserprøve kræves Node.js og Playwright med Chromium. Kør `node tests/browser.cjs` for alle prøver eller f.eks. `node tests/browser.cjs gameFlow layout`. Miljøvariablen `GDV_BROWSER` kan sættes til `msedge`, hvis Microsoft Edge er installeret. `GDV_FILE` kan pege på en separat spilfil. Testen bruger en isoleret browserprofil med fiktive navne og gemmer kortvarigt skærmbilleder og rapporter i den viste midlertidige mappe.
 

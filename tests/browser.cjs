@@ -68,7 +68,7 @@ async function session(browser, test, mobile = true) {
     const start = Date.now();
     const response=await p.goto(url, { timeout: 90000 });
     if (!offline) assert.equal(response.status(),200);
-    assert.equal(await p.locator('meta[name=application-version]').getAttribute('content'),'1.1.0');
+    assert.equal(await p.locator('meta[name=application-version]').getAttribute('content'),'1.1.1');
     await stage('home');
     const stats = reports[test.name] = {browser: browser.version(), offline, loadMs: Date.now() - start};
     await test({p, a, snap, stage, setup, click, print, stats});
