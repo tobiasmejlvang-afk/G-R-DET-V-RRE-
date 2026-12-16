@@ -42,7 +42,7 @@ const props=readJSON('05-Grafik/rekvisitter.json');
 for (const name of ['05-Grafik/Rekvisitter.html','06-Kort/Kortvaerksted.html','Spil.html']){
  const content=read(name);
  assert.ok(content.replace('propSVG:JSON.parse(document.getElementById("gdv-vectors").textContent),','').includes(read('10-Designsystem/kortdata.js').trim().replace('root.GDV=Object.freeze({',name==='Spil.html'?'root.GDV=Object.freeze({':'root.GDV=Object.freeze({...JSON.parse(document.getElementById("gdv-library").textContent),')),name);
- if(name.startsWith('05-')){
+ if(name!=='Spil.html'){
    const vectors=JSON.parse(content.match(/<script id="gdv-vectors" type="application\/json">([^]*?)<\/script>/)[1]);
    assert.equal(Object.keys(vectors).length,200);
    for(const p of props)assert.equal(vectors[p.file],read('05-Grafik/Rekvisitter/'+p.file+'.svg'));

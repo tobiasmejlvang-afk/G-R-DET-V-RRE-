@@ -241,6 +241,17 @@ dialog .ic{width:22px;height:22px;background:none}
   }
   root.GDV=Object.freeze({...JSON.parse(document.getElementById("gdv-library").textContent),propSVG:JSON.parse(document.getElementById("gdv-vectors").textContent),validate,parse,serialize,maxBytes,maxCards,limits,key,isStandalone:false});
 })(globalThis);
+
+// Begge værktøjer genbruger én lokal billedadresse pr. motiv, så filtrering
+// og skift mellem kort ikke udløser en strøm af nye billedkald.
+const propImages = new Map();
+function propImage(file){
+  if(!propImages.has(file)){
+    const blob=new Blob([GDV.propSVG[file]],{type:'image/svg+xml;charset=utf-8'});
+    propImages.set(file,URL.createObjectURL(blob));
+  }
+  return propImages.get(file);
+}
 </script>
 <!--/KORTDATA-->
 <script>
@@ -248,7 +259,7 @@ dialog .ic{width:22px;height:22px;background:none}
 const g = id => document.getElementById(id);
 const tag = p => String(p.id).padStart(3,'0');
 const norm = text => GDV.key(text).replaceAll('å','aa').replaceAll('æ','ae').replaceAll('ø','oe');
-const img = x => 'Rekvisitter/'+x.file+'.svg';
+const img = x => propImage(x.file);
 const cards = new Map([...GDV.base,...GDV.adult].map(c=>[c.id,c]));
 const extras = new Map(GDV.props.map(p=>[GDV.key(p.name),[]]));
 for(const c of GDV.adult) for(const name of c.items) extras.get(GDV.key(name))?.push(c.id);

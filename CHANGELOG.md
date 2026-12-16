@@ -1,5 +1,9 @@
 # GØR DET VÆRRE! · 1.1.1
 
+## Webrettelse efter udgivelsen af 1.1.1
+
+- Rekvisitkassen og Kortværkstedet viser nu de 200 motiver direkte fra siden. Det forebygger manglende billeder, når mange motiver skal vises samtidig.
+
 ## Kort til højtlæsning
 
 - Alle 36 grundkort og 108 kort i Under disken har fået ny ordlyd. Den hemmelige tekst beskriver, hvad der skete. Åbningen hjælper fortælleren i gang, og sidste replik kommer efter gættet.

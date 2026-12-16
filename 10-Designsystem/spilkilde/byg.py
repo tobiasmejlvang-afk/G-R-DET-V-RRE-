@@ -16,6 +16,7 @@ args=cli.parse_args()
 catalog=dict(base=json.loads(doc('06-Kort/kort.json')),adult=json.loads(doc('06-Kort/Under-disken-18plus.json')),props=json.loads(doc('05-Grafik/rekvisitter.json')))
 rules=doc('10-Designsystem/kortdata.js')
 if not args.game_only:
+    vectors={p['file']:doc('05-Grafik/Rekvisitter/'+p['file']+'.svg') for p in catalog['props']}
     (base/'index.html').write_bytes((base/'Start.html').read_bytes())
     for path in ['05-Grafik/Rekvisitter.html','06-Kort/Kortvaerksted.html']:
         start,end='<!--KORTDATA-->','<!--/KORTDATA-->'
@@ -27,10 +28,20 @@ if not args.game_only:
         suffix=rest.split(end,1)[-1]
         library='<script id="gdv-library" type="application/json">'+js(catalog)+'</script>'
         api=rules.replace('root.GDV=Object.freeze({','root.GDV=Object.freeze({...JSON.parse(document.getElementById("gdv-library").textContent),')
-        if path.startswith('05-Grafik/'):
-            vectors={p['file']:doc('05-Grafik/Rekvisitter/'+p['file']+'.svg') for p in catalog['props']}
-            library+='\n<script id="gdv-vectors" type="application/json">'+js(vectors)+'</script>'
-            api=api.replace('...JSON.parse(document.getElementById("gdv-library").textContent),','...JSON.parse(document.getElementById("gdv-library").textContent),propSVG:JSON.parse(document.getElementById("gdv-vectors").textContent),')
+        library+='\n<script id="gdv-vectors" type="application/json">'+js(vectors)+'</script>'
+        api=api.replace('...JSON.parse(document.getElementById("gdv-library").textContent),','...JSON.parse(document.getElementById("gdv-library").textContent),propSVG:JSON.parse(document.getElementById("gdv-vectors").textContent),')
+        api+="""
+// Begge værktøjer genbruger én lokal billedadresse pr. motiv, så filtrering
+// og skift mellem kort ikke udløser en strøm af nye billedkald.
+const propImages = new Map();
+function propImage(file){
+  if(!propImages.has(file)){
+    const blob=new Blob([GDV.propSVG[file]],{type:'image/svg+xml;charset=utf-8'});
+    propImages.set(file,URL.createObjectURL(blob));
+  }
+  return propImages.get(file);
+}
+"""
         (base/path).write_text(prefix+start+'\n'+library+'\n<script>'+api+'</script>\n'+end+suffix,encoding='utf-8')
         print('Indlejret bibliotek i',path)
 if args.tools_only:raise SystemExit(0)
