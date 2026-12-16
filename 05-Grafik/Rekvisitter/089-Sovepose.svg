@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Sovepose</title>
+<desc id="d">Turkis sovepose med hætte, isolerende kamre og gul lynlås.</desc>
+<defs>
+<linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff2b3"/><stop offset="20%" stop-color="#ffc24f"/><stop offset="40%" stop-color="#ffc92a"/><stop offset="60%" stop-color="#ef7813"/><stop offset="80%" stop-color="#ab390a"/><stop offset="100%" stop-color="#ff9c26"/></linearGradient>
+<linearGradient id="ash" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#303a68"/><stop offset="25%" stop-color="#464065"/><stop offset="50%" stop-color="#302347"/><stop offset="75%" stop-color="#18142f"/><stop offset="100%" stop-color="#562454"/></linearGradient>
+<linearGradient id="jade" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#b9ffeb"/><stop offset="20%" stop-color="#35ecd1"/><stop offset="40%" stop-color="#00c3b9"/><stop offset="60%" stop-color="#007489"/><stop offset="80%" stop-color="#103c58"/><stop offset="100%" stop-color="#19bbcb"/></linearGradient>
+<linearGradient id="jadex" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#b9ffeb"/><stop offset="20%" stop-color="#35ecd1"/><stop offset="40%" stop-color="#00c3b9"/><stop offset="60%" stop-color="#007489"/><stop offset="80%" stop-color="#103c58"/><stop offset="100%" stop-color="#19bbcb"/></linearGradient>
+<linearGradient id="purple" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ecaaff"/><stop offset="20%" stop-color="#c372ff"/><stop offset="40%" stop-color="#9e40f7"/><stop offset="60%" stop-color="#4d259e"/><stop offset="80%" stop-color="#1e1755"/><stop offset="100%" stop-color="#7665ec"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(256 249) scale(0.966) translate(-256 -256)">
+<g id="sovepose" transform="rotate(19 256 256)" >
+<rect x="130" y="27" width="252" height="455" rx="111" fill="url(#jade)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<ellipse cx="256" cy="142" rx="107" ry="94" fill="url(#ash)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<ellipse cx="256" cy="134" rx="89" ry="71" fill="url(#purple)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<g id="kammer-4" transform="translate(0 396) rotate(0) scale(1)" >
+<rect x="129" y="0" width="254" height="86" rx="40" fill="url(#jadex)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M147 41Q148 11 179 11H286" fill="none" stroke="#90ffff" stroke-width="6" opacity="1"/>
+<path d="M344 14Q371 30 355 60" fill="none" stroke="#18448a" stroke-width="5" opacity="1"/>
+</g>
+<g id="kammer-3" transform="translate(0 338) rotate(0) scale(1)" >
+<rect x="129" y="0" width="254" height="81" rx="40" fill="url(#jadex)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M147 41Q148 11 179 11H286" fill="none" stroke="#90ffff" stroke-width="6" opacity="1"/>
+<path d="M344 14Q371 30 355 60" fill="none" stroke="#18448a" stroke-width="5" opacity="1"/>
+</g>
+<g id="kammer-2" transform="translate(0 280) rotate(0) scale(1)" >
+<rect x="129" y="0" width="254" height="81" rx="40" fill="url(#jadex)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M147 41Q148 11 179 11H286" fill="none" stroke="#90ffff" stroke-width="6" opacity="1"/>
+<path d="M344 14Q371 30 355 60" fill="none" stroke="#18448a" stroke-width="5" opacity="1"/>
+</g>
+<g id="kammer-1" transform="translate(0 222) rotate(0) scale(1)" >
+<rect x="129" y="0" width="254" height="81" rx="40" fill="url(#jadex)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M147 41Q148 11 179 11H286" fill="none" stroke="#90ffff" stroke-width="6" opacity="1"/>
+<path d="M344 14Q371 30 355 60" fill="none" stroke="#18448a" stroke-width="5" opacity="1"/>
+</g>
+<g id="kammer-0" transform="translate(0 164) rotate(0) scale(1)" >
+<rect x="129" y="0" width="254" height="81" rx="40" fill="url(#jadex)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M147 41Q148 11 179 11H286" fill="none" stroke="#90ffff" stroke-width="6" opacity="1"/>
+<path d="M344 14Q371 30 355 60" fill="none" stroke="#18448a" stroke-width="5" opacity="1"/>
+</g>
+<path d="M307 177V459" fill="none" stroke="#1b0928" stroke-width="16" opacity="1"/>
+<path d="M307 177V459" fill="none" stroke="url(#gold)" stroke-width="10" opacity="1"/>
+<rect x="293" y="174" width="29" height="53" rx="11" fill="url(#gold)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="307" cy="213" rx="5" ry="6" fill="#1b0928" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M143 115Q148 52 229 40" fill="none" stroke="#90ffff" stroke-width="7" opacity="1"/>
+</g>
+<path transform="translate(246 102) rotate(11) scale(0.5)" fill="#fffafb" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(268.5 79.5) rotate(11) scale(0.185)" fill="#90ffff" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(272 422) rotate(11) scale(0.48)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Dun fra en pude</title>
+<desc id="d">To luftige dun fra en pude med buede skafter og blanke faner.</desc>
+<defs>
+<linearGradient id="purple" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ecaaff"/><stop offset="20%" stop-color="#c372ff"/><stop offset="40%" stop-color="#9e40f7"/><stop offset="60%" stop-color="#4d259e"/><stop offset="80%" stop-color="#1e1755"/><stop offset="100%" stop-color="#7665ec"/></linearGradient>
+<linearGradient id="cloud" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="20%" stop-color="#fef7ff"/><stop offset="40%" stop-color="#e3f6ff"/><stop offset="60%" stop-color="#b6c7f7"/><stop offset="80%" stop-color="#7974b5"/><stop offset="100%" stop-color="#f1a4da"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(249 264) scale(0.99) translate(-256 -256)">
+<g id="dun-1" transform="translate(373 338) rotate(31) scale(0.7)" >
+<path d="M-7 125C-95 110 -114 51 -107 -7L-69 27Q-100 -33 -73 -81L-53 -53C-46 -125 6 -154 69 -182C51 -130 85 -83 26 -20L66 -44C99 13 61 46 30 55L71 53Q77 93 -7 125Z" fill="url(#purple)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M-6 105Q-55 85 -73 47L-27 70Q-55 33 -59 -27L-27 7Q-40 -76 50 -148Q5 -45 -6 105" fill="#ffffff" stroke="none" stroke-width="0" opacity="0.51"/>
+<path d="M-46 182Q-13 147 -9 81Q-5 -54 51 -138" fill="none" stroke="#1b0928" stroke-width="10" opacity="1"/>
+<path d="M-46 182Q-11 147 -7 81Q-4 -54 51 -138" fill="none" stroke="#ff73d3" stroke-width="6" opacity="1"/>
+<path d="M-35 -82Q-18 -120 39 -154 M-92 19Q-88 63 -44 91" fill="none" stroke="#fffafb" stroke-width="6" opacity="1"/>
+</g>
+<g id="dun-2" transform="translate(214 221) rotate(13) scale(1.26)" >
+<path d="M-7 125C-95 110 -114 51 -107 -7L-69 27Q-100 -33 -73 -81L-53 -53C-46 -125 6 -154 69 -182C51 -130 85 -83 26 -20L66 -44C99 13 61 46 30 55L71 53Q77 93 -7 125Z" fill="url(#cloud)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M-6 105Q-55 85 -73 47L-27 70Q-55 33 -59 -27L-27 7Q-40 -76 50 -148Q5 -45 -6 105" fill="#ffffff" stroke="none" stroke-width="0" opacity="0.51"/>
+<path d="M-46 182Q-13 147 -9 81Q-5 -54 51 -138" fill="none" stroke="#1b0928" stroke-width="10" opacity="1"/>
+<path d="M-46 182Q-11 147 -7 81Q-4 -54 51 -138" fill="none" stroke="#90ffff" stroke-width="6" opacity="1"/>
+<path d="M-35 -82Q-18 -120 39 -154 M-92 19Q-88 63 -44 91" fill="none" stroke="#fffafb" stroke-width="6" opacity="1"/>
+</g>
+<path transform="translate(145 134) rotate(11) scale(0.52)" fill="#fffafb" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(168.4 110.6) rotate(11) scale(0.1924)" fill="#90ffff" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(366 365) rotate(11) scale(0.5)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

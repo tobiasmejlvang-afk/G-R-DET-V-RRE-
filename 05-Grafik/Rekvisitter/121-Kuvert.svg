@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="da" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d">
+<title id="t">Kuvert</title>
+<desc id="d">Kuvert med røde og blå luftpoststriber og laksegl med hjerte.</desc>
+<defs>
+<linearGradient id="hot" x2="1" y2="1"><stop offset="0%" stop-color="#ffcdf3"/><stop offset="14%" stop-color="#ff83d5"/><stop offset="29%" stop-color="#ff3e8e"/><stop offset="43%" stop-color="#ff026b"/><stop offset="57%" stop-color="#c10662"/><stop offset="71%" stop-color="#800951"/><stop offset="86%" stop-color="#560944"/><stop offset="100%" stop-color="#f971dc"/></linearGradient>
+<linearGradient id="red" x2="0" y2="1"><stop offset="0%" stop-color="#ff7dd1"/><stop offset="17%" stop-color="#ff5a55"/><stop offset="33%" stop-color="#ff053c"/><stop offset="50%" stop-color="#d90232"/><stop offset="67%" stop-color="#90052f"/><stop offset="83%" stop-color="#690325"/><stop offset="100%" stop-color="#ff1363"/></linearGradient>
+<linearGradient id="paper" x2="1" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="17%" stop-color="#fffef9"/><stop offset="33%" stop-color="#ffe9ee"/><stop offset="50%" stop-color="#f1c6e8"/><stop offset="67%" stop-color="#c2b7e0"/><stop offset="83%" stop-color="#7f93c7"/><stop offset="100%" stop-color="#95dffd"/></linearGradient>
+<linearGradient id="milk" x2="1" y2="0"><stop offset="0%" stop-color="#cea5e4"/><stop offset="17%" stop-color="#fff6fd"/><stop offset="33%" stop-color="#fffef7"/><stop offset="50%" stop-color="#ffdcec"/><stop offset="67%" stop-color="#d9b3cf"/><stop offset="83%" stop-color="#9782bf"/><stop offset="100%" stop-color="#c7ebff"/></linearGradient>
+<linearGradient id="gold" x2="1" y2="1"><stop offset="0%" stop-color="#ff9c6e"/><stop offset="13%" stop-color="#ffffa6"/><stop offset="25%" stop-color="#fffde1"/><stop offset="38%" stop-color="#ffd248"/><stop offset="50%" stop-color="#ff9838"/><stop offset="63%" stop-color="#c84c1f"/><stop offset="75%" stop-color="#7d1b32"/><stop offset="88%" stop-color="#ff6c3e"/><stop offset="100%" stop-color="#ffee87"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(256 256) scale(0.89803) translate(-256.00 -256.00)">
+<g id="kuvert-1" transform="rotate(-13 256 256)">
+<rect x="38" y="106" width="436" height="300" rx="21" fill="url(#paper)" stroke="#1b0928" stroke-width="10" opacity="1"/>
+<path d="M46 390L256 208L467 390Q467 401 445 401H62Q43 401 46 390Z" fill="url(#milk)" stroke="#524570" stroke-width="5" opacity="1"/>
+<path d="M42 129Q42 109 64 109H448Q470 109 470 129L285 299Q256 328 227 299Z" fill="url(#paper)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M59 128H425" fill="none" stroke="#fffafb" stroke-width="7" opacity="1"/>
+<path d="M64 388H424" fill="none" stroke="#70faff" stroke-width="5" opacity="1"/>
+<path d="M65 136L227 286M447 131L284 282" fill="none" stroke="#ff71d0" stroke-width="4" opacity="1"/>
+<path d="M89 128l-15 17" fill="none" stroke="#ee1756" stroke-width="9" opacity="1"/>
+<path d="M131 128l-15 17" fill="none" stroke="#1268c9" stroke-width="9" opacity="1"/>
+<path d="M173 128l-15 17" fill="none" stroke="#ee1756" stroke-width="9" opacity="1"/>
+<path d="M215 128l-15 17" fill="none" stroke="#1268c9" stroke-width="9" opacity="1"/>
+<path d="M257 128l-15 17" fill="none" stroke="#ee1756" stroke-width="9" opacity="1"/>
+<path d="M299 128l-15 17" fill="none" stroke="#1268c9" stroke-width="9" opacity="1"/>
+<path d="M341 128l-15 17" fill="none" stroke="#ee1756" stroke-width="9" opacity="1"/>
+<path d="M383 128l-15 17" fill="none" stroke="#1268c9" stroke-width="9" opacity="1"/>
+<path d="M425 128l-15 17" fill="none" stroke="#ee1756" stroke-width="9" opacity="1"/>
+<ellipse cx="256" cy="269" rx="64" ry="64" fill="url(#red)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<ellipse cx="256" cy="269" rx="49" ry="49" fill="url(#hot)" stroke="#55083d" stroke-width="4" opacity="1"/>
+<path d="M256 304Q203 264 224 245Q241 231 256 250Q271 231 288 245Q309 264 256 304Z" fill="url(#gold)" stroke="#55083d" stroke-width="4" opacity="1"/>
+<g id="glimt-2" transform="translate(210 234) rotate(10) scale(0.5)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="glimt-3" transform="translate(398 375) rotate(10) scale(0.36)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+</g>
+</g>
+</svg>

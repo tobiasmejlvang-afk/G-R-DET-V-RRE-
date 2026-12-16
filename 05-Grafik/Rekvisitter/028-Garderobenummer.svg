@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Garderobenummer</title>
+<desc id="d">Rødt garderobemærke med forkromet ring og nummer 74.</desc>
+<defs>
+<linearGradient id="steelY" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#362940"/><stop offset="14%" stop-color="#c190bc"/><stop offset="29%" stop-color="#ffffff"/><stop offset="43%" stop-color="#9982a2"/><stop offset="57%" stop-color="#44335a"/><stop offset="71%" stop-color="#c2effc"/><stop offset="86%" stop-color="#49d9ff"/><stop offset="100%" stop-color="#483671"/></linearGradient>
+<linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fd8c27"/><stop offset="14%" stop-color="#fff696"/><stop offset="29%" stop-color="#fffff4"/><stop offset="43%" stop-color="#ffd15a"/><stop offset="57%" stop-color="#c44412"/><stop offset="71%" stop-color="#7c271f"/><stop offset="86%" stop-color="#ffb42a"/><stop offset="100%" stop-color="#fff796"/></linearGradient>
+<linearGradient id="hot" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ff829d"/><stop offset="17%" stop-color="#ff3650"/><stop offset="33%" stop-color="#ff184a"/><stop offset="50%" stop-color="#a40632"/><stop offset="67%" stop-color="#640530"/><stop offset="83%" stop-color="#e20861"/><stop offset="100%" stop-color="#ff7dd6"/></linearGradient>
+<linearGradient id="red" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#911044"/><stop offset="14%" stop-color="#ff1743"/><stop offset="29%" stop-color="#ff5437"/><stop offset="43%" stop-color="#ff1328"/><stop offset="57%" stop-color="#b60834"/><stop offset="71%" stop-color="#661432"/><stop offset="86%" stop-color="#d01251"/><stop offset="100%" stop-color="#ff57b0"/></linearGradient>
+<linearGradient id="white" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fffffe"/><stop offset="25%" stop-color="#fff2fa"/><stop offset="50%" stop-color="#e1deff"/><stop offset="75%" stop-color="#c1c2ed"/><stop offset="100%" stop-color="#a197c6"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(33.28 13.12) scale(0.93776)">
+<g id="nummer" transform="rotate(20 256 256)" >
+<ellipse cx="253" cy="120" rx="92" ry="91" fill="none" stroke="#1b0928" stroke-width="35" opacity="1"/>
+<ellipse cx="253" cy="120" rx="92" ry="91" fill="none" stroke="url(#steelY)" stroke-width="22" opacity="1"/>
+<path d="M173 119Q176 46 240 36M328 88Q343 138 311 175" fill="none" stroke="#fffafb" stroke-width="4" opacity="1"/>
+<path d="M132 213L201 128H304L385 214V430Q385 479 328 479H165Q127 479 127 433Z" fill="url(#hot)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M145 218L209 144H300L366 218V427Q366 460 327 460H176Q145 460 145 427Z" fill="url(#red)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="253" cy="191" rx="37" ry="35" fill="url(#gold)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="253" cy="191" rx="23" ry="21" fill="#1b0928" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M214 36Q152 70 170 150Q181 202 260 202" fill="none" stroke="#1b0928" stroke-width="31" opacity="1"/>
+<path d="M214 36Q152 70 170 150Q181 202 260 202" fill="none" stroke="url(#steelY)" stroke-width="22" opacity="1"/>
+<path d="M167 145Q188 202 241 198" fill="none" stroke="#fffafb" stroke-width="4" opacity="1"/>
+<path d="M154 237V413Q154 449 194 449M352 236V409" fill="none" stroke="#ffb4bc" stroke-width="5" opacity="1"/>
+<rect x="169" y="249" width="173" height="149" rx="10" fill="url(#white)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M193 293H246L208 365M310 361V282L269 338H324" fill="none" stroke="#1b0928" stroke-width="17" opacity="1"/>
+<path transform="translate(335 194) rotate(11) scale(0.52)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(181 59) rotate(11) scale(0.46)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="da" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d">
+<title id="t">Cykelbukser</title>
+<desc id="d">Sorte polstrede cykelshorts med pink og blå felter.</desc>
+<defs>
+<linearGradient id="hot" x2="1" y2="1"><stop offset="0%" stop-color="#ffcdf3"/><stop offset="14%" stop-color="#ff83d5"/><stop offset="29%" stop-color="#ff3e8e"/><stop offset="43%" stop-color="#ff026b"/><stop offset="57%" stop-color="#c10662"/><stop offset="71%" stop-color="#800951"/><stop offset="86%" stop-color="#560944"/><stop offset="100%" stop-color="#f971dc"/></linearGradient>
+<linearGradient id="blue" x2="1" y2="1"><stop offset="0%" stop-color="#edfaff"/><stop offset="14%" stop-color="#5ff9ff"/><stop offset="29%" stop-color="#0fd3ff"/><stop offset="43%" stop-color="#0982da"/><stop offset="57%" stop-color="#1d37a4"/><stop offset="71%" stop-color="#251d75"/><stop offset="86%" stop-color="#5718a5"/><stop offset="100%" stop-color="#b499ff"/></linearGradient>
+<linearGradient id="paper" x2="1" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="17%" stop-color="#fffef9"/><stop offset="33%" stop-color="#ffe9ee"/><stop offset="50%" stop-color="#f1c6e8"/><stop offset="67%" stop-color="#c2b7e0"/><stop offset="83%" stop-color="#7f93c7"/><stop offset="100%" stop-color="#95dffd"/></linearGradient>
+<linearGradient id="black" x2="1" y2="0"><stop offset="0%" stop-color="#271435"/><stop offset="17%" stop-color="#625275"/><stop offset="33%" stop-color="#3a3456"/><stop offset="50%" stop-color="#211738"/><stop offset="67%" stop-color="#12112a"/><stop offset="83%" stop-color="#281c49"/><stop offset="100%" stop-color="#56497a"/></linearGradient>
+<linearGradient id="blackv" x2="0" y2="1"><stop offset="0%" stop-color="#915285"/><stop offset="20%" stop-color="#50486a"/><stop offset="40%" stop-color="#302946"/><stop offset="60%" stop-color="#22173b"/><stop offset="80%" stop-color="#0b0c1e"/><stop offset="100%" stop-color="#584779"/></linearGradient>
+<linearGradient id="vinyl" x2="1" y2="1"><stop offset="0%" stop-color="#b84a97"/><stop offset="17%" stop-color="#625484"/><stop offset="33%" stop-color="#373256"/><stop offset="50%" stop-color="#1f1a3b"/><stop offset="67%" stop-color="#101529"/><stop offset="83%" stop-color="#332f66"/><stop offset="100%" stop-color="#7aefff"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(256 256) scale(1.02482) translate(-240.64 -250.88)">
+<g id="cykelbukser-1" transform="rotate(6 256 256)">
+<path d="M111 69Q256 108 401 69Q456 209 467 412L285 445L256 285L227 445L45 412Q56 209 111 69Z" fill="url(#black)" stroke="#1b0928" stroke-width="10" opacity="1"/>
+<path d="M111 69Q256 103 401 69L411 114Q256 152 101 114Z" fill="url(#blackv)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M121 81Q256 109 390 81" fill="none" stroke="#ff71d0" stroke-width="4" opacity="1"/>
+<path d="M131 121Q171 226 240 286L221 407M381 121Q351 226 272 286L291 407" fill="none" stroke="#524570" stroke-width="6" opacity="1"/>
+<g id="bukseben-2" transform="translate(0 0)">
+<path d="M99 118Q149 230 89 355L54 351Q68 205 99 118Z" fill="url(#hot)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M52 357L235 389L227 445L45 412Z" fill="url(#hot)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M59 369L226 398" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M58 406L217 434" fill="none" stroke="#ff71d0" stroke-width="5" opacity="1"/>
+<path d="M89 199L66 315" fill="none" stroke="#ff71d0" stroke-width="5" opacity="1"/>
+<path d="M146 311L190 329L181 341L139 321Z" fill="#ff71d0" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="bukseben-3" transform="translate(512 0) scale(-1 1)">
+<path d="M99 118Q149 230 89 355L54 351Q68 205 99 118Z" fill="url(#blue)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M52 357L235 389L227 445L45 412Z" fill="url(#blue)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M59 369L226 398" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M58 406L217 434" fill="none" stroke="#70faff" stroke-width="5" opacity="1"/>
+<path d="M89 199L66 315" fill="none" stroke="#70faff" stroke-width="5" opacity="1"/>
+<path d="M146 311L190 329L181 341L139 321Z" fill="#70faff" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<path d="M201 135Q255 145 311 135L286 215L256 259L226 215Z" fill="url(#vinyl)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M216 143Q248 151 291 144" fill="none" stroke="#524570" stroke-width="4" opacity="1"/>
+<g id="stjerne-4" transform="translate(257 178) rotate(-12) scale(0.54)">
+<path d="M0 -50L14 -16L48 -15L22 7L30 42L0 23L-30 42L-22 7L-48 -15L-14 -16Z" fill="url(#paper)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+</g>
+<g id="glimt-5" transform="translate(116 93) rotate(10) scale(0.44)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+</g>
+</g>
+</svg>

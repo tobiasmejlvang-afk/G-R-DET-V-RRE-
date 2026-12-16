@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Bikinitop</title>
+<desc id="d">Pink bikinitop med hvide prikker og en rød sløjfe.</desc>
+<defs>
+<linearGradient id="hot" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ff829d"/><stop offset="17%" stop-color="#ff3650"/><stop offset="33%" stop-color="#ff184a"/><stop offset="50%" stop-color="#a40632"/><stop offset="67%" stop-color="#640530"/><stop offset="83%" stop-color="#e20861"/><stop offset="100%" stop-color="#ff7dd6"/></linearGradient>
+<linearGradient id="red" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#911044"/><stop offset="14%" stop-color="#ff1743"/><stop offset="29%" stop-color="#ff5437"/><stop offset="43%" stop-color="#ff1328"/><stop offset="57%" stop-color="#b60834"/><stop offset="71%" stop-color="#661432"/><stop offset="86%" stop-color="#d01251"/><stop offset="100%" stop-color="#ff57b0"/></linearGradient>
+<linearGradient id="pink" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#febabf"/><stop offset="20%" stop-color="#ff49b9"/><stop offset="40%" stop-color="#ff1780"/><stop offset="60%" stop-color="#a60060"/><stop offset="80%" stop-color="#600850"/><stop offset="100%" stop-color="#fb40ad"/></linearGradient>
+<linearGradient id="white" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fffffe"/><stop offset="25%" stop-color="#fff2fa"/><stop offset="50%" stop-color="#e1deff"/><stop offset="75%" stop-color="#c1c2ed"/><stop offset="100%" stop-color="#a197c6"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(-14.17 -3.39) scale(1.02727)">
+<g id="bikinitop" transform="rotate(-7 256 256)" >
+<path d="M146 166C200 29 288 1 373 171" fill="none" stroke="#1b0928" stroke-width="26" opacity="1"/>
+<path d="M146 166C200 29 288 1 373 171" fill="none" stroke="url(#pink)" stroke-width="15" opacity="1"/>
+<path d="M62 352Q248 422 453 352" fill="none" stroke="#1b0928" stroke-width="39" opacity="1"/>
+<path d="M62 352Q248 422 453 352" fill="none" stroke="url(#red)" stroke-width="25" opacity="1"/>
+<g id="skaal1" transform="translate(256 0) scale(1 1)" >
+<path d="M-16 347 C-32 233 -91 121 -116 116 C-141 114 -228 231 -213 321 Q-175 394 -16 347Z" fill="url(#pink)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M-205 303Q-207 212 -130 133M-170 348Q-88 371 -23 342" fill="none" stroke="#ffbfc3" stroke-width="5" opacity="1"/>
+<ellipse cx="-126" cy="164" rx="13" ry="13" fill="url(#white)" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="-151" cy="210" rx="13" ry="13" fill="url(#white)" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="-99" cy="208" rx="13" ry="13" fill="url(#white)" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="-172" cy="256" rx="13" ry="13" fill="url(#white)" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="-127" cy="252" rx="13" ry="13" fill="url(#white)" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="-77" cy="251" rx="13" ry="13" fill="url(#white)" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="-160" cy="307" rx="13" ry="13" fill="url(#white)" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="-109" cy="302" rx="13" ry="13" fill="url(#white)" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="-56" cy="303" rx="13" ry="13" fill="url(#white)" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="skaal2" transform="translate(256 0) scale(-1 1)" >
+<path d="M-16 347 C-32 233 -91 121 -116 116 C-141 114 -228 231 -213 321 Q-175 394 -16 347Z" fill="url(#pink)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M-205 303Q-207 212 -130 133M-170 348Q-88 371 -23 342" fill="none" stroke="#ffbfc3" stroke-width="5" opacity="1"/>
+<ellipse cx="-126" cy="164" rx="13" ry="13" fill="url(#white)" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="-151" cy="210" rx="13" ry="13" fill="url(#white)" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="-99" cy="208" rx="13" ry="13" fill="url(#white)" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="-172" cy="256" rx="13" ry="13" fill="url(#white)" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="-127" cy="252" rx="13" ry="13" fill="url(#white)" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="-77" cy="251" rx="13" ry="13" fill="url(#white)" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="-160" cy="307" rx="13" ry="13" fill="url(#white)" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="-109" cy="302" rx="13" ry="13" fill="url(#white)" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="-56" cy="303" rx="13" ry="13" fill="url(#white)" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<path d="M256 346C165 243 145 401 247 354L183 440L220 434L234 458L257 356L309 449L315 419L355 415L271 352C364 386 353 246 256 346Z" fill="url(#hot)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M209 321L244 345M274 345L322 319" fill="none" stroke="#420c43" stroke-width="6" opacity="1"/>
+<rect x="238" y="322" width="37" height="48" rx="13" fill="url(#red)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M246 331V357" fill="none" stroke="#fffafb" stroke-width="4" opacity="1"/>
+<path transform="translate(104 188) rotate(11) scale(0.46)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(408 357) rotate(11) scale(0.32)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</g>
+</svg>

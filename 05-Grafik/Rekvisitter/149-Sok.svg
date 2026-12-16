@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Sok</title>
+<desc id="d">En pink sok med blå tå og hæl, ribstrikket kant og guldstriber.</desc>
+<defs>
+<linearGradient id="pink" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ff69ee"/><stop offset="25%" stop-color="#ff1bb5"/><stop offset="50%" stop-color="#a90c77"/><stop offset="75%" stop-color="#57085b"/><stop offset="100%" stop-color="#ff56d8"/></linearGradient>
+<linearGradient id="cold" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#8cffff"/><stop offset="20%" stop-color="#09d5ff"/><stop offset="40%" stop-color="#067bf2"/><stop offset="60%" stop-color="#253288"/><stop offset="80%" stop-color="#1c1860"/><stop offset="100%" stop-color="#35bfff"/></linearGradient>
+<linearGradient id="aqua" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#d1ffff"/><stop offset="25%" stop-color="#45e7ff"/><stop offset="50%" stop-color="#1080f4"/><stop offset="75%" stop-color="#442681"/><stop offset="100%" stop-color="#eb39b1"/></linearGradient>
+</defs>
+<g id="sok" transform="translate(14 8) rotate(19 256 256)" >
+<path d="M185 54H381L368 288Q383 356 341 378L174 463Q86 494 61 412Q48 358 114 327L198 278Z" fill="url(#pink)" stroke="#1b0928" stroke-width="10" opacity="1"/>
+<path d="M112 328Q160 355 175 461Q90 499 61 412Q48 358 112 328Z" fill="url(#cold)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M368 268Q252 279 274 411L341 378Q383 356 368 268Z" fill="url(#cold)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<rect x="170" y="44" width="226" height="76" rx="15" fill="url(#aqua)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M185 57v47" fill="none" stroke="#fffafb" stroke-width="4" opacity="0.65"/>
+<path d="M200 57v47" fill="none" stroke="#fffafb" stroke-width="4" opacity="0.65"/>
+<path d="M215 57v47" fill="none" stroke="#fffafb" stroke-width="4" opacity="0.65"/>
+<path d="M230 57v47" fill="none" stroke="#fffafb" stroke-width="4" opacity="0.65"/>
+<path d="M245 57v47" fill="none" stroke="#fffafb" stroke-width="4" opacity="0.65"/>
+<path d="M260 57v47" fill="none" stroke="#fffafb" stroke-width="4" opacity="0.65"/>
+<path d="M275 57v47" fill="none" stroke="#fffafb" stroke-width="4" opacity="0.65"/>
+<path d="M290 57v47" fill="none" stroke="#fffafb" stroke-width="4" opacity="0.65"/>
+<path d="M305 57v47" fill="none" stroke="#fffafb" stroke-width="4" opacity="0.65"/>
+<path d="M320 57v47" fill="none" stroke="#fffafb" stroke-width="4" opacity="0.65"/>
+<path d="M335 57v47" fill="none" stroke="#fffafb" stroke-width="4" opacity="0.65"/>
+<path d="M350 57v47" fill="none" stroke="#fffafb" stroke-width="4" opacity="0.65"/>
+<path d="M365 57v47" fill="none" stroke="#fffafb" stroke-width="4" opacity="0.65"/>
+<path d="M380 57v47" fill="none" stroke="#fffafb" stroke-width="4" opacity="0.65"/>
+<path d="M200 148H369M201 172H367" fill="none" stroke="#ffda67" stroke-width="13" opacity="1"/>
+<path d="M212 198L216 280 M74 408Q67 370 105 350" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path transform="translate(263 210) rotate(11) scale(0.48)" fill="#fff2b0" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(327 233) rotate(11) scale(0.48)" fill="#fff2b0" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(248 278) rotate(11) scale(0.48)" fill="#fff2b0" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(200 347) rotate(11) scale(0.48)" fill="#fff2b0" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(340 76) rotate(11) scale(0.52)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(356.38 58.32) rotate(11) scale(0.1716)" fill="#72ffff" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(130 437) rotate(11) scale(0.4)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

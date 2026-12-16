@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="da" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d">
+<title id="t">Kaffekop</title>
+<desc id="d">Hvid kaffekop med damp, pink kant og en kaffebønne på siden.</desc>
+<defs>
+<linearGradient id="silver" x2="1" y2="1"><stop offset="0%" stop-color="#723671"/><stop offset="13%" stop-color="#f1e7ff"/><stop offset="25%" stop-color="#ffffff"/><stop offset="38%" stop-color="#95c3db"/><stop offset="50%" stop-color="#617099"/><stop offset="63%" stop-color="#38334c"/><stop offset="75%" stop-color="#675a8a"/><stop offset="88%" stop-color="#a3e5ff"/><stop offset="100%" stop-color="#d17ccc"/></linearGradient>
+<linearGradient id="paper" x2="1" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="17%" stop-color="#fffef9"/><stop offset="33%" stop-color="#ffe9ee"/><stop offset="50%" stop-color="#f1c6e8"/><stop offset="67%" stop-color="#c2b7e0"/><stop offset="83%" stop-color="#7f93c7"/><stop offset="100%" stop-color="#95dffd"/></linearGradient>
+<linearGradient id="milk" x2="1" y2="0"><stop offset="0%" stop-color="#cea5e4"/><stop offset="17%" stop-color="#fff6fd"/><stop offset="33%" stop-color="#fffef7"/><stop offset="50%" stop-color="#ffdcec"/><stop offset="67%" stop-color="#d9b3cf"/><stop offset="83%" stop-color="#9782bf"/><stop offset="100%" stop-color="#c7ebff"/></linearGradient>
+<linearGradient id="leather" x2="1" y2="1"><stop offset="0%" stop-color="#ffb277"/><stop offset="17%" stop-color="#cc5a34"/><stop offset="33%" stop-color="#a32937"/><stop offset="50%" stop-color="#771734"/><stop offset="67%" stop-color="#3f0b2b"/><stop offset="83%" stop-color="#711438"/><stop offset="100%" stop-color="#ff407a"/></linearGradient>
+<linearGradient id="gold" x2="1" y2="1"><stop offset="0%" stop-color="#ff9c6e"/><stop offset="13%" stop-color="#ffffa6"/><stop offset="25%" stop-color="#fffde1"/><stop offset="38%" stop-color="#ffd248"/><stop offset="50%" stop-color="#ff9838"/><stop offset="63%" stop-color="#c84c1f"/><stop offset="75%" stop-color="#7d1b32"/><stop offset="88%" stop-color="#ff6c3e"/><stop offset="100%" stop-color="#ffee87"/></linearGradient>
+<linearGradient id="ribbon" x2="0" y2="1"><stop offset="0%" stop-color="#f36cbc"/><stop offset="17%" stop-color="#ffccc6"/><stop offset="33%" stop-color="#ff699f"/><stop offset="50%" stop-color="#ff0d80"/><stop offset="67%" stop-color="#b60166"/><stop offset="83%" stop-color="#60074f"/><stop offset="100%" stop-color="#fa2eac"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(256 256) scale(0.97876) translate(-263.68 -241.92)">
+<g id="kaffekop-1" transform="rotate(-6 256 256)">
+<path d="M355 228C508 171 490 367 336 352" fill="none" stroke="#1b0928" stroke-width="58" opacity="1"/>
+<path d="M355 228C508 171 490 367 336 352" fill="none" stroke="url(#silver)" stroke-width="44" opacity="1"/>
+<path d="M355 228C508 171 490 367 336 352" fill="none" stroke="#fffafb" stroke-width="9.68" opacity="0.7"/>
+<ellipse cx="226" cy="397" rx="200" ry="58" fill="url(#paper)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<ellipse cx="226" cy="397" rx="157" ry="39" fill="url(#silver)" stroke="#524570" stroke-width="5" opacity="1"/>
+<path d="M54 193Q63 431 222 423Q379 431 390 193Z" fill="url(#milk)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M72 241Q222 314 374 241Q368 288 345 329Q215 379 97 329Q79 304 72 241Z" fill="url(#ribbon)" stroke="#55083d" stroke-width="5" opacity="1"/>
+<ellipse cx="222" cy="192" rx="168" ry="64" fill="url(#paper)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<ellipse cx="222" cy="192" rx="143" ry="49" fill="url(#leather)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="222" cy="206" rx="125" ry="32" fill="#55172a" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M126 195Q221 160 311 193" fill="none" stroke="#e89d67" stroke-width="6" opacity="1"/>
+<path d="M101 248Q103 335 157 374" fill="none" stroke="#fffafb" stroke-width="9" opacity="1"/>
+<path d="M116 423Q264 461 381 410" fill="none" stroke="#fffafb" stroke-width="6" opacity="1"/>
+<path d="M218 74C144 123 287 123 207 181C243 134 122 118 218 74Z" fill="url(#paper)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M294 24C173 89 335 103 263 160C287 105 165 82 294 24Z" fill="url(#paper)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<ellipse cx="224" cy="315" rx="48" ry="48" fill="url(#gold)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<g id="boenne-2" transform="translate(224 315) rotate(33) scale(1)">
+<ellipse cx="0" cy="0" rx="25" ry="36" fill="url(#leather)" stroke="#55083d" stroke-width="4" opacity="1"/>
+<path d="M-6 -31Q19 0 -7 33" fill="none" stroke="#fff2a1" stroke-width="4" opacity="1"/>
+</g>
+<g id="glimt-3" transform="translate(117 146) rotate(10) scale(0.46)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="glimt-4" transform="translate(409 219) rotate(10) scale(0.46)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+</g>
+</g>
+</svg>

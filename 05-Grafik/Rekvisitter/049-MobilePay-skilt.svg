@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">MobilePay-skilt</title>
+<desc id="d">Blåt bordskilt med en mobiltelefon og et stiliseret M uden betalingsoplysninger.</desc>
+<defs>
+<linearGradient id="chrome" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#2c1743"/><stop offset="9%" stop-color="#945f92"/><stop offset="19%" stop-color="#fff8fc"/><stop offset="28%" stop-color="#b59aba"/><stop offset="45%" stop-color="#504467"/><stop offset="50%" stop-color="#292442"/><stop offset="65%" stop-color="#977994"/><stop offset="80%" stop-color="#f2fbff"/><stop offset="88%" stop-color="#75dfff"/><stop offset="96%" stop-color="#5d416f"/><stop offset="100%" stop-color="#260f2c"/></linearGradient>
+<linearGradient id="blue" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#99f8ff"/><stop offset="25%" stop-color="#12dbff"/><stop offset="50%" stop-color="#009bf9"/><stop offset="75%" stop-color="#3355db"/><stop offset="100%" stop-color="#16235e"/></linearGradient>
+<linearGradient id="pearl" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff9fd"/><stop offset="25%" stop-color="#fffce3"/><stop offset="50%" stop-color="#d7efff"/><stop offset="75%" stop-color="#9fb2da"/><stop offset="100%" stop-color="#6f6291"/></linearGradient>
+<linearGradient id="coal" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#7c6ba1"/><stop offset="20%" stop-color="#3c345d"/><stop offset="40%" stop-color="#312347"/><stop offset="60%" stop-color="#1d1730"/><stop offset="80%" stop-color="#171120"/><stop offset="100%" stop-color="#563450"/></linearGradient>
+</defs>
+<g id="rekvisit-49" transform="translate(-12.70 -5.06) scale(1.03468)">
+<g id="skilt" transform="" >
+<path d="M290 81L361 75L467 411L367 401L319 301H245Z" fill="url(#coal)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M268 90L357 84L444 391L336 369Z" fill="url(#blue)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<rect x="52" y="407" width="402" height="46" rx="16" fill="url(#chrome)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<g id="betaling" transform="skewX(-9) translate(52 0)" >
+<rect x="70" y="52" width="304" height="378" rx="21" fill="url(#blue)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<rect x="86" y="68" width="272" height="340" rx="14" fill="url(#pearl)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<rect x="145" y="92" width="155" height="251" rx="20" fill="url(#coal)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<rect x="158" y="116" width="129" height="195" rx="9" fill="url(#pearl)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="221" cy="327" rx="7" ry="7" fill="#fffafb" stroke="#1b0928" stroke-width="1" opacity="1"/>
+<ellipse cx="220" cy="177" rx="44" ry="44" fill="url(#blue)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M199 192V158L221 182L242 158V192" fill="none" stroke="#fffafb" stroke-width="10" opacity="1"/>
+<path d="M182 242H267M206 264H242" fill="none" stroke="#394adf" stroke-width="9" opacity="1"/>
+<path d="M121 372H320" fill="none" stroke="#4831be" stroke-width="13" opacity="1"/>
+<path d="M82 124V81H159" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+</g>
+<path transform="translate(112 93) rotate(11) scale(0.52)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(351 323) rotate(11) scale(0.5)" fill="#81fcff" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Haveslange</title>
+<desc id="d">Oprullet grøn haveslange med riller, mundstykke og messingkobling.</desc>
+<defs>
+<linearGradient id="night" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#676098"/><stop offset="25%" stop-color="#2b224f"/><stop offset="50%" stop-color="#18132f"/><stop offset="75%" stop-color="#080924"/><stop offset="100%" stop-color="#292050"/></linearGradient>
+<linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff9b8"/><stop offset="25%" stop-color="#ffd341"/><stop offset="50%" stop-color="#ff9d20"/><stop offset="75%" stop-color="#b03c0d"/><stop offset="100%" stop-color="#5d1938"/></linearGradient>
+<linearGradient id="brass" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#a6432e"/><stop offset="20%" stop-color="#fff293"/><stop offset="40%" stop-color="#ffb01f"/><stop offset="60%" stop-color="#ad4a1b"/><stop offset="80%" stop-color="#ffe55a"/><stop offset="100%" stop-color="#ff9223"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(19 33) scale(0.93)">
+<g id="haveslange" transform="rotate(9 256 256)" >
+<path d="M429 274C437 57 42 79 58 299C70 520 436 478 410 267C396 99 89 125 107 301C124 474 394 419 357 256C323 122 131 194 155 297C176 382 279 375 305 271Q319 203 260 128" fill="none" stroke="#1b0928" stroke-width="51" opacity="1"/>
+<path d="M429 274C437 57 42 79 58 299C70 520 436 478 410 267C396 99 89 125 107 301C124 474 394 419 357 256C323 122 131 194 155 297C176 382 279 375 305 271Q319 203 260 128" fill="none" stroke="#066863" stroke-width="36" opacity="1"/>
+<path d="M429 274C437 57 42 79 58 299C70 520 436 478 410 267C396 99 89 125 107 301C124 474 394 419 357 256C323 122 131 194 155 297C176 382 279 375 305 271Q319 203 260 128" fill="none" stroke="#0ebc91" stroke-width="27.3" opacity="1"/>
+<path d="M429 274C437 57 42 79 58 299C70 520 436 478 410 267C396 99 89 125 107 301C124 474 394 419 357 256C323 122 131 194 155 297C176 382 279 375 305 271Q319 203 260 128" fill="none" stroke="#9bffb0" stroke-width="5.95" opacity="0.78"/>
+<g id="mundstykke" transform="rotate(-40 255 135)" >
+<rect x="215" y="94" width="83" height="70" rx="12" fill="url(#brass)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<rect x="218" y="36" width="78" height="79" rx="10" fill="url(#night)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M229 48v53" fill="none" stroke="#703d71" stroke-width="4" opacity="1"/>
+<path d="M240 48v53" fill="none" stroke="#703d71" stroke-width="4" opacity="1"/>
+<path d="M251 48v53" fill="none" stroke="#703d71" stroke-width="4" opacity="1"/>
+<path d="M262 48v53" fill="none" stroke="#703d71" stroke-width="4" opacity="1"/>
+<path d="M273 48v53" fill="none" stroke="#703d71" stroke-width="4" opacity="1"/>
+<path d="M284 48v53" fill="none" stroke="#703d71" stroke-width="4" opacity="1"/>
+<rect x="206" y="4" width="103" height="43" rx="9" fill="url(#gold)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M218 15h77" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<rect x="398" y="239" width="67" height="81" rx="12" fill="url(#night)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<rect x="391" y="308" width="80" height="40" rx="10" fill="url(#brass)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M405 252V296" fill="none" stroke="#55f6ff" stroke-width="4" opacity="1"/>
+</g>
+<path transform="translate(222 113) rotate(11) scale(0.48)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(95 309) rotate(11) scale(0.44)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(364 390) rotate(11) scale(0.38)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

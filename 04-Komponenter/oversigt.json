@@ -1,0 +1,1963 @@
+{
+  "ikoner": [
+    {
+      "key": "hjem",
+      "label": "Hjem",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "tilbage",
+      "label": "Tilbage",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "frem",
+      "label": "Frem",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "luk",
+      "label": "Luk",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "menu",
+      "label": "Menu",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "indstillinger",
+      "label": "Indstillinger",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "hjaelp",
+      "label": "Hjælp",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "fuldskaerm",
+      "label": "Fuld skærm",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "lyd-til",
+      "label": "Lyd til",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "lyd-fra",
+      "label": "Lyd fra",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "start",
+      "label": "Start",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "pause",
+      "label": "Pause",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "omspil",
+      "label": "Spil igen",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "spring-over",
+      "label": "Spring over",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "plus",
+      "label": "Tilføj",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "minus",
+      "label": "Fjern",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "tjek",
+      "label": "Valgt",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "slet",
+      "label": "Slet",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "skriv",
+      "label": "Skriv selv",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "bland",
+      "label": "Bland",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "spiller",
+      "label": "Spiller",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "gruppe",
+      "label": "Spillere",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "tid",
+      "label": "Nedtælling",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "skjul",
+      "label": "Skjul",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "vis",
+      "label": "Vis",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "laas",
+      "label": "Lås",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "tale",
+      "label": "Fortælling",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "afstemning",
+      "label": "Afstemning",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "point",
+      "label": "Point",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "vinder",
+      "label": "Vinder",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "kort",
+      "label": "Kortbunke",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "mission",
+      "label": "Mission",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "benspaend",
+      "label": "Benspænd",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "terning",
+      "label": "Tilfældigt valg",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "chili",
+      "label": "Bjarne Brandvarm",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "flamme",
+      "label": "Ekstra stærk",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "isterning",
+      "label": "Finn på Is",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "jeton",
+      "label": "Jeton",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "telefon",
+      "label": "Medhør",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "kirsebaer",
+      "label": "Connie Cocktail",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "kasse",
+      "label": "Rekvisitkasse",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "soeg",
+      "label": "Søg",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "hent",
+      "label": "Hent fil",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "indlaes",
+      "label": "Indlæs fil",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "print",
+      "label": "Print",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "kopi",
+      "label": "Duplikér",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "advarsel",
+      "label": "Advarsel",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "fortryd",
+      "label": "Fortryd",
+      "w": 24,
+      "h": 24,
+      "text": "",
+      "ink": null,
+      "pad": null
+    }
+  ],
+  "bjarne": [
+    {
+      "key": "knap-primaer",
+      "label": "Primær knap",
+      "w": 300,
+      "h": 60,
+      "text": "Skjul svaret",
+      "ink": "#190918",
+      "pad": [
+        20,
+        53
+      ]
+    },
+    {
+      "key": "knap-primaer-trykket",
+      "label": "Primær knap · trykket",
+      "w": 300,
+      "h": 60,
+      "text": "Skjul svaret",
+      "ink": "#190918",
+      "pad": [
+        20,
+        53
+      ]
+    },
+    {
+      "key": "knap-primaer-inaktiv",
+      "label": "Primær knap · inaktiv",
+      "w": 300,
+      "h": 60,
+      "text": "Vælg to ting",
+      "ink": "#E6BED3",
+      "pad": [
+        20,
+        53
+      ]
+    },
+    {
+      "key": "knap-sekundaer",
+      "label": "Sekundær knap",
+      "w": 300,
+      "h": 60,
+      "text": "Se facit",
+      "ink": "#E6BED3",
+      "pad": [
+        20,
+        53
+      ]
+    },
+    {
+      "key": "knap-benspaend",
+      "label": "Værtens knap",
+      "w": 300,
+      "h": 60,
+      "text": "Gør det værre!",
+      "ink": "#FFF8ED",
+      "pad": [
+        20,
+        53
+      ]
+    },
+    {
+      "key": "knap-tilbage",
+      "label": "Tilbageknap",
+      "w": 300,
+      "h": 60,
+      "text": "Tilbage",
+      "ink": "#E6BED3",
+      "pad": [
+        53,
+        20
+      ]
+    },
+    {
+      "key": "tal-1",
+      "label": "Talmarkør 1",
+      "w": 48,
+      "h": 48,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "svar-1",
+      "label": "Svar 1",
+      "w": 328,
+      "h": 64,
+      "text": "I hundelemmen",
+      "ink": "#FFF8ED",
+      "pad": [
+        65,
+        17
+      ]
+    },
+    {
+      "key": "tal-2",
+      "label": "Talmarkør 2",
+      "w": 48,
+      "h": 48,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "svar-2",
+      "label": "Svar 2",
+      "w": 328,
+      "h": 64,
+      "text": "I en havestol",
+      "ink": "#FFF8ED",
+      "pad": [
+        65,
+        17
+      ]
+    },
+    {
+      "key": "tal-3",
+      "label": "Talmarkør 3",
+      "w": 48,
+      "h": 48,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "svar-3",
+      "label": "Svar 3",
+      "w": 328,
+      "h": 64,
+      "text": "I tørretumbleren",
+      "ink": "#FFF8ED",
+      "pad": [
+        65,
+        17
+      ]
+    },
+    {
+      "key": "vaelger",
+      "label": "Vælger",
+      "w": 328,
+      "h": 64,
+      "text": "Ekstra stærk",
+      "ink": "#FFF8ED",
+      "pad": [
+        20,
+        57
+      ]
+    },
+    {
+      "key": "rekvisit",
+      "label": "Rekvisit",
+      "w": 154,
+      "h": 76,
+      "text": "Svupper",
+      "ink": "#FFF8ED",
+      "pad": [
+        14,
+        15
+      ]
+    },
+    {
+      "key": "kontakt-fra",
+      "label": "Kontakt · fra",
+      "w": 64,
+      "h": 48,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "lyd-fra",
+      "label": "Lyd · fra",
+      "w": 52,
+      "h": 52,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "vaelger-valgt",
+      "label": "Vælger · valgt",
+      "w": 328,
+      "h": 64,
+      "text": "Ekstra stærk",
+      "ink": "#FFF8ED",
+      "pad": [
+        20,
+        57
+      ]
+    },
+    {
+      "key": "rekvisit-valgt",
+      "label": "Rekvisit · valgt",
+      "w": 154,
+      "h": 76,
+      "text": "Svupper",
+      "ink": "#FFF8ED",
+      "pad": [
+        14,
+        15
+      ]
+    },
+    {
+      "key": "kontakt-til",
+      "label": "Kontakt · til",
+      "w": 64,
+      "h": 48,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "lyd-til",
+      "label": "Lyd · til",
+      "w": 52,
+      "h": 52,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "skyder-lyd",
+      "label": "Skyder · lydstyrke",
+      "w": 288,
+      "h": 48,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "skyder-tid",
+      "label": "Skyder · svartid",
+      "w": 288,
+      "h": 48,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "maerke-mission",
+      "label": "Hemmelig mission",
+      "w": 174,
+      "h": 48,
+      "text": "Kun til dig",
+      "ink": "#FF709F",
+      "pad": [
+        46,
+        12
+      ]
+    },
+    {
+      "key": "maerke-point",
+      "label": "Pointmærke",
+      "w": 174,
+      "h": 48,
+      "text": "Fem point",
+      "ink": "#FF709F",
+      "pad": [
+        46,
+        12
+      ]
+    },
+    {
+      "key": "maerke-vaert",
+      "label": "Værtsmærke",
+      "w": 174,
+      "h": 48,
+      "text": "Bjarne",
+      "ink": "#FF709F",
+      "pad": [
+        46,
+        12
+      ]
+    },
+    {
+      "key": "maerke-tid",
+      "label": "Nedtælling",
+      "w": 174,
+      "h": 48,
+      "text": "10 sekunder",
+      "ink": "#FF709F",
+      "pad": [
+        46,
+        12
+      ]
+    },
+    {
+      "key": "skrivefelt",
+      "label": "Skrivefelt",
+      "w": 328,
+      "h": 64,
+      "text": "Skriv jeres egen idé",
+      "ink": "#E6BED3",
+      "pad": [
+        55,
+        18
+      ]
+    },
+    {
+      "key": "runde-tom",
+      "label": "Ture · tom",
+      "w": 324,
+      "h": 20,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "runde-halv",
+      "label": "Ture · tre af seks",
+      "w": 324,
+      "h": 20,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "kort-lodret",
+      "label": "Spillekort · mobil",
+      "w": 360,
+      "h": 508,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "kort-bredt",
+      "label": "Spillekort · tablet",
+      "w": 624,
+      "h": 450,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "kort-lille",
+      "label": "Beskedkort",
+      "w": 328,
+      "h": 180,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "facit",
+      "label": "Rigtigt svar",
+      "w": 328,
+      "h": 64,
+      "text": "I en havestol",
+      "ink": "#FFF8ED",
+      "pad": [
+        60,
+        18
+      ]
+    },
+    {
+      "key": "taeller",
+      "label": "Antal spillere",
+      "w": 200,
+      "h": 64,
+      "text": "4",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        56
+      ]
+    },
+    {
+      "key": "runde-fuld",
+      "label": "Ture · seks af seks",
+      "w": 324,
+      "h": 20,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "felt-soeg",
+      "label": "Søgefelt",
+      "w": 328,
+      "h": 64,
+      "text": "Find en rekvisit",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "knap-indlaes",
+      "label": "Importér kort",
+      "w": 328,
+      "h": 64,
+      "text": "Vælg en kortfil",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "knap-hent",
+      "label": "Eksportér kort",
+      "w": 328,
+      "h": 64,
+      "text": "Hent JSON",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "knap-print",
+      "label": "Printark",
+      "w": 328,
+      "h": 64,
+      "text": "Print rekvisitter",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "knap-kasse",
+      "label": "Åbn rekvisitkassen",
+      "w": 328,
+      "h": 64,
+      "text": "Se alle rekvisitter",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "knap-fortryd",
+      "label": "Fortryd valg",
+      "w": 328,
+      "h": 64,
+      "text": "Fortryd valg",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "felt-fejl",
+      "label": "Fejlbesked",
+      "w": 328,
+      "h": 64,
+      "text": "Vælg seks forskellige ting",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "felt-klar",
+      "label": "Bekræftelse",
+      "w": 328,
+      "h": 64,
+      "text": "Kortene er indlæst",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "knap-kopi",
+      "label": "Duplikér kort",
+      "w": 328,
+      "h": 64,
+      "text": "Duplikér kort",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "knap-ekstra",
+      "label": "Ekstra rekvisit",
+      "w": 328,
+      "h": 64,
+      "text": "Træk en ekstra ting",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "knap-primaer-fokus",
+      "label": "Primær knap · tastaturfokus",
+      "w": 328,
+      "h": 64,
+      "text": "Næste tur",
+      "ink": "#190918",
+      "pad": [
+        24,
+        60
+      ]
+    }
+  ],
+  "finn": [
+    {
+      "key": "knap-primaer",
+      "label": "Primær knap",
+      "w": 300,
+      "h": 60,
+      "text": "Skjul svaret",
+      "ink": "#031C1A",
+      "pad": [
+        20,
+        53
+      ]
+    },
+    {
+      "key": "knap-primaer-trykket",
+      "label": "Primær knap · trykket",
+      "w": 300,
+      "h": 60,
+      "text": "Skjul svaret",
+      "ink": "#031C1A",
+      "pad": [
+        20,
+        53
+      ]
+    },
+    {
+      "key": "knap-primaer-inaktiv",
+      "label": "Primær knap · inaktiv",
+      "w": 300,
+      "h": 60,
+      "text": "Vælg to ting",
+      "ink": "#C3D7CC",
+      "pad": [
+        20,
+        53
+      ]
+    },
+    {
+      "key": "knap-sekundaer",
+      "label": "Sekundær knap",
+      "w": 300,
+      "h": 60,
+      "text": "Se facit",
+      "ink": "#C3D7CC",
+      "pad": [
+        20,
+        53
+      ]
+    },
+    {
+      "key": "knap-benspaend",
+      "label": "Værtens knap",
+      "w": 300,
+      "h": 60,
+      "text": "Indkald et vidne",
+      "ink": "#031C1A",
+      "pad": [
+        20,
+        53
+      ]
+    },
+    {
+      "key": "knap-tilbage",
+      "label": "Tilbageknap",
+      "w": 300,
+      "h": 60,
+      "text": "Tilbage",
+      "ink": "#C3D7CC",
+      "pad": [
+        53,
+        20
+      ]
+    },
+    {
+      "key": "tal-1",
+      "label": "Talmarkør 1",
+      "w": 48,
+      "h": 48,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "svar-1",
+      "label": "Svar 1",
+      "w": 328,
+      "h": 64,
+      "text": "Brudens eks",
+      "ink": "#FFF8ED",
+      "pad": [
+        65,
+        17
+      ]
+    },
+    {
+      "key": "tal-2",
+      "label": "Talmarkør 2",
+      "w": 48,
+      "h": 48,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "svar-2",
+      "label": "Svar 2",
+      "w": 328,
+      "h": 64,
+      "text": "En stjålet flamingo",
+      "ink": "#FFF8ED",
+      "pad": [
+        65,
+        17
+      ]
+    },
+    {
+      "key": "tal-3",
+      "label": "Talmarkør 3",
+      "w": 48,
+      "h": 48,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "svar-3",
+      "label": "Svar 3",
+      "w": 328,
+      "h": 64,
+      "text": "En nøgen toastmaster",
+      "ink": "#FFF8ED",
+      "pad": [
+        65,
+        17
+      ]
+    },
+    {
+      "key": "vaelger",
+      "label": "Vælger",
+      "w": 328,
+      "h": 64,
+      "text": "Under bordet",
+      "ink": "#FFF8ED",
+      "pad": [
+        20,
+        57
+      ]
+    },
+    {
+      "key": "rekvisit",
+      "label": "Rekvisit",
+      "w": 154,
+      "h": 76,
+      "text": "Fjerboa",
+      "ink": "#FFF8ED",
+      "pad": [
+        14,
+        15
+      ]
+    },
+    {
+      "key": "kontakt-fra",
+      "label": "Kontakt · fra",
+      "w": 64,
+      "h": 48,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "lyd-fra",
+      "label": "Lyd · fra",
+      "w": 52,
+      "h": 52,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "vaelger-valgt",
+      "label": "Vælger · valgt",
+      "w": 328,
+      "h": 64,
+      "text": "Under bordet",
+      "ink": "#FFF8ED",
+      "pad": [
+        20,
+        57
+      ]
+    },
+    {
+      "key": "rekvisit-valgt",
+      "label": "Rekvisit · valgt",
+      "w": 154,
+      "h": 76,
+      "text": "Fjerboa",
+      "ink": "#FFF8ED",
+      "pad": [
+        14,
+        15
+      ]
+    },
+    {
+      "key": "kontakt-til",
+      "label": "Kontakt · til",
+      "w": 64,
+      "h": 48,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "lyd-til",
+      "label": "Lyd · til",
+      "w": 52,
+      "h": 52,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "skyder-lyd",
+      "label": "Skyder · lydstyrke",
+      "w": 288,
+      "h": 48,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "skyder-tid",
+      "label": "Skyder · svartid",
+      "w": 288,
+      "h": 48,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "maerke-mission",
+      "label": "Hemmelig mission",
+      "w": 174,
+      "h": 48,
+      "text": "Kun til dig",
+      "ink": "#FAC778",
+      "pad": [
+        46,
+        12
+      ]
+    },
+    {
+      "key": "maerke-point",
+      "label": "Pointmærke",
+      "w": 174,
+      "h": 48,
+      "text": "Fem point",
+      "ink": "#FAC778",
+      "pad": [
+        46,
+        12
+      ]
+    },
+    {
+      "key": "maerke-vaert",
+      "label": "Værtsmærke",
+      "w": 174,
+      "h": 48,
+      "text": "Finn",
+      "ink": "#FAC778",
+      "pad": [
+        46,
+        12
+      ]
+    },
+    {
+      "key": "maerke-tid",
+      "label": "Nedtælling",
+      "w": 174,
+      "h": 48,
+      "text": "10 sekunder",
+      "ink": "#FAC778",
+      "pad": [
+        46,
+        12
+      ]
+    },
+    {
+      "key": "skrivefelt",
+      "label": "Skrivefelt",
+      "w": 328,
+      "h": 64,
+      "text": "Skriv jeres egen idé",
+      "ink": "#C3D7CC",
+      "pad": [
+        55,
+        18
+      ]
+    },
+    {
+      "key": "runde-tom",
+      "label": "Ture · tom",
+      "w": 324,
+      "h": 20,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "runde-halv",
+      "label": "Ture · tre af seks",
+      "w": 324,
+      "h": 20,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "kort-lodret",
+      "label": "Spillekort · mobil",
+      "w": 360,
+      "h": 508,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "kort-bredt",
+      "label": "Spillekort · tablet",
+      "w": 624,
+      "h": 450,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "kort-lille",
+      "label": "Beskedkort",
+      "w": 328,
+      "h": 180,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "facit",
+      "label": "Rigtigt svar",
+      "w": 328,
+      "h": 64,
+      "text": "En nøgen toastmaster",
+      "ink": "#FFF8ED",
+      "pad": [
+        60,
+        18
+      ]
+    },
+    {
+      "key": "taeller",
+      "label": "Antal spillere",
+      "w": 200,
+      "h": 64,
+      "text": "4",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        56
+      ]
+    },
+    {
+      "key": "runde-fuld",
+      "label": "Ture · seks af seks",
+      "w": 324,
+      "h": 20,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "felt-soeg",
+      "label": "Søgefelt",
+      "w": 328,
+      "h": 64,
+      "text": "Find en rekvisit",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "knap-indlaes",
+      "label": "Importér kort",
+      "w": 328,
+      "h": 64,
+      "text": "Vælg en kortfil",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "knap-hent",
+      "label": "Eksportér kort",
+      "w": 328,
+      "h": 64,
+      "text": "Hent JSON",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "knap-print",
+      "label": "Printark",
+      "w": 328,
+      "h": 64,
+      "text": "Print rekvisitter",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "knap-kasse",
+      "label": "Åbn rekvisitkassen",
+      "w": 328,
+      "h": 64,
+      "text": "Se alle rekvisitter",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "knap-fortryd",
+      "label": "Fortryd valg",
+      "w": 328,
+      "h": 64,
+      "text": "Fortryd valg",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "felt-fejl",
+      "label": "Fejlbesked",
+      "w": 328,
+      "h": 64,
+      "text": "Vælg seks forskellige ting",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "felt-klar",
+      "label": "Bekræftelse",
+      "w": 328,
+      "h": 64,
+      "text": "Kortene er indlæst",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "knap-kopi",
+      "label": "Duplikér kort",
+      "w": 328,
+      "h": 64,
+      "text": "Duplikér kort",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "knap-ekstra",
+      "label": "Ekstra rekvisit",
+      "w": 328,
+      "h": 64,
+      "text": "Træk en ekstra ting",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "knap-primaer-fokus",
+      "label": "Primær knap · tastaturfokus",
+      "w": 328,
+      "h": 64,
+      "text": "Næste tur",
+      "ink": "#031C1A",
+      "pad": [
+        24,
+        60
+      ]
+    }
+  ],
+  "connie": [
+    {
+      "key": "knap-primaer",
+      "label": "Primær knap",
+      "w": 300,
+      "h": 60,
+      "text": "Skjul svaret",
+      "ink": "#100C35",
+      "pad": [
+        20,
+        53
+      ]
+    },
+    {
+      "key": "knap-primaer-trykket",
+      "label": "Primær knap · trykket",
+      "w": 300,
+      "h": 60,
+      "text": "Skjul svaret",
+      "ink": "#100C35",
+      "pad": [
+        20,
+        53
+      ]
+    },
+    {
+      "key": "knap-primaer-inaktiv",
+      "label": "Primær knap · inaktiv",
+      "w": 300,
+      "h": 60,
+      "text": "Vælg to ting",
+      "ink": "#D8CCF9",
+      "pad": [
+        20,
+        53
+      ]
+    },
+    {
+      "key": "knap-sekundaer",
+      "label": "Sekundær knap",
+      "w": 300,
+      "h": 60,
+      "text": "Se facit",
+      "ink": "#D8CCF9",
+      "pad": [
+        20,
+        53
+      ]
+    },
+    {
+      "key": "knap-benspaend",
+      "label": "Værtens knap",
+      "w": 300,
+      "h": 60,
+      "text": "Slå medhør til",
+      "ink": "#100C35",
+      "pad": [
+        20,
+        53
+      ]
+    },
+    {
+      "key": "knap-tilbage",
+      "label": "Tilbageknap",
+      "w": 300,
+      "h": 60,
+      "text": "Tilbage",
+      "ink": "#D8CCF9",
+      "pad": [
+        53,
+        20
+      ]
+    },
+    {
+      "key": "tal-1",
+      "label": "Talmarkør 1",
+      "w": 48,
+      "h": 48,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "svar-1",
+      "label": "Svar 1",
+      "w": 328,
+      "h": 64,
+      "text": "En oppustelig sexdukke",
+      "ink": "#FFF8ED",
+      "pad": [
+        65,
+        17
+      ]
+    },
+    {
+      "key": "tal-2",
+      "label": "Talmarkør 2",
+      "w": 48,
+      "h": 48,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "svar-2",
+      "label": "Svar 2",
+      "w": 328,
+      "h": 64,
+      "text": "Et oppusteligt spabad",
+      "ink": "#FFF8ED",
+      "pad": [
+        65,
+        17
+      ]
+    },
+    {
+      "key": "tal-3",
+      "label": "Talmarkør 3",
+      "w": 48,
+      "h": 48,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "svar-3",
+      "label": "Svar 3",
+      "w": 328,
+      "h": 64,
+      "text": "Et par latexunderbukser",
+      "ink": "#FFF8ED",
+      "pad": [
+        65,
+        17
+      ]
+    },
+    {
+      "key": "vaelger",
+      "label": "Vælger",
+      "w": 328,
+      "h": 64,
+      "text": "Forkert nummer",
+      "ink": "#FFF8ED",
+      "pad": [
+        20,
+        57
+      ]
+    },
+    {
+      "key": "rekvisit",
+      "label": "Rekvisit",
+      "w": 154,
+      "h": 76,
+      "text": "Lappegrej",
+      "ink": "#FFF8ED",
+      "pad": [
+        14,
+        15
+      ]
+    },
+    {
+      "key": "kontakt-fra",
+      "label": "Kontakt · fra",
+      "w": 64,
+      "h": 48,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "lyd-fra",
+      "label": "Lyd · fra",
+      "w": 52,
+      "h": 52,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "vaelger-valgt",
+      "label": "Vælger · valgt",
+      "w": 328,
+      "h": 64,
+      "text": "Forkert nummer",
+      "ink": "#FFF8ED",
+      "pad": [
+        20,
+        57
+      ]
+    },
+    {
+      "key": "rekvisit-valgt",
+      "label": "Rekvisit · valgt",
+      "w": 154,
+      "h": 76,
+      "text": "Lappegrej",
+      "ink": "#FFF8ED",
+      "pad": [
+        14,
+        15
+      ]
+    },
+    {
+      "key": "kontakt-til",
+      "label": "Kontakt · til",
+      "w": 64,
+      "h": 48,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "lyd-til",
+      "label": "Lyd · til",
+      "w": 52,
+      "h": 52,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "skyder-lyd",
+      "label": "Skyder · lydstyrke",
+      "w": 288,
+      "h": 48,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "skyder-tid",
+      "label": "Skyder · svartid",
+      "w": 288,
+      "h": 48,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "maerke-mission",
+      "label": "Hemmelig mission",
+      "w": 174,
+      "h": 48,
+      "text": "Kun til dig",
+      "ink": "#65F4FF",
+      "pad": [
+        46,
+        12
+      ]
+    },
+    {
+      "key": "maerke-point",
+      "label": "Pointmærke",
+      "w": 174,
+      "h": 48,
+      "text": "Fem point",
+      "ink": "#65F4FF",
+      "pad": [
+        46,
+        12
+      ]
+    },
+    {
+      "key": "maerke-vaert",
+      "label": "Værtsmærke",
+      "w": 174,
+      "h": 48,
+      "text": "Connie",
+      "ink": "#65F4FF",
+      "pad": [
+        46,
+        12
+      ]
+    },
+    {
+      "key": "maerke-tid",
+      "label": "Nedtælling",
+      "w": 174,
+      "h": 48,
+      "text": "10 sekunder",
+      "ink": "#65F4FF",
+      "pad": [
+        46,
+        12
+      ]
+    },
+    {
+      "key": "skrivefelt",
+      "label": "Skrivefelt",
+      "w": 328,
+      "h": 64,
+      "text": "Skriv jeres egen idé",
+      "ink": "#D8CCF9",
+      "pad": [
+        55,
+        18
+      ]
+    },
+    {
+      "key": "runde-tom",
+      "label": "Ture · tom",
+      "w": 324,
+      "h": 20,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "runde-halv",
+      "label": "Ture · tre af seks",
+      "w": 324,
+      "h": 20,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "kort-lodret",
+      "label": "Spillekort · mobil",
+      "w": 360,
+      "h": 508,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "kort-bredt",
+      "label": "Spillekort · tablet",
+      "w": 624,
+      "h": 450,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "kort-lille",
+      "label": "Beskedkort",
+      "w": 328,
+      "h": 180,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "facit",
+      "label": "Rigtigt svar",
+      "w": 328,
+      "h": 64,
+      "text": "En oppustelig sexdukke",
+      "ink": "#FFF8ED",
+      "pad": [
+        60,
+        18
+      ]
+    },
+    {
+      "key": "taeller",
+      "label": "Antal spillere",
+      "w": 200,
+      "h": 64,
+      "text": "4",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        56
+      ]
+    },
+    {
+      "key": "runde-fuld",
+      "label": "Ture · seks af seks",
+      "w": 324,
+      "h": 20,
+      "text": "",
+      "ink": null,
+      "pad": null
+    },
+    {
+      "key": "felt-soeg",
+      "label": "Søgefelt",
+      "w": 328,
+      "h": 64,
+      "text": "Find en rekvisit",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "knap-indlaes",
+      "label": "Importér kort",
+      "w": 328,
+      "h": 64,
+      "text": "Vælg en kortfil",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "knap-hent",
+      "label": "Eksportér kort",
+      "w": 328,
+      "h": 64,
+      "text": "Hent JSON",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "knap-print",
+      "label": "Printark",
+      "w": 328,
+      "h": 64,
+      "text": "Print rekvisitter",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "knap-kasse",
+      "label": "Åbn rekvisitkassen",
+      "w": 328,
+      "h": 64,
+      "text": "Se alle rekvisitter",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "knap-fortryd",
+      "label": "Fortryd valg",
+      "w": 328,
+      "h": 64,
+      "text": "Fortryd valg",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "felt-fejl",
+      "label": "Fejlbesked",
+      "w": 328,
+      "h": 64,
+      "text": "Vælg seks forskellige ting",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "felt-klar",
+      "label": "Bekræftelse",
+      "w": 328,
+      "h": 64,
+      "text": "Kortene er indlæst",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "knap-kopi",
+      "label": "Duplikér kort",
+      "w": 328,
+      "h": 64,
+      "text": "Duplikér kort",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "knap-ekstra",
+      "label": "Ekstra rekvisit",
+      "w": 328,
+      "h": 64,
+      "text": "Træk en ekstra ting",
+      "ink": "#FFF8ED",
+      "pad": [
+        56,
+        16
+      ]
+    },
+    {
+      "key": "knap-primaer-fokus",
+      "label": "Primær knap · tastaturfokus",
+      "w": 328,
+      "h": 64,
+      "text": "Næste tur",
+      "ink": "#100C35",
+      "pad": [
+        24,
+        60
+      ]
+    }
+  ]
+}

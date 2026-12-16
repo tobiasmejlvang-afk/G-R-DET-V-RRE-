@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Høj hat</title>
+<desc id="d">Høj sort silkehat med pink satinbånd og et gyldent spænde.</desc>
+<defs>
+<linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fffbaa"/><stop offset="20%" stop-color="#ffd665"/><stop offset="40%" stop-color="#ffaa1a"/><stop offset="60%" stop-color="#fbed75"/><stop offset="80%" stop-color="#ba4709"/><stop offset="100%" stop-color="#ff9726"/></linearGradient>
+<linearGradient id="pink" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffb5fa"/><stop offset="25%" stop-color="#ff41c2"/><stop offset="50%" stop-color="#f51274"/><stop offset="75%" stop-color="#b70b58"/><stop offset="100%" stop-color="#721343"/></linearGradient>
+<linearGradient id="coal" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#7c6ba1"/><stop offset="20%" stop-color="#3c345d"/><stop offset="40%" stop-color="#312347"/><stop offset="60%" stop-color="#1d1730"/><stop offset="80%" stop-color="#171120"/><stop offset="100%" stop-color="#563450"/></linearGradient>
+<linearGradient id="silke" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#180f27"/><stop offset="20%" stop-color="#635380"/><stop offset="40%" stop-color="#271738"/><stop offset="60%" stop-color="#130822"/><stop offset="80%" stop-color="#39285c"/><stop offset="100%" stop-color="#130a23"/></linearGradient>
+</defs>
+<g id="rekvisit-66" transform="translate(-19.69 3.19) scale(0.97814)">
+<g id="hat" transform="rotate(-16 256 256)" >
+<ellipse cx="256" cy="368" rx="222" ry="79" fill="url(#silke)" stroke="#1b0928" stroke-width="10" opacity="1"/>
+<path d="M51 372Q51 339 139 320" fill="none" stroke="#81fcff" stroke-width="7" opacity="1"/>
+<path d="M296 436Q413 430 451 399" fill="none" stroke="#fc52dc" stroke-width="6" opacity="1"/>
+<path d="M95 115L412 115L377 363C383 425 131 425 131 363Z" fill="url(#silke)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<ellipse cx="254" cy="112" rx="159" ry="47" fill="url(#coal)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M110 109Q121 74 245 75M121 145L149 282" fill="none" stroke="#81fcff" stroke-width="7" opacity="1"/>
+<path d="M392 151L367 296" fill="none" stroke="#fc52dc" stroke-width="6" opacity="1"/>
+<path d="M121 297C120 351 393 351 388 297L377 366C366 426 140 412 131 363Z" fill="url(#pink)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M141 334Q165 358 261 358" fill="none" stroke="#fffafb" stroke-width="7" opacity="1"/>
+<rect x="269" y="337" width="79" height="56" rx="7" fill="url(#gold)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<rect x="283" y="352" width="50" height="27" rx="3" fill="url(#coal)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M313 365H341" fill="none" stroke="#ffe960" stroke-width="5" opacity="1"/>
+</g>
+<path transform="translate(105 174) rotate(11) scale(0.58)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(365 299) rotate(11) scale(0.5)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

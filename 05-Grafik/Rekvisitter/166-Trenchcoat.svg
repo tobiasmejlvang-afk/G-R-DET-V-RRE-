@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Trenchcoat</title>
+<desc id="d">Honningfarvet trenchcoat med opsmøgede revers og brunt bælte.</desc>
+<defs>
+<linearGradient id="night" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#676098"/><stop offset="25%" stop-color="#2b224f"/><stop offset="50%" stop-color="#18132f"/><stop offset="75%" stop-color="#080924"/><stop offset="100%" stop-color="#292050"/></linearGradient>
+<linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff9b8"/><stop offset="25%" stop-color="#ffd341"/><stop offset="50%" stop-color="#ff9d20"/><stop offset="75%" stop-color="#b03c0d"/><stop offset="100%" stop-color="#5d1938"/></linearGradient>
+<linearGradient id="brass" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#a6432e"/><stop offset="20%" stop-color="#fff293"/><stop offset="40%" stop-color="#ffb01f"/><stop offset="60%" stop-color="#ad4a1b"/><stop offset="80%" stop-color="#ffe55a"/><stop offset="100%" stop-color="#ff9223"/></linearGradient>
+<linearGradient id="amber" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ffe380"/><stop offset="33%" stop-color="#ec944c"/><stop offset="67%" stop-color="#ae5028"/><stop offset="100%" stop-color="#69355c"/></linearGradient>
+<linearGradient id="leather" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#bf5b32"/><stop offset="33%" stop-color="#7f2e21"/><stop offset="67%" stop-color="#4f1021"/><stop offset="100%" stop-color="#421334"/></linearGradient>
+</defs>
+<g id="trenchcoat" transform="" >
+<path d="M196 53H314L340 89L413 121L477 319L406 346L371 237L410 445Q267 487 104 446L138 241L100 349L35 322L97 118L172 88Z" fill="url(#amber)" stroke="#1b0928" stroke-width="10" opacity="1"/>
+<path d="M192 52L318 53L250 215Z" fill="url(#leather)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M101 120L169 92L209 153L125 173ZM410 120L342 91L301 150L388 174Z" fill="url(#gold)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M125 177L145 215L176 155L130 421L158 445L108 443L141 235ZM374 156L351 226L386 434L405 441L368 237Z" fill="#722342" stroke="none" stroke-width="0" opacity="0.55"/>
+<path d="M191 48L140 107L196 125L168 150L262 237L225 89ZM318 48L367 108L311 126L341 149L248 242L286 89Z" fill="url(#gold)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M257 242L239 455M138 304l-7 34 58-19 8-32zM371 304l4 34-56-19-8-32z" fill="none" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="214" cy="198" rx="8" ry="8" fill="url(#night)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="214" cy="227" rx="8" ry="8" fill="url(#night)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="214" cy="310" rx="8" ry="8" fill="url(#night)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="214" cy="358" rx="8" ry="8" fill="url(#night)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="297" cy="198" rx="8" ry="8" fill="url(#night)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="297" cy="227" rx="8" ry="8" fill="url(#night)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="297" cy="310" rx="8" ry="8" fill="url(#night)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="297" cy="358" rx="8" ry="8" fill="url(#night)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<rect x="128" y="244" width="252" height="31" rx="5" fill="url(#leather)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<rect x="220" y="237" width="69" height="46" rx="6" fill="url(#brass)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<rect x="234" y="248" width="42" height="23" rx="4" fill="url(#leather)" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M256 260h34" fill="none" stroke="#ffdc60" stroke-width="4" opacity="1"/>
+<path d="M54 265l65 23-8 26-65-22ZM457 260l-66 26 8 25 66-26Z" fill="url(#leather)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M105 134L67 251M189 64L154 106M325 67L355 103M131 432L192 445" fill="none" stroke="#ffe59e" stroke-width="5" opacity="1"/>
+<path d="M423 173l26 78M374 259l10 80M344 144l-27 31" fill="none" stroke="#ff57d7" stroke-width="4" opacity="1"/>
+</g>
+<path transform="translate(232 246) rotate(11) scale(0.36)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(156 90) rotate(11) scale(0.34)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</svg>

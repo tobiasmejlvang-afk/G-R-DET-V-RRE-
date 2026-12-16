@@ -1,0 +1,1610 @@
+[
+  {
+    "id": 1,
+    "name": "Svupper",
+    "file": "01-Svupper",
+    "cards": [
+      "B01"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Glidecreme",
+    "file": "02-Glidecreme",
+    "cards": [
+      "B01",
+      "C11"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Fjerboa",
+    "file": "03-Fjerboa",
+    "cards": [
+      "F01"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Gaffatape",
+    "file": "04-Gaffatape",
+    "cards": [
+      "F01"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Cykelpumpe",
+    "file": "05-Cykelpumpe",
+    "cards": [
+      "C01"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Lappegrej",
+    "file": "06-Lappegrej",
+    "cards": [
+      "C01"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Smør",
+    "file": "007-Smoer",
+    "cards": [
+      "B01"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Cykelhjelm",
+    "file": "008-Cykelhjelm",
+    "cards": [
+      "B01"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Spejl",
+    "file": "009-Spejl",
+    "cards": [
+      "B01",
+      "C03"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Grilltang",
+    "file": "010-Grilltang",
+    "cards": [
+      "B01"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Bon",
+    "file": "011-Bon",
+    "cards": [
+      "B02"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Bikinitop",
+    "file": "012-Bikinitop",
+    "cards": [
+      "B02"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Beskyttelsesbriller",
+    "file": "013-Beskyttelsesbriller",
+    "cards": [
+      "B02"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Babypudder",
+    "file": "014-Babypudder",
+    "cards": [
+      "B02"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Forlængerledning",
+    "file": "015-Forlaengerledning",
+    "cards": [
+      "B02"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "To plastre",
+    "file": "016-To-plastre",
+    "cards": [
+      "B02"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Kimono",
+    "file": "017-Kimono",
+    "cards": [
+      "B03"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Lyskæde",
+    "file": "018-Lyskaede",
+    "cards": [
+      "B03"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "To tyvere",
+    "file": "019-To-tyvere",
+    "cards": [
+      "B03"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Kokosolie",
+    "file": "020-Kokosolie",
+    "cards": [
+      "B03"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Gulvmoppe",
+    "file": "021-Gulvmoppe",
+    "cards": [
+      "B03"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Sikkerhedsnål",
+    "file": "022-Sikkerhedsnaal",
+    "cards": [
+      "B03"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Læbepomade",
+    "file": "023-Laebepomade",
+    "cards": [
+      "B04"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Pailletjakke",
+    "file": "024-Pailletjakke",
+    "cards": [
+      "B04"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Ørepropper",
+    "file": "025-Oerepropper",
+    "cards": [
+      "B04",
+      "C02"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Drikkepenge",
+    "file": "026-Drikkepenge",
+    "cards": [
+      "B04"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Hårlak",
+    "file": "027-Haarlak",
+    "cards": [
+      "B04"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Garderobenummer",
+    "file": "028-Garderobenummer",
+    "cards": [
+      "B04"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Sugekop",
+    "file": "029-Sugekop",
+    "cards": [
+      "B05"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Sminkespejl",
+    "file": "030-Sminkespejl",
+    "cards": [
+      "B05"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Velcro",
+    "file": "031-Velcro",
+    "cards": [
+      "B05"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Cykellygte",
+    "file": "032-Cykellygte",
+    "cards": [
+      "B05"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Solbriller",
+    "file": "033-Solbriller",
+    "cards": [
+      "B05",
+      "F01"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Sølvpapir",
+    "file": "034-Soelvpapir",
+    "cards": [
+      "B05"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Palleløfter",
+    "file": "035-Palleloefter",
+    "cards": [
+      "B06"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Festhat",
+    "file": "036-Festhat",
+    "cards": [
+      "B06"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Faktura",
+    "file": "037-Faktura",
+    "cards": [
+      "B06"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Sikkerhedssko",
+    "file": "038-Sikkerhedssko",
+    "cards": [
+      "B06"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Glitter",
+    "file": "039-Glitter",
+    "cards": [
+      "B06",
+      "C10"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Fløjte",
+    "file": "040-Floejte",
+    "cards": [
+      "B06",
+      "F07"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Pensel",
+    "file": "041-Pensel",
+    "cards": [
+      "B07"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Brødkurv",
+    "file": "042-Broedkurv",
+    "cards": [
+      "B07"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Termometer",
+    "file": "043-Termometer",
+    "cards": [
+      "B07"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Dug",
+    "file": "044-Dug",
+    "cards": [
+      "B07"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Grydehandske",
+    "file": "045-Grydehandske",
+    "cards": [
+      "B07"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Badesvamp",
+    "file": "046-Badesvamp",
+    "cards": [
+      "B07"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Polet",
+    "file": "047-Polet",
+    "cards": [
+      "B08",
+      "C04"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Tørresnor",
+    "file": "048-Toerresnor",
+    "cards": [
+      "B08"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "MobilePay-skilt",
+    "file": "049-MobilePay-skilt",
+    "cards": [
+      "B08"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Frysepose",
+    "file": "050-Frysepose",
+    "cards": [
+      "B08"
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Vaskekurv",
+    "file": "051-Vaskekurv",
+    "cards": [
+      "B08"
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Duftlys",
+    "file": "052-Duftlys",
+    "cards": [
+      "B08"
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Bademåtte",
+    "file": "053-Bademaatte",
+    "cards": [
+      "B09"
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Oplader",
+    "file": "054-Oplader",
+    "cards": [
+      "B09"
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Vådserviet",
+    "file": "055-Vaadserviet",
+    "cards": [
+      "B09"
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Tørklæde",
+    "file": "056-Toerklaede",
+    "cards": [
+      "B09"
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Ispose",
+    "file": "057-Ispose",
+    "cards": [
+      "B09"
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Hængelås",
+    "file": "058-Haengelaas",
+    "cards": [
+      "B09"
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Gummistøvler",
+    "file": "059-Gummistoevler",
+    "cards": [
+      "B10"
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Kikkert",
+    "file": "060-Kikkert",
+    "cards": [
+      "B10"
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Menu",
+    "file": "061-Menu",
+    "cards": [
+      "B10"
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Håndklæde",
+    "file": "062-Haandklaede",
+    "cards": [
+      "B10"
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Fiskekasse",
+    "file": "063-Fiskekasse",
+    "cards": [
+      "B10"
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Solcreme",
+    "file": "064-Solcreme",
+    "cards": [
+      "B10"
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Tikrone",
+    "file": "065-Tikrone",
+    "cards": [
+      "B11"
+    ]
+  },
+  {
+    "id": 66,
+    "name": "Høj hat",
+    "file": "066-Hoej-hat",
+    "cards": [
+      "B11"
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Hårnål",
+    "file": "067-Haarnaal",
+    "cards": [
+      "B11"
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Slips",
+    "file": "068-Slips",
+    "cards": [
+      "B11",
+      "F08"
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Kransekage",
+    "file": "069-Kransekage",
+    "cards": [
+      "B11",
+      "F09"
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Nøglebundt",
+    "file": "070-Noeglebundt",
+    "cards": [
+      "B11"
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Stempelpude",
+    "file": "071-Stempelpude",
+    "cards": [
+      "B12"
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Portrætfoto",
+    "file": "072-Portraetfoto",
+    "cards": [
+      "B12"
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Gavebånd",
+    "file": "073-Gavebaand",
+    "cards": [
+      "B12"
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Stram elastik",
+    "file": "074-Stram-elastik",
+    "cards": [
+      "B12"
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Lommeregner",
+    "file": "075-Lommeregner",
+    "cards": [
+      "B12"
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Prøvepakke",
+    "file": "076-Proevepakke",
+    "cards": [
+      "B12"
+    ]
+  },
+  {
+    "id": 77,
+    "name": "Borddug",
+    "file": "077-Borddug",
+    "cards": [
+      "F01"
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Blomsterkrans",
+    "file": "078-Blomsterkrans",
+    "cards": [
+      "F01"
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Reserveskjorte",
+    "file": "079-Reserveskjorte",
+    "cards": [
+      "F01"
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Gips",
+    "file": "080-Gips",
+    "cards": [
+      "F02"
+    ]
+  },
+  {
+    "id": 81,
+    "name": "Føntørrer",
+    "file": "081-Foentoerrer",
+    "cards": [
+      "F02"
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Vaseline",
+    "file": "082-Vaseline",
+    "cards": [
+      "F02"
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Glasur",
+    "file": "083-Glasur",
+    "cards": [
+      "F02"
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Målebånd",
+    "file": "084-Maalebaand",
+    "cards": [
+      "F02",
+      "F09",
+      "C02",
+      "C11"
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Gavepapir",
+    "file": "085-Gavepapir",
+    "cards": [
+      "F02"
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Nøgle",
+    "file": "086-Noegle",
+    "cards": [
+      "F03"
+    ]
+  },
+  {
+    "id": 87,
+    "name": "Lommelygte",
+    "file": "087-Lommelygte",
+    "cards": [
+      "F03",
+      "C07"
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Dun fra en pude",
+    "file": "088-Dun",
+    "cards": [
+      "F03"
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Sovepose",
+    "file": "089-Sovepose",
+    "cards": [
+      "F03"
+    ]
+  },
+  {
+    "id": 90,
+    "name": "Læderrem",
+    "file": "090-Laederrem",
+    "cards": [
+      "F03"
+    ]
+  },
+  {
+    "id": 91,
+    "name": "Kassen til et ur",
+    "file": "091-Urkasse",
+    "cards": [
+      "F03"
+    ]
+  },
+  {
+    "id": 92,
+    "name": "Pink badekåbe",
+    "file": "092-Pink-badekaabe",
+    "cards": [
+      "F04"
+    ]
+  },
+  {
+    "id": 93,
+    "name": "To karabinhager",
+    "file": "093-To-karabinhager",
+    "cards": [
+      "F04"
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Kridt",
+    "file": "094-Kridt",
+    "cards": [
+      "F04"
+    ]
+  },
+  {
+    "id": 95,
+    "name": "Stopur",
+    "file": "095-Stopur",
+    "cards": [
+      "F04",
+      "C04",
+      "C09"
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Foldestol",
+    "file": "096-Foldestol",
+    "cards": [
+      "F04"
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Højhælede sko",
+    "file": "097-Hoejhaelede-sko",
+    "cards": [
+      "F04"
+    ]
+  },
+  {
+    "id": 98,
+    "name": "Kuglepen",
+    "file": "098-Kuglepen",
+    "cards": [
+      "F05"
+    ]
+  },
+  {
+    "id": 99,
+    "name": "Pletfjerner",
+    "file": "099-Pletfjerner",
+    "cards": [
+      "F05"
+    ]
+  },
+  {
+    "id": 100,
+    "name": "Kuffert",
+    "file": "100-Kuffert",
+    "cards": [
+      "F05"
+    ]
+  },
+  {
+    "id": 101,
+    "name": "Satinbånd",
+    "file": "101-Satinbaand",
+    "cards": [
+      "F05"
+    ]
+  },
+  {
+    "id": 102,
+    "name": "Unbrakonøgle",
+    "file": "102-Unbrakonoegle",
+    "cards": [
+      "F05"
+    ]
+  },
+  {
+    "id": 103,
+    "name": "Håndjern",
+    "file": "103-Haandjern",
+    "cards": [
+      "F05"
+    ]
+  },
+  {
+    "id": 104,
+    "name": "Cykelbukser",
+    "file": "104-Cykelbukser",
+    "cards": [
+      "F06"
+    ]
+  },
+  {
+    "id": 105,
+    "name": "Reservedel",
+    "file": "105-Reservedel",
+    "cards": [
+      "F06"
+    ]
+  },
+  {
+    "id": 106,
+    "name": "Mobilholder",
+    "file": "106-Mobilholder",
+    "cards": [
+      "F06"
+    ]
+  },
+  {
+    "id": 107,
+    "name": "Batterier",
+    "file": "107-Batterier",
+    "cards": [
+      "F06",
+      "C07"
+    ]
+  },
+  {
+    "id": 108,
+    "name": "Gummihandsker",
+    "file": "108-Gummihandsker",
+    "cards": [
+      "F06"
+    ]
+  },
+  {
+    "id": 109,
+    "name": "Cykelkurv",
+    "file": "109-Cykelkurv",
+    "cards": [
+      "F06"
+    ]
+  },
+  {
+    "id": 110,
+    "name": "Paryk",
+    "file": "110-Paryk",
+    "cards": [
+      "F07",
+      "C10"
+    ]
+  },
+  {
+    "id": 111,
+    "name": "Falske tænder",
+    "file": "111-Falske-taender",
+    "cards": [
+      "F07"
+    ]
+  },
+  {
+    "id": 112,
+    "name": "Navneskilt",
+    "file": "112-Navneskilt",
+    "cards": [
+      "F07"
+    ]
+  },
+  {
+    "id": 113,
+    "name": "Kam",
+    "file": "113-Kam",
+    "cards": [
+      "F07",
+      "C06"
+    ]
+  },
+  {
+    "id": 114,
+    "name": "Roset",
+    "file": "114-Roset",
+    "cards": [
+      "F07"
+    ]
+  },
+  {
+    "id": 115,
+    "name": "Svedbånd",
+    "file": "115-Svedbaand",
+    "cards": [
+      "F08"
+    ]
+  },
+  {
+    "id": 116,
+    "name": "Sammenklappelig stol",
+    "file": "116-Sammenklappelig-stol",
+    "cards": [
+      "F08"
+    ]
+  },
+  {
+    "id": 117,
+    "name": "Musikanlæg",
+    "file": "117-Musikanlaeg",
+    "cards": [
+      "F08"
+    ]
+  },
+  {
+    "id": 118,
+    "name": "Pude",
+    "file": "118-Pude",
+    "cards": [
+      "F08",
+      "C03"
+    ]
+  },
+  {
+    "id": 119,
+    "name": "Klokke",
+    "file": "119-Klokke",
+    "cards": [
+      "F08"
+    ]
+  },
+  {
+    "id": 120,
+    "name": "Balloner",
+    "file": "120-Balloner",
+    "cards": [
+      "F09"
+    ]
+  },
+  {
+    "id": 121,
+    "name": "Kuvert",
+    "file": "121-Kuvert",
+    "cards": [
+      "F09"
+    ]
+  },
+  {
+    "id": 122,
+    "name": "Trompet",
+    "file": "122-Trompet",
+    "cards": [
+      "F09"
+    ]
+  },
+  {
+    "id": 123,
+    "name": "Gæsteliste",
+    "file": "123-Gaesteliste",
+    "cards": [
+      "F09"
+    ]
+  },
+  {
+    "id": 124,
+    "name": "Mikrofon",
+    "file": "124-Mikrofon",
+    "cards": [
+      "F10",
+      "C12"
+    ]
+  },
+  {
+    "id": 125,
+    "name": "Prislabel",
+    "file": "125-Prislabel",
+    "cards": [
+      "F10"
+    ]
+  },
+  {
+    "id": 126,
+    "name": "Høreværn",
+    "file": "126-Hoerevaern",
+    "cards": [
+      "F10"
+    ]
+  },
+  {
+    "id": 127,
+    "name": "Kaffekop",
+    "file": "127-Kaffekop",
+    "cards": [
+      "F10"
+    ]
+  },
+  {
+    "id": 128,
+    "name": "USB-nøgle",
+    "file": "128-USB-noegle",
+    "cards": [
+      "F10"
+    ]
+  },
+  {
+    "id": 129,
+    "name": "Manuskript",
+    "file": "129-Manuskript",
+    "cards": [
+      "F10"
+    ]
+  },
+  {
+    "id": 130,
+    "name": "Nøgleskål",
+    "file": "130-Noegleskaal",
+    "cards": [
+      "F11"
+    ]
+  },
+  {
+    "id": 131,
+    "name": "Diskolys",
+    "file": "131-Diskolys",
+    "cards": [
+      "F11"
+    ]
+  },
+  {
+    "id": 132,
+    "name": "Håndklæder",
+    "file": "132-Haandklaeder",
+    "cards": [
+      "F11"
+    ]
+  },
+  {
+    "id": 133,
+    "name": "Dørskilt",
+    "file": "133-Doerskilt",
+    "cards": [
+      "F11"
+    ]
+  },
+  {
+    "id": 134,
+    "name": "En stor madras",
+    "file": "134-En-stor-madras",
+    "cards": [
+      "F11"
+    ]
+  },
+  {
+    "id": 135,
+    "name": "Skohylde",
+    "file": "135-Skohylde",
+    "cards": [
+      "F11"
+    ]
+  },
+  {
+    "id": 136,
+    "name": "Søsygepose",
+    "file": "136-Soesygepose",
+    "cards": [
+      "F12"
+    ]
+  },
+  {
+    "id": 137,
+    "name": "Ringæske",
+    "file": "137-Ringaeske",
+    "cards": [
+      "F12"
+    ]
+  },
+  {
+    "id": 138,
+    "name": "Papirlommetørklæde",
+    "file": "138-Papirlommetoerklaede",
+    "cards": [
+      "F12",
+      "C12"
+    ]
+  },
+  {
+    "id": 139,
+    "name": "Flaske bobler",
+    "file": "139-Flaske-bobler",
+    "cards": [
+      "F12"
+    ]
+  },
+  {
+    "id": 140,
+    "name": "Sanghæfte",
+    "file": "140-Sanghaefte",
+    "cards": [
+      "F12"
+    ]
+  },
+  {
+    "id": 141,
+    "name": "Billet",
+    "file": "141-Billet",
+    "cards": [
+      "F12"
+    ]
+  },
+  {
+    "id": 142,
+    "name": "Balje",
+    "file": "142-Balje",
+    "cards": [
+      "C01"
+    ]
+  },
+  {
+    "id": 143,
+    "name": "Tusch",
+    "file": "143-Tusch",
+    "cards": [
+      "C01",
+      "C03"
+    ]
+  },
+  {
+    "id": 144,
+    "name": "Sæbevand",
+    "file": "144-Saebevand",
+    "cards": [
+      "C01"
+    ]
+  },
+  {
+    "id": 145,
+    "name": "Klemme",
+    "file": "145-Klemme",
+    "cards": [
+      "C01"
+    ]
+  },
+  {
+    "id": 146,
+    "name": "Fjernbetjening",
+    "file": "146-Fjernbetjening",
+    "cards": [
+      "C02"
+    ]
+  },
+  {
+    "id": 147,
+    "name": "Batteri",
+    "file": "147-Batteri",
+    "cards": [
+      "C02",
+      "C08"
+    ]
+  },
+  {
+    "id": 148,
+    "name": "Vaterpas",
+    "file": "148-Vaterpas",
+    "cards": [
+      "C02"
+    ]
+  },
+  {
+    "id": 149,
+    "name": "Sok",
+    "file": "149-Sok",
+    "cards": [
+      "C02"
+    ]
+  },
+  {
+    "id": 150,
+    "name": "Rød kuglepen",
+    "file": "150-Roed-kuglepen",
+    "cards": [
+      "C03"
+    ]
+  },
+  {
+    "id": 151,
+    "name": "Lup",
+    "file": "151-Lup",
+    "cards": [
+      "C03"
+    ]
+  },
+  {
+    "id": 152,
+    "name": "Rabatkupon",
+    "file": "152-Rabatkupon",
+    "cards": [
+      "C03"
+    ]
+  },
+  {
+    "id": 153,
+    "name": "Vaskemiddel",
+    "file": "153-Vaskemiddel",
+    "cards": [
+      "C04"
+    ]
+  },
+  {
+    "id": 154,
+    "name": "Badekåbe",
+    "file": "154-Badekaabe",
+    "cards": [
+      "C04"
+    ]
+  },
+  {
+    "id": 155,
+    "name": "Gummimåtte",
+    "file": "155-Gummimaatte",
+    "cards": [
+      "C04"
+    ]
+  },
+  {
+    "id": 156,
+    "name": "Bordlampe",
+    "file": "156-Bordlampe",
+    "cards": [
+      "C04"
+    ]
+  },
+  {
+    "id": 157,
+    "name": "Flødeskum",
+    "file": "157-Floedeskum",
+    "cards": [
+      "C05"
+    ]
+  },
+  {
+    "id": 158,
+    "name": "Papæske",
+    "file": "158-Papaeske",
+    "cards": [
+      "C05"
+    ]
+  },
+  {
+    "id": 159,
+    "name": "Lineal",
+    "file": "159-Lineal",
+    "cards": [
+      "C05"
+    ]
+  },
+  {
+    "id": 160,
+    "name": "Kirsebær",
+    "file": "160-Kirsebaer",
+    "cards": [
+      "C05"
+    ]
+  },
+  {
+    "id": 161,
+    "name": "Portræt",
+    "file": "161-Portraet",
+    "cards": [
+      "C05"
+    ]
+  },
+  {
+    "id": 162,
+    "name": "Sukkerperler",
+    "file": "162-Sukkerperler",
+    "cards": [
+      "C05"
+    ]
+  },
+  {
+    "id": 163,
+    "name": "Limstift",
+    "file": "163-Limstift",
+    "cards": [
+      "C06"
+    ]
+  },
+  {
+    "id": 164,
+    "name": "Lommespejl",
+    "file": "164-Lommespejl",
+    "cards": [
+      "C06"
+    ]
+  },
+  {
+    "id": 165,
+    "name": "Visitkort",
+    "file": "165-Visitkort",
+    "cards": [
+      "C06"
+    ]
+  },
+  {
+    "id": 166,
+    "name": "Trenchcoat",
+    "file": "166-Trenchcoat",
+    "cards": [
+      "C06"
+    ]
+  },
+  {
+    "id": 167,
+    "name": "Sort handske",
+    "file": "167-Sort-handske",
+    "cards": [
+      "C06"
+    ]
+  },
+  {
+    "id": 168,
+    "name": "Grydeske",
+    "file": "168-Grydeske",
+    "cards": [
+      "C07"
+    ]
+  },
+  {
+    "id": 169,
+    "name": "Viskestykke",
+    "file": "169-Viskestykke",
+    "cards": [
+      "C07"
+    ]
+  },
+  {
+    "id": 170,
+    "name": "Låsespray",
+    "file": "170-Laasespray",
+    "cards": [
+      "C07"
+    ]
+  },
+  {
+    "id": 171,
+    "name": "Muffinform",
+    "file": "171-Muffinform",
+    "cards": [
+      "C07"
+    ]
+  },
+  {
+    "id": 172,
+    "name": "Velcrobånd",
+    "file": "172-Velcrobaand",
+    "cards": [
+      "C08"
+    ]
+  },
+  {
+    "id": 173,
+    "name": "Mobiloplader",
+    "file": "173-Mobiloplader",
+    "cards": [
+      "C08"
+    ]
+  },
+  {
+    "id": 174,
+    "name": "Plastikpose",
+    "file": "174-Plastikpose",
+    "cards": [
+      "C08"
+    ]
+  },
+  {
+    "id": 175,
+    "name": "Moppe",
+    "file": "175-Moppe",
+    "cards": [
+      "C08"
+    ]
+  },
+  {
+    "id": 176,
+    "name": "Fodskammel",
+    "file": "176-Fodskammel",
+    "cards": [
+      "C08"
+    ]
+  },
+  {
+    "id": 177,
+    "name": "Optager",
+    "file": "177-Optager",
+    "cards": [
+      "C09"
+    ]
+  },
+  {
+    "id": 178,
+    "name": "En gammel telefon",
+    "file": "178-En-gammel-telefon",
+    "cards": [
+      "C09"
+    ]
+  },
+  {
+    "id": 179,
+    "name": "Snooze-knap",
+    "file": "179-Snooze-knap",
+    "cards": [
+      "C09"
+    ]
+  },
+  {
+    "id": 180,
+    "name": "Hovedtelefoner",
+    "file": "180-Hovedtelefoner",
+    "cards": [
+      "C09"
+    ]
+  },
+  {
+    "id": 181,
+    "name": "Sangbog",
+    "file": "181-Sangbog",
+    "cards": [
+      "C09"
+    ]
+  },
+  {
+    "id": 182,
+    "name": "Sikkerhedsnåle",
+    "file": "182-Sikkerhedsnaale",
+    "cards": [
+      "C10"
+    ]
+  },
+  {
+    "id": 183,
+    "name": "Papkasse",
+    "file": "183-Papkasse",
+    "cards": [
+      "C10",
+      "C11"
+    ]
+  },
+  {
+    "id": 184,
+    "name": "Sakseetui",
+    "file": "184-Sakseetui",
+    "cards": [
+      "C10"
+    ]
+  },
+  {
+    "id": 185,
+    "name": "Bælte",
+    "file": "185-Baelte",
+    "cards": [
+      "C10"
+    ]
+  },
+  {
+    "id": 186,
+    "name": "Haveslange",
+    "file": "186-Haveslange",
+    "cards": [
+      "C11"
+    ]
+  },
+  {
+    "id": 187,
+    "name": "Kvittering",
+    "file": "187-Kvittering",
+    "cards": [
+      "C11"
+    ]
+  },
+  {
+    "id": 188,
+    "name": "Dørstopper",
+    "file": "188-Doerstopper",
+    "cards": [
+      "C11"
+    ]
+  },
+  {
+    "id": 189,
+    "name": "Guldramme",
+    "file": "189-Guldramme",
+    "cards": [
+      "C12"
+    ]
+  },
+  {
+    "id": 190,
+    "name": "Tastatur",
+    "file": "190-Tastatur",
+    "cards": [
+      "C12"
+    ]
+  },
+  {
+    "id": 191,
+    "name": "Nodeark",
+    "file": "191-Nodeark",
+    "cards": [
+      "C12"
+    ]
+  },
+  {
+    "id": 192,
+    "name": "Sangskjuler",
+    "file": "192-Sangskjuler",
+    "cards": [
+      "C12"
+    ]
+  },
+  {
+    "id": 193,
+    "name": "Badeand",
+    "file": "193-Badeand",
+    "cards": []
+  },
+  {
+    "id": 194,
+    "name": "Pokal",
+    "file": "194-Pokal",
+    "cards": []
+  },
+  {
+    "id": 195,
+    "name": "Svømmebriller",
+    "file": "195-Svoemmebriller",
+    "cards": []
+  },
+  {
+    "id": 196,
+    "name": "Chili",
+    "file": "196-Chili",
+    "cards": []
+  },
+  {
+    "id": 197,
+    "name": "Isterning",
+    "file": "197-Isterning",
+    "cards": []
+  },
+  {
+    "id": 198,
+    "name": "Diskokugle",
+    "file": "198-Diskokugle",
+    "cards": []
+  },
+  {
+    "id": 199,
+    "name": "Guldtand",
+    "file": "199-Guldtand",
+    "cards": []
+  },
+  {
+    "id": 200,
+    "name": "Pruttepude",
+    "file": "200-Pruttepude",
+    "cards": []
+  }
+]

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Lommelygte</title>
+<desc id="d">Blå lommelygte med riflet håndtag, pink knap og blank reflektor.</desc>
+<defs>
+<linearGradient id="chrome" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#2c1743"/><stop offset="9%" stop-color="#945f92"/><stop offset="19%" stop-color="#fff8fc"/><stop offset="28%" stop-color="#b59aba"/><stop offset="45%" stop-color="#504467"/><stop offset="50%" stop-color="#292442"/><stop offset="65%" stop-color="#977994"/><stop offset="80%" stop-color="#f2fbff"/><stop offset="88%" stop-color="#75dfff"/><stop offset="96%" stop-color="#5d416f"/><stop offset="100%" stop-color="#260f2c"/></linearGradient>
+<linearGradient id="rubber" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#130c23"/><stop offset="17%" stop-color="#574968"/><stop offset="33%" stop-color="#262035"/><stop offset="50%" stop-color="#130d25"/><stop offset="67%" stop-color="#30203c"/><stop offset="83%" stop-color="#191121"/><stop offset="100%" stop-color="#402043"/></linearGradient>
+<linearGradient id="ice" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#ccf7ff"/><stop offset="25%" stop-color="#77e3ff"/><stop offset="50%" stop-color="#4584c9"/><stop offset="75%" stop-color="#24356a"/><stop offset="100%" stop-color="#122352"/></linearGradient>
+<linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff2b3"/><stop offset="20%" stop-color="#ffc24f"/><stop offset="40%" stop-color="#ffc92a"/><stop offset="60%" stop-color="#ef7813"/><stop offset="80%" stop-color="#ab390a"/><stop offset="100%" stop-color="#ff9c26"/></linearGradient>
+<linearGradient id="ash" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#303a68"/><stop offset="25%" stop-color="#464065"/><stop offset="50%" stop-color="#302347"/><stop offset="75%" stop-color="#18142f"/><stop offset="100%" stop-color="#562454"/></linearGradient>
+<linearGradient id="ashx" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#303a68"/><stop offset="25%" stop-color="#464065"/><stop offset="50%" stop-color="#302347"/><stop offset="75%" stop-color="#18142f"/><stop offset="100%" stop-color="#562454"/></linearGradient>
+<linearGradient id="jadey" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#b9ffeb"/><stop offset="20%" stop-color="#35ecd1"/><stop offset="40%" stop-color="#00c3b9"/><stop offset="60%" stop-color="#007489"/><stop offset="80%" stop-color="#103c58"/><stop offset="100%" stop-color="#19bbcb"/></linearGradient>
+<linearGradient id="rose" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff1f6"/><stop offset="20%" stop-color="#ff91ab"/><stop offset="40%" stop-color="#ff2983"/><stop offset="60%" stop-color="#f30548"/><stop offset="80%" stop-color="#9b073e"/><stop offset="100%" stop-color="#ff4fac"/></linearGradient>
+<linearGradient id="purplex" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#ecaaff"/><stop offset="20%" stop-color="#c372ff"/><stop offset="40%" stop-color="#9e40f7"/><stop offset="60%" stop-color="#4d259e"/><stop offset="80%" stop-color="#1e1755"/><stop offset="100%" stop-color="#7665ec"/></linearGradient>
+<linearGradient id="bluex" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#87fbff"/><stop offset="20%" stop-color="#1ac8ff"/><stop offset="40%" stop-color="#2275ee"/><stop offset="60%" stop-color="#3037b3"/><stop offset="80%" stop-color="#190d59"/><stop offset="100%" stop-color="#598fef"/></linearGradient>
+</defs>
+<g id="lygte" transform="rotate(42 256 256)" >
+<rect x="191" y="124" width="130" height="352" rx="24" fill="url(#ashx)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M204 265v145" fill="none" stroke="#18448a" stroke-width="5" opacity="1"/>
+<path d="M223 265v145" fill="none" stroke="#18448a" stroke-width="5" opacity="1"/>
+<path d="M242 265v145" fill="none" stroke="#18448a" stroke-width="5" opacity="1"/>
+<path d="M261 265v145" fill="none" stroke="#18448a" stroke-width="5" opacity="1"/>
+<path d="M280 265v145" fill="none" stroke="#18448a" stroke-width="5" opacity="1"/>
+<path d="M299 265v145" fill="none" stroke="#18448a" stroke-width="5" opacity="1"/>
+<rect x="177" y="403" width="158" height="56" rx="15" fill="url(#purplex)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M201 417V444 M223 417V444 M245 417V444 M267 417V444 M289 417V444 M311 417V444" fill="none" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M124 85H388V141L313 245H199L124 141Z" fill="url(#bluex)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M139 151Q256 224 372 151 M157 176Q256 242 355 176" fill="none" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="256" cy="96" rx="132" ry="71" fill="url(#chrome)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<ellipse cx="256" cy="96" rx="112" ry="54" fill="url(#jadey)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<ellipse cx="256" cy="111" rx="55" ry="34" fill="url(#gold)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="256" cy="103" rx="34" ry="26" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="221" y="241" width="72" height="93" rx="29" fill="url(#ash)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="257" cy="273" rx="27" ry="22" fill="url(#rose)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M202 271V390 M144 79Q160 48 215 41" fill="none" stroke="#90ffff" stroke-width="6" opacity="1"/>
+</g>
+<path transform="translate(391 121) rotate(11) scale(0.74)" fill="#fffafb" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(424.3 87.69999999999999) rotate(11) scale(0.2738)" fill="#90ffff" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(124 345) rotate(11) scale(0.52)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</svg>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Polet</title>
+<desc id="d">Gylden spillepolet med en pink stjerne og stribet kant.</desc>
+<defs>
+<linearGradient id="chrome" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#2c1743"/><stop offset="9%" stop-color="#945f92"/><stop offset="19%" stop-color="#fff8fc"/><stop offset="28%" stop-color="#b59aba"/><stop offset="45%" stop-color="#504467"/><stop offset="50%" stop-color="#292442"/><stop offset="65%" stop-color="#977994"/><stop offset="80%" stop-color="#f2fbff"/><stop offset="88%" stop-color="#75dfff"/><stop offset="96%" stop-color="#5d416f"/><stop offset="100%" stop-color="#260f2c"/></linearGradient>
+<linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fffbaa"/><stop offset="20%" stop-color="#ffd665"/><stop offset="40%" stop-color="#ffaa1a"/><stop offset="60%" stop-color="#fbed75"/><stop offset="80%" stop-color="#ba4709"/><stop offset="100%" stop-color="#ff9726"/></linearGradient>
+<linearGradient id="pink" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffb5fa"/><stop offset="25%" stop-color="#ff41c2"/><stop offset="50%" stop-color="#f51274"/><stop offset="75%" stop-color="#b70b58"/><stop offset="100%" stop-color="#721343"/></linearGradient>
+<linearGradient id="pearl" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff9fd"/><stop offset="25%" stop-color="#fffce3"/><stop offset="50%" stop-color="#d7efff"/><stop offset="75%" stop-color="#9fb2da"/><stop offset="100%" stop-color="#6f6291"/></linearGradient>
+<linearGradient id="red" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffb79b"/><stop offset="25%" stop-color="#ff5047"/><stop offset="50%" stop-color="#f40b31"/><stop offset="75%" stop-color="#b5043b"/><stop offset="100%" stop-color="#570832"/></linearGradient>
+</defs>
+<g id="rekvisit-47" transform="translate(1.61 -4.47) scale(0.98895)">
+<g id="polet" transform="rotate(-23 256 256)" >
+<ellipse cx="254" cy="275" rx="216" ry="198" fill="url(#chrome)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<ellipse cx="254" cy="253" rx="216" ry="198" fill="url(#gold)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<ellipse cx="254" cy="253" rx="197" ry="178" fill="url(#pink)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<g id="felt0" transform="rotate(0 254 253)" >
+<path d="M240 78L268 78L264 119H244Z" fill="url(#pearl)" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="felt1" transform="rotate(22.5 254 253)" >
+<path d="M240 78L268 78L264 119H244Z" fill="url(#pearl)" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="felt2" transform="rotate(45 254 253)" >
+<path d="M240 78L268 78L264 119H244Z" fill="url(#pearl)" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="felt3" transform="rotate(67.5 254 253)" >
+<path d="M240 78L268 78L264 119H244Z" fill="url(#pearl)" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="felt4" transform="rotate(90 254 253)" >
+<path d="M240 78L268 78L264 119H244Z" fill="url(#pearl)" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="felt5" transform="rotate(112.5 254 253)" >
+<path d="M240 78L268 78L264 119H244Z" fill="url(#pearl)" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="felt6" transform="rotate(135 254 253)" >
+<path d="M240 78L268 78L264 119H244Z" fill="url(#pearl)" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="felt7" transform="rotate(157.5 254 253)" >
+<path d="M240 78L268 78L264 119H244Z" fill="url(#pearl)" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="felt8" transform="rotate(180 254 253)" >
+<path d="M240 78L268 78L264 119H244Z" fill="url(#pearl)" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="felt9" transform="rotate(202.5 254 253)" >
+<path d="M240 78L268 78L264 119H244Z" fill="url(#pearl)" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="felt10" transform="rotate(225 254 253)" >
+<path d="M240 78L268 78L264 119H244Z" fill="url(#pearl)" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="felt11" transform="rotate(247.5 254 253)" >
+<path d="M240 78L268 78L264 119H244Z" fill="url(#pearl)" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="felt12" transform="rotate(270 254 253)" >
+<path d="M240 78L268 78L264 119H244Z" fill="url(#pearl)" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="felt13" transform="rotate(292.5 254 253)" >
+<path d="M240 78L268 78L264 119H244Z" fill="url(#pearl)" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="felt14" transform="rotate(315 254 253)" >
+<path d="M240 78L268 78L264 119H244Z" fill="url(#pearl)" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="felt15" transform="rotate(337.5 254 253)" >
+<path d="M240 78L268 78L264 119H244Z" fill="url(#pearl)" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<ellipse cx="254" cy="253" rx="162" ry="150" fill="url(#gold)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<ellipse cx="254" cy="253" rx="144" ry="133" fill="none" stroke="#8e3819" stroke-width="5" opacity="1"/>
+<path d="M254 137L288 206L364 217L309 271L322 347L254 311L186 347L199 271L144 217L220 206Z" fill="url(#pink)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M254 174L277 221L329 229L292 265L300 317L254 293L208 317L216 265L179 229L231 221Z" fill="url(#red)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M74 177Q122 84 232 74" fill="none" stroke="#fffafb" stroke-width="6" opacity="1"/>
+<path d="M94 331Q123 402 250 430" fill="none" stroke="#fc52dc" stroke-width="5" opacity="1"/>
+</g>
+<path transform="translate(118 127) rotate(11) scale(0.66)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(356 377) rotate(11) scale(0.58)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

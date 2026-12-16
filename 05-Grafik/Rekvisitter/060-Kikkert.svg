@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Kikkert</title>
+<desc id="d">Prismekikkert med justeringshjul og spejlinger i linserne.</desc>
+<defs>
+<linearGradient id="chrome" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#2c1743"/><stop offset="9%" stop-color="#945f92"/><stop offset="19%" stop-color="#fff8fc"/><stop offset="28%" stop-color="#b59aba"/><stop offset="45%" stop-color="#504467"/><stop offset="50%" stop-color="#292442"/><stop offset="65%" stop-color="#977994"/><stop offset="80%" stop-color="#f2fbff"/><stop offset="88%" stop-color="#75dfff"/><stop offset="96%" stop-color="#5d416f"/><stop offset="100%" stop-color="#260f2c"/></linearGradient>
+<linearGradient id="blue" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#99f8ff"/><stop offset="25%" stop-color="#12dbff"/><stop offset="50%" stop-color="#009bf9"/><stop offset="75%" stop-color="#3355db"/><stop offset="100%" stop-color="#16235e"/></linearGradient>
+<linearGradient id="coal" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#7c6ba1"/><stop offset="20%" stop-color="#3c345d"/><stop offset="40%" stop-color="#312347"/><stop offset="60%" stop-color="#1d1730"/><stop offset="80%" stop-color="#171120"/><stop offset="100%" stop-color="#563450"/></linearGradient>
+<linearGradient id="violet" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffbcff"/><stop offset="25%" stop-color="#c084ff"/><stop offset="50%" stop-color="#8d40ef"/><stop offset="75%" stop-color="#6822d2"/><stop offset="100%" stop-color="#352166"/></linearGradient>
+</defs>
+<g id="rekvisit-60" transform="translate(-7.65 11.61) scale(0.97814)">
+<g id="kikkert" transform="rotate(-12 256 256)" >
+<rect x="134" y="165" width="245" height="114" rx="34" fill="url(#coal)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<rect x="212" y="143" width="89" height="116" rx="14" fill="url(#chrome)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M222 155v86" fill="none" stroke="#38143c" stroke-width="4" opacity="1"/>
+<path d="M235 155v86" fill="none" stroke="#38143c" stroke-width="4" opacity="1"/>
+<path d="M248 155v86" fill="none" stroke="#38143c" stroke-width="4" opacity="1"/>
+<path d="M261 155v86" fill="none" stroke="#38143c" stroke-width="4" opacity="1"/>
+<path d="M274 155v86" fill="none" stroke="#38143c" stroke-width="4" opacity="1"/>
+<path d="M287 155v86" fill="none" stroke="#38143c" stroke-width="4" opacity="1"/>
+<g id="linse139" transform="translate(139 323) rotate(5)" >
+<rect x="-70" y="-243" width="140" height="111" rx="24" fill="url(#coal)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<rect x="-74" y="-234" width="148" height="34" rx="13" fill="url(#chrome)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<rect x="-77" y="-178" width="154" height="163" rx="36" fill="url(#blue)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M-104 -5L-81 -118Q-44 -148 63 -121L103 -13Z" fill="url(#coal)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M-74 -59L-66 -96L-43 -102" fill="none" stroke="#81fcff" stroke-width="7" opacity="1"/>
+<ellipse cx="0" cy="0" rx="105" ry="105" fill="url(#coal)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<ellipse cx="0" cy="0" rx="91" ry="91" fill="url(#chrome)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="0" cy="0" rx="78" ry="78" fill="url(#violet)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="0" cy="0" rx="68" ry="68" fill="url(#blue)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-64 4Q-50 -86 43 -48Q-44 -18 -53 33Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="0.7"/>
+<path d="M-3 61Q47 15 56 -18Q67 54 -3 61Z" fill="#671bb7" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M-54 42Q-8 84 47 47" fill="none" stroke="#fc52dc" stroke-width="6" opacity="1"/>
+</g>
+<g id="linse373" transform="translate(373 323) rotate(-5)" >
+<rect x="-70" y="-243" width="140" height="111" rx="24" fill="url(#coal)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<rect x="-74" y="-234" width="148" height="34" rx="13" fill="url(#chrome)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<rect x="-77" y="-178" width="154" height="163" rx="36" fill="url(#blue)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M-104 -5L-81 -118Q-44 -148 63 -121L103 -13Z" fill="url(#coal)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M-74 -59L-66 -96L-43 -102" fill="none" stroke="#81fcff" stroke-width="7" opacity="1"/>
+<ellipse cx="0" cy="0" rx="105" ry="105" fill="url(#coal)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<ellipse cx="0" cy="0" rx="91" ry="91" fill="url(#chrome)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="0" cy="0" rx="78" ry="78" fill="url(#violet)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="0" cy="0" rx="68" ry="68" fill="url(#blue)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-64 4Q-50 -86 43 -48Q-44 -18 -53 33Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="0.7"/>
+<path d="M-3 61Q47 15 56 -18Q67 54 -3 61Z" fill="#671bb7" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M-54 42Q-8 84 47 47" fill="none" stroke="#fc52dc" stroke-width="6" opacity="1"/>
+</g>
+</g>
+<path transform="translate(382 279) rotate(11) scale(0.56)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(84 320) rotate(11) scale(0.62)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Cykelhjelm</title>
+<desc id="d">Ventileret cykelhjelm i kirsebærrød med sort rem og skygge.</desc>
+<defs>
+<linearGradient id="steelY" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#362940"/><stop offset="14%" stop-color="#c190bc"/><stop offset="29%" stop-color="#ffffff"/><stop offset="43%" stop-color="#9982a2"/><stop offset="57%" stop-color="#44335a"/><stop offset="71%" stop-color="#c2effc"/><stop offset="86%" stop-color="#49d9ff"/><stop offset="100%" stop-color="#483671"/></linearGradient>
+<linearGradient id="ice" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="25%" stop-color="#ccfcff"/><stop offset="46%" stop-color="#54ddff"/><stop offset="75%" stop-color="#515ab7"/><stop offset="100%" stop-color="#120e49"/></linearGradient>
+<linearGradient id="dark" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#6e5380"/><stop offset="20%" stop-color="#271737"/><stop offset="40%" stop-color="#130e28"/><stop offset="60%" stop-color="#4b3b64"/><stop offset="80%" stop-color="#201930"/><stop offset="100%" stop-color="#0f0925"/></linearGradient>
+<linearGradient id="coal" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#241837"/><stop offset="17%" stop-color="#70567e"/><stop offset="33%" stop-color="#3d3252"/><stop offset="50%" stop-color="#170e2f"/><stop offset="67%" stop-color="#352a46"/><stop offset="83%" stop-color="#10051c"/><stop offset="100%" stop-color="#523650"/></linearGradient>
+<linearGradient id="hot" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ff829d"/><stop offset="17%" stop-color="#ff3650"/><stop offset="33%" stop-color="#ff184a"/><stop offset="50%" stop-color="#a40632"/><stop offset="67%" stop-color="#640530"/><stop offset="83%" stop-color="#e20861"/><stop offset="100%" stop-color="#ff7dd6"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(-12.02 -13.56) scale(1.02494)">
+<g id="hagerem" transform="" >
+<path d="M108 282L198 435Q212 457 238 430L375 285 M249 269L209 418" fill="none" stroke="#1b0928" stroke-width="37" opacity="1"/>
+<path d="M108 282L198 435Q212 457 238 430L375 285 M249 269L209 418" fill="none" stroke="url(#dark)" stroke-width="23" opacity="1"/>
+<path d="M105 288L184 422M242 434L318 349" fill="none" stroke="#ff37a9" stroke-width="3" opacity="1"/>
+<g id="spaende" transform="rotate(35 290 380)" >
+<rect x="267" y="342" width="46" height="74" rx="7" fill="url(#hot)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<rect x="278" y="358" width="24" height="16" rx="5" fill="url(#coal)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+</g>
+</g>
+<g id="hjelm" transform="rotate(-10 256 256)" >
+<path d="M48 279C37 143 149 64 267 74C383 80 436 165 447 241L473 298L404 288Q383 336 332 323L190 307Q127 337 56 319Z" fill="url(#dark)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M49 277C30 124 157 55 265 67C373 73 428 140 449 238L396 262L330 256L316 277L178 270L145 300L76 296Z" fill="url(#hot)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M335 248L430 225L479 267L475 295L387 276L295 281Z" fill="url(#dark)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M310 270L402 260L470 278" fill="none" stroke="#42f7ff" stroke-width="4" opacity="1"/>
+<path d="M63 288Q50 206 95 150M132 118Q231 40 347 103" fill="none" stroke="#fffafb" stroke-width="7" opacity="1"/>
+<path d="M71 307L145 312L185 283L314 287L337 269" fill="none" stroke="#ff37a9" stroke-width="5" opacity="1"/>
+<path d="M64 246Q190 205 302 226L349 221L312 254L179 249L144 277L77 271Z" fill="url(#ice)" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M85 219Q113 137 180 121Q131 161 124 209Z" fill="url(#coal)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M85 219Q113 137 180 121Q131 161 124 209Z" fill="none" stroke="#ffabc5" stroke-width="2.4" opacity="1"/>
+<path d="M161 204Q191 112 248 102Q215 143 214 197Z" fill="url(#coal)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M161 204Q191 112 248 102Q215 143 214 197Z" fill="none" stroke="#ffabc5" stroke-width="2.4" opacity="1"/>
+<path d="M252 197Q255 132 289 107L309 190Z" fill="url(#coal)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M252 197Q255 132 289 107L309 190Z" fill="none" stroke="#ffabc5" stroke-width="2.4" opacity="1"/>
+<path d="M351 192L331 124Q383 160 394 190Z" fill="url(#coal)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M351 192L331 124Q383 160 394 190Z" fill="none" stroke="#ffabc5" stroke-width="2.4" opacity="1"/>
+<ellipse cx="106" cy="260" rx="8" ry="8" fill="url(#steelY)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M102.48 263.52l7.04 -7.04" fill="none" stroke="#2d2450" stroke-width="2.6" opacity="1"/>
+<ellipse cx="360" cy="299" rx="8" ry="8" fill="url(#steelY)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M356.48 302.52l7.04 -7.04" fill="none" stroke="#2d2450" stroke-width="2.6" opacity="1"/>
+<path transform="translate(135 119) rotate(11) scale(0.48)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</g>
+</svg>

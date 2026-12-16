@@ -1,0 +1,45 @@
+Oprindelige noter fra designpakke 1.1
+Se CHANGELOG.md og TESTSTATUS.md for den aktuelle udgave 1.1.0.
+
+GØR DET VÆRRE!   /   VERSION 1.1
+Fra seks til 200 rekvisitter
+
+REKVISITTER
+• 194 nye motiver. De 192 forskellige ting fra kortene har nu egne billeder.
+  Otte ekstra er lavet til egne kort og nye benspænd.
+• Alle findes som redigerbar SVG og gennemsigtig PNG i 1024 × 1024.
+• Galleri med navnesøgning, værtsfilter, kortnumre, tilfældige par og filhentning.
+• 8 A4-ark med 25 nummererede brikker pr. side.
+• Bjarne med rekvisitkassen og en oversigt med 20 udvalgte motiver.
+
+SPIL OG KORTVÆRKSTED
+• Fortælleren ser seks illustrerede valg. Bordet ser de to valgte ting.
+• Efter værtens benspænd kan I trække en ekstra ting, skifte den eller fjerne den.
+• Værkstedets billedvælger lægger seks valgte ting ind på én gang.
+  I kan stadig skrive jeres egne ord i felterne.
+• Importgrænserne og valideringen af tekst er gjort ens i spil og værksted.
+• Finns ur bruger nu den forløbne tid. Knapperne beholder fokus efter valg.
+• Spillet har stadig 36 oprindelige kort, og den gamle kioskudgave ligger i 12-Bonus.
+
+GRAFIK OG KOMPONENTER
+• Nyt sæt af små værtsportrætter i SVG og PNG. De detaljerede originale
+  PNG-figurer er bevaret til store visninger.
+• Rettet indvendige konturstreger i titellogoer og uens luft omkring motiver.
+• Rettet Connies eksempel på facit til C01 og Finns farve på benspændsknappen.
+• Otte nye ikoner og tolv nye komponenter til hver vært giver nu
+  48 fælles ikoner og 138 tematiserede dele. Alle findes som SVG og PNG.
+• Nyt fokus på knapper, søgning, filvalg, fejl, bekræftelse og fuld fremdrift.
+• De 18 redigerbare skærmskitser har fået motiver på missionerne og ens
+  betegnelser for turene. Skitserne viser designet i to faste formater.
+• Designguiden har fået et afsnit om rekvisitter og opdaterede tal.
+
+KONTROL OG AFGRÆNSNING
+• Visuel gennemgang af rekvisitark, karakterer, titler og skærmdesign.
+• 216 placeringer af ting på kort er koblet til motiver. Alle 200 PNG-filer
+  er kontrolleret for dimensioner, gennemsigtighed og afstand til kanten.
+• Spil, kortværksted og galleri er afprøvet med simulerede klik.
+  En kopieret kortstak med seks nye valg er eksporteret og læst ind i spillet.
+• De 400 filhenvisninger til motiver er kontrolleret. PDF-ark er kontrolleret
+  digitalt. Ingen fysisk prøveudskrift eller test i en rigtig browser på telefon,
+  tablet eller computer er gennemført. Små detaljer i originalillustrationerne
+  kan stadig være synlige ved stor forstørrelse.

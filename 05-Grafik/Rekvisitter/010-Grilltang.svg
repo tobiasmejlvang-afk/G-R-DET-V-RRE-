@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Grilltang</title>
+<desc id="d">Åben grilltang med riflede røde håndtag og blanke kæber.</desc>
+<defs>
+<linearGradient id="steel" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#353252"/><stop offset="11%" stop-color="#896693"/><stop offset="22%" stop-color="#fbe7ff"/><stop offset="33%" stop-color="#ffffff"/><stop offset="44%" stop-color="#98849f"/><stop offset="56%" stop-color="#473961"/><stop offset="67%" stop-color="#7c7f9b"/><stop offset="78%" stop-color="#ddfcff"/><stop offset="89%" stop-color="#4bd6fe"/><stop offset="100%" stop-color="#433057"/></linearGradient>
+<linearGradient id="steelY" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#362940"/><stop offset="14%" stop-color="#c190bc"/><stop offset="29%" stop-color="#ffffff"/><stop offset="43%" stop-color="#9982a2"/><stop offset="57%" stop-color="#44335a"/><stop offset="71%" stop-color="#c2effc"/><stop offset="86%" stop-color="#49d9ff"/><stop offset="100%" stop-color="#483671"/></linearGradient>
+<linearGradient id="red" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#911044"/><stop offset="14%" stop-color="#ff1743"/><stop offset="29%" stop-color="#ff5437"/><stop offset="43%" stop-color="#ff1328"/><stop offset="57%" stop-color="#b60834"/><stop offset="71%" stop-color="#661432"/><stop offset="86%" stop-color="#d01251"/><stop offset="100%" stop-color="#ff57b0"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(-54.63 53.48) scale(0.97835)">
+<g id="grilltang" transform="rotate(38 256 256)" >
+<g id="venstre" transform="translate(256 0) scale(1 1)" >
+<path d="M-4 469Q-18 467 -28 446L-135 110L-112 92L13 450Z" fill="url(#steel)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M-140 174Q-164 166 -155 148Q-181 130 -168 111Q-188 88 -172 72Q-182 41 -158 31Q-134 18 -119 36Q-90 32 -89 57Q-62 60 -68 82Q-43 92 -60 113Q-47 138 -81 151Z" fill="url(#steelY)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M-153 47Q-134 38 -113 106M-141 149L-106 139" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M-153 71l18 50" fill="none" stroke="#2d2450" stroke-width="6" opacity="1"/>
+<path d="M-129 66l18 50" fill="none" stroke="#2d2450" stroke-width="6" opacity="1"/>
+<path d="M-105 61l18 50" fill="none" stroke="#2d2450" stroke-width="6" opacity="1"/>
+<g id="greb1" transform="rotate(-19 -56 279)" >
+<rect x="-82" y="202" width="52" height="174" rx="17" fill="url(#red)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M-70 221V350" fill="none" stroke="#ffb1b1" stroke-width="4" opacity="1"/>
+<path d="M-59 236h22" fill="none" stroke="#420c43" stroke-width="6" opacity="1"/>
+<path d="M-59 257h22" fill="none" stroke="#420c43" stroke-width="6" opacity="1"/>
+<path d="M-59 278h22" fill="none" stroke="#420c43" stroke-width="6" opacity="1"/>
+<path d="M-59 299h22" fill="none" stroke="#420c43" stroke-width="6" opacity="1"/>
+<path d="M-59 320h22" fill="none" stroke="#420c43" stroke-width="6" opacity="1"/>
+<path d="M-59 341h22" fill="none" stroke="#420c43" stroke-width="6" opacity="1"/>
+</g>
+</g>
+<g id="hoejre" transform="translate(256 0) scale(-1 1)" >
+<path d="M-4 469Q-18 467 -28 446L-135 110L-112 92L13 450Z" fill="url(#steel)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M-140 174Q-164 166 -155 148Q-181 130 -168 111Q-188 88 -172 72Q-182 41 -158 31Q-134 18 -119 36Q-90 32 -89 57Q-62 60 -68 82Q-43 92 -60 113Q-47 138 -81 151Z" fill="url(#steelY)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M-153 47Q-134 38 -113 106M-141 149L-106 139" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M-153 71l18 50" fill="none" stroke="#2d2450" stroke-width="6" opacity="1"/>
+<path d="M-129 66l18 50" fill="none" stroke="#2d2450" stroke-width="6" opacity="1"/>
+<path d="M-105 61l18 50" fill="none" stroke="#2d2450" stroke-width="6" opacity="1"/>
+<g id="greb2" transform="rotate(-19 -56 279)" >
+<rect x="-82" y="202" width="52" height="174" rx="17" fill="url(#red)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M-70 221V350" fill="none" stroke="#ffb1b1" stroke-width="4" opacity="1"/>
+<path d="M-59 236h22" fill="none" stroke="#420c43" stroke-width="6" opacity="1"/>
+<path d="M-59 257h22" fill="none" stroke="#420c43" stroke-width="6" opacity="1"/>
+<path d="M-59 278h22" fill="none" stroke="#420c43" stroke-width="6" opacity="1"/>
+<path d="M-59 299h22" fill="none" stroke="#420c43" stroke-width="6" opacity="1"/>
+<path d="M-59 320h22" fill="none" stroke="#420c43" stroke-width="6" opacity="1"/>
+<path d="M-59 341h22" fill="none" stroke="#420c43" stroke-width="6" opacity="1"/>
+</g>
+</g>
+<ellipse cx="256" cy="448" rx="27" ry="27" fill="url(#steelY)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<ellipse cx="256" cy="448" rx="15" ry="15" fill="url(#steelY)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M249.4 454.6l13.2 -13.2" fill="none" stroke="#2d2450" stroke-width="2.6" opacity="1"/>
+<path transform="translate(116 56) rotate(11) scale(0.5)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(398 112) rotate(11) scale(0.34)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</g>
+</svg>

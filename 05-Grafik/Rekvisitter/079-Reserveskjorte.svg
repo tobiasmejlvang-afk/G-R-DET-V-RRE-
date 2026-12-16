@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Reserveskjorte</title>
+<desc id="d">Hvid kortærmet skjorte med åben krave, perlemorsknapper og brystlomme.</desc>
+<defs>
+<linearGradient id="purple" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ecaaff"/><stop offset="20%" stop-color="#c372ff"/><stop offset="40%" stop-color="#9e40f7"/><stop offset="60%" stop-color="#4d259e"/><stop offset="80%" stop-color="#1e1755"/><stop offset="100%" stop-color="#7665ec"/></linearGradient>
+<linearGradient id="cloud" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="20%" stop-color="#fef7ff"/><stop offset="40%" stop-color="#e3f6ff"/><stop offset="60%" stop-color="#b6c7f7"/><stop offset="80%" stop-color="#7974b5"/><stop offset="100%" stop-color="#f1a4da"/></linearGradient>
+<linearGradient id="cloudy" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="20%" stop-color="#fef7ff"/><stop offset="40%" stop-color="#e3f6ff"/><stop offset="60%" stop-color="#b6c7f7"/><stop offset="80%" stop-color="#7974b5"/><stop offset="100%" stop-color="#f1a4da"/></linearGradient>
+</defs>
+<g id="skjorte" transform="rotate(-7 256 256)" >
+<path d="M116 117L211 79H305L395 117L468 255L374 297L367 249L378 445H134L145 249L138 297L43 255Z" fill="url(#cloud)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M142 259Q153 190 120 128Q187 179 143 296 M365 263Q347 168 393 125Q356 205 374 283" fill="url(#purple)" stroke="none" stroke-width="0" opacity="0.55"/>
+<path d="M53 236L132 271 M381 273L455 236 M149 427H368" fill="none" stroke="#18448a" stroke-width="5" opacity="1"/>
+<path d="M256 159V430" fill="none" stroke="#18448a" stroke-width="5" opacity="1"/>
+<path d="M193 64Q256 38 319 64L257 157Z" fill="url(#purple)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M193 64L256 151L201 183L162 105Z M319 64L256 151L311 183L350 105Z" fill="url(#cloudy)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M282 225H350V281L316 302L282 281Z" fill="url(#cloud)" stroke="#18448a" stroke-width="4" opacity="1"/>
+<path d="M286 239H347 M182 391L161 410 M177 377L168 385" fill="none" stroke="#18448a" stroke-width="3" opacity="1"/>
+<ellipse cx="256" cy="195" rx="9" ry="9" fill="url(#cloud)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M251.68 198.6l8.64 -7.2" fill="none" stroke="#1b0928" stroke-width="2.4" opacity="1"/>
+<ellipse cx="256" cy="246" rx="9" ry="9" fill="url(#cloud)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M251.68 249.6l8.64 -7.2" fill="none" stroke="#1b0928" stroke-width="2.4" opacity="1"/>
+<ellipse cx="256" cy="297" rx="9" ry="9" fill="url(#cloud)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M251.68 300.6l8.64 -7.2" fill="none" stroke="#1b0928" stroke-width="2.4" opacity="1"/>
+<ellipse cx="256" cy="348" rx="9" ry="9" fill="url(#cloud)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M251.68 351.6l8.64 -7.2" fill="none" stroke="#1b0928" stroke-width="2.4" opacity="1"/>
+<ellipse cx="256" cy="399" rx="9" ry="9" fill="url(#cloud)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M251.68 402.6l8.64 -7.2" fill="none" stroke="#1b0928" stroke-width="2.4" opacity="1"/>
+<path d="M74 225L124 137L155 124 M150 411V318" fill="none" stroke="#fffafb" stroke-width="7" opacity="1"/>
+</g>
+<path transform="translate(171 177) rotate(11) scale(0.56)" fill="#fffafb" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(196.2 151.8) rotate(11) scale(0.2072)" fill="#90ffff" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(377 278) rotate(11) scale(0.42)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</svg>

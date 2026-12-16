@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="da" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d">
+<title id="t">Høreværn</title>
+<desc id="d">Kraftigt gult høreværn med brede ørepuder, justerbar bøjle og beslag.</desc>
+<defs>
+<linearGradient id="silver" x2="1" y2="1"><stop offset="0%" stop-color="#723671"/><stop offset="13%" stop-color="#f1e7ff"/><stop offset="25%" stop-color="#ffffff"/><stop offset="38%" stop-color="#95c3db"/><stop offset="50%" stop-color="#617099"/><stop offset="63%" stop-color="#38334c"/><stop offset="75%" stop-color="#675a8a"/><stop offset="88%" stop-color="#a3e5ff"/><stop offset="100%" stop-color="#d17ccc"/></linearGradient>
+<linearGradient id="rod" x2="1" y2="0"><stop offset="0%" stop-color="#43174f"/><stop offset="11%" stop-color="#91679a"/><stop offset="22%" stop-color="#fffafb"/><stop offset="33%" stop-color="#cedaff"/><stop offset="44%" stop-color="#807099"/><stop offset="56%" stop-color="#2b1d45"/><stop offset="67%" stop-color="#60557e"/><stop offset="78%" stop-color="#f7fdff"/><stop offset="89%" stop-color="#7ceaff"/><stop offset="100%" stop-color="#3b2757"/></linearGradient>
+<linearGradient id="gold" x2="1" y2="1"><stop offset="0%" stop-color="#ff9c6e"/><stop offset="13%" stop-color="#ffffa6"/><stop offset="25%" stop-color="#fffde1"/><stop offset="38%" stop-color="#ffd248"/><stop offset="50%" stop-color="#ff9838"/><stop offset="63%" stop-color="#c84c1f"/><stop offset="75%" stop-color="#7d1b32"/><stop offset="88%" stop-color="#ff6c3e"/><stop offset="100%" stop-color="#ffee87"/></linearGradient>
+<linearGradient id="yellow" x2="0" y2="1"><stop offset="0%" stop-color="#fffddd"/><stop offset="17%" stop-color="#fff67a"/><stop offset="33%" stop-color="#ffc93f"/><stop offset="50%" stop-color="#f89e21"/><stop offset="67%" stop-color="#f47c30"/><stop offset="83%" stop-color="#a83a43"/><stop offset="100%" stop-color="#f7726b"/></linearGradient>
+<linearGradient id="black" x2="1" y2="0"><stop offset="0%" stop-color="#271435"/><stop offset="17%" stop-color="#625275"/><stop offset="33%" stop-color="#3a3456"/><stop offset="50%" stop-color="#211738"/><stop offset="67%" stop-color="#12112a"/><stop offset="83%" stop-color="#281c49"/><stop offset="100%" stop-color="#56497a"/></linearGradient>
+<linearGradient id="blackv" x2="0" y2="1"><stop offset="0%" stop-color="#915285"/><stop offset="20%" stop-color="#50486a"/><stop offset="40%" stop-color="#302946"/><stop offset="60%" stop-color="#22173b"/><stop offset="80%" stop-color="#0b0c1e"/><stop offset="100%" stop-color="#584779"/></linearGradient>
+<linearGradient id="vinyl" x2="1" y2="1"><stop offset="0%" stop-color="#b84a97"/><stop offset="17%" stop-color="#625484"/><stop offset="33%" stop-color="#373256"/><stop offset="50%" stop-color="#1f1a3b"/><stop offset="67%" stop-color="#101529"/><stop offset="83%" stop-color="#332f66"/><stop offset="100%" stop-color="#7aefff"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(256 256) scale(0.93165) translate(-259.84 -245.76)">
+<g id="hoerevaern-1" transform="rotate(-7 256 256)">
+<path d="M80 327C-17 -12 529 -12 432 327" fill="none" stroke="#1b0928" stroke-width="43" opacity="1"/>
+<path d="M80 327C-17 -12 529 -12 432 327" fill="none" stroke="url(#silver)" stroke-width="29" opacity="1"/>
+<path d="M80 327C-17 -12 529 -12 432 327" fill="none" stroke="#70faff" stroke-width="6.38" opacity="0.7"/>
+<path d="M76 104Q256 -51 436 104L390 161Q256 64 122 161Z" fill="url(#blackv)" stroke="#1b0928" stroke-width="10" opacity="1"/>
+<path d="M107 97Q256 -5 404 97" fill="none" stroke="#ff71d0" stroke-width="6" opacity="1"/>
+<path d="M130 147Q256 59 382 147" fill="none" stroke="#524570" stroke-width="8" opacity="1"/>
+<g id="oekop-2" transform="translate(0 0)">
+<g id="hoereskaal-3" transform="translate(128 333) rotate(-11) scale(1)">
+<rect x="-17" y="-121" width="83" height="242" rx="35" fill="url(#black)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<rect x="-90" y="-107" width="114" height="214" rx="44" fill="url(#yellow)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<rect x="-81" y="-95" width="94" height="189" rx="37" fill="url(#gold)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-70 -47Q-71 -83 -37 -84V80" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<rect x="-99" y="-80" width="41" height="160" rx="20" fill="url(#rod)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="-80" cy="-56" rx="11" ry="11" fill="url(#silver)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M-85.5 -50.5l11 -11" fill="none" stroke="#1b0928" stroke-width="2.4" opacity="1"/>
+<ellipse cx="-80" cy="55" rx="11" ry="11" fill="url(#silver)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M-85.5 60.5l11 -11" fill="none" stroke="#1b0928" stroke-width="2.4" opacity="1"/>
+<rect x="-65" y="-37" width="74" height="74" rx="14" fill="url(#vinyl)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M-52 -17h40" fill="none" stroke="#fff2a1" stroke-width="6" opacity="1"/>
+<path d="M-52 0h40" fill="none" stroke="#fff2a1" stroke-width="6" opacity="1"/>
+<path d="M-52 17h40" fill="none" stroke="#fff2a1" stroke-width="6" opacity="1"/>
+<g id="glimt-4" transform="translate(-53 -84) rotate(10) scale(0.52)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+</g>
+</g>
+<g id="oekop-5" transform="translate(512 0) scale(-1 1)">
+<g id="hoereskaal-6" transform="translate(128 333) rotate(-11) scale(1)">
+<rect x="-17" y="-121" width="83" height="242" rx="35" fill="url(#black)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<rect x="-90" y="-107" width="114" height="214" rx="44" fill="url(#yellow)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<rect x="-81" y="-95" width="94" height="189" rx="37" fill="url(#gold)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-70 -47Q-71 -83 -37 -84V80" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<rect x="-99" y="-80" width="41" height="160" rx="20" fill="url(#rod)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="-80" cy="-56" rx="11" ry="11" fill="url(#silver)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M-85.5 -50.5l11 -11" fill="none" stroke="#1b0928" stroke-width="2.4" opacity="1"/>
+<ellipse cx="-80" cy="55" rx="11" ry="11" fill="url(#silver)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M-85.5 60.5l11 -11" fill="none" stroke="#1b0928" stroke-width="2.4" opacity="1"/>
+<rect x="-65" y="-37" width="74" height="74" rx="14" fill="url(#vinyl)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M-52 -17h40" fill="none" stroke="#fff2a1" stroke-width="6" opacity="1"/>
+<path d="M-52 0h40" fill="none" stroke="#fff2a1" stroke-width="6" opacity="1"/>
+<path d="M-52 17h40" fill="none" stroke="#fff2a1" stroke-width="6" opacity="1"/>
+<g id="glimt-7" transform="translate(-53 -84) rotate(10) scale(0.52)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</svg>

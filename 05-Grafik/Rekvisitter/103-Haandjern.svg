@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="da" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d">
+<title id="t">Håndjern</title>
+<desc id="d">Et sæt forkromede håndjern med pink låsehuse og kædeled.</desc>
+<defs>
+<linearGradient id="silver" x2="1" y2="1"><stop offset="0%" stop-color="#723671"/><stop offset="13%" stop-color="#f1e7ff"/><stop offset="25%" stop-color="#ffffff"/><stop offset="38%" stop-color="#95c3db"/><stop offset="50%" stop-color="#617099"/><stop offset="63%" stop-color="#38334c"/><stop offset="75%" stop-color="#675a8a"/><stop offset="88%" stop-color="#a3e5ff"/><stop offset="100%" stop-color="#d17ccc"/></linearGradient>
+<linearGradient id="bar" x2="0" y2="1"><stop offset="0%" stop-color="#291447"/><stop offset="11%" stop-color="#7a528d"/><stop offset="22%" stop-color="#ffecfe"/><stop offset="33%" stop-color="#ffffff"/><stop offset="44%" stop-color="#8a7fa4"/><stop offset="56%" stop-color="#453862"/><stop offset="67%" stop-color="#231b3e"/><stop offset="78%" stop-color="#d2e4ff"/><stop offset="89%" stop-color="#86f8ff"/><stop offset="100%" stop-color="#423457"/></linearGradient>
+<linearGradient id="hot" x2="1" y2="1"><stop offset="0%" stop-color="#ffcdf3"/><stop offset="14%" stop-color="#ff83d5"/><stop offset="29%" stop-color="#ff3e8e"/><stop offset="43%" stop-color="#ff026b"/><stop offset="57%" stop-color="#c10662"/><stop offset="71%" stop-color="#800951"/><stop offset="86%" stop-color="#560944"/><stop offset="100%" stop-color="#f971dc"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(256 256) scale(0.95725) translate(-256.00 -256.00)">
+<g id="haandjern-1" transform="translate(256 256) scale(.87) rotate(-32) translate(-256 -256)">
+<rect x="224" y="199" width="64" height="114" rx="28" fill="none" stroke="#1b0928" stroke-width="26" opacity="1"/>
+<rect x="224" y="199" width="64" height="114" rx="28" fill="none" stroke="url(#silver)" stroke-width="14" opacity="1"/>
+<path d="M234 218V286" fill="none" stroke="#fffafb" stroke-width="4" opacity="1"/>
+<g id="laas-2" transform="translate(0 -40)">
+<g id="boejle-3" transform="rotate(25 256 161)">
+<ellipse cx="244" cy="127" rx="99" ry="94" fill="none" stroke="#1b0928" stroke-width="53" opacity="1"/>
+<ellipse cx="244" cy="127" rx="99" ry="94" fill="none" stroke="url(#silver)" stroke-width="39" opacity="1"/>
+<ellipse cx="244" cy="127" rx="114" ry="107" fill="none" stroke="#ff71d0" stroke-width="4" opacity="1"/>
+<path d="M135 107Q152 12 274 23" fill="none" stroke="#fffafb" stroke-width="6" opacity="1"/>
+<path d="M174 176Q207 230 293 195" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+<path d="M322 68Q379 121 318 206L290 176Q330 132 293 90Z" fill="url(#hot)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="326" cy="112" rx="12" ry="12" fill="url(#silver)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M320 118l12 -12" fill="none" stroke="#1b0928" stroke-width="2.4" opacity="1"/>
+</g>
+<rect x="199" y="180" width="118" height="63" rx="18" fill="url(#bar)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<rect x="213" y="190" width="88" height="41" rx="12" fill="url(#hot)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<ellipse cx="226" cy="211" rx="7" ry="7" fill="url(#silver)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M222.5 214.5l7 -7" fill="none" stroke="#1b0928" stroke-width="2.4" opacity="1"/>
+<ellipse cx="288" cy="211" rx="7" ry="7" fill="url(#silver)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M284.5 214.5l7 -7" fill="none" stroke="#1b0928" stroke-width="2.4" opacity="1"/>
+<ellipse cx="257" cy="204" rx="10" ry="10" fill="#1b0928" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M253 208L246 225H268L262 208Z" fill="#1b0928" stroke="none" stroke-width="0" opacity="1"/>
+<g id="glimt-4" transform="translate(165 58) rotate(10) scale(0.54)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+</g>
+<g id="laas-5" transform="translate(512 552) rotate(180)">
+<g id="boejle-6" transform="rotate(25 256 161)">
+<ellipse cx="244" cy="127" rx="99" ry="94" fill="none" stroke="#1b0928" stroke-width="53" opacity="1"/>
+<ellipse cx="244" cy="127" rx="99" ry="94" fill="none" stroke="url(#silver)" stroke-width="39" opacity="1"/>
+<ellipse cx="244" cy="127" rx="114" ry="107" fill="none" stroke="#ff71d0" stroke-width="4" opacity="1"/>
+<path d="M135 107Q152 12 274 23" fill="none" stroke="#fffafb" stroke-width="6" opacity="1"/>
+<path d="M174 176Q207 230 293 195" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+<path d="M322 68Q379 121 318 206L290 176Q330 132 293 90Z" fill="url(#hot)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="326" cy="112" rx="12" ry="12" fill="url(#silver)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M320 118l12 -12" fill="none" stroke="#1b0928" stroke-width="2.4" opacity="1"/>
+</g>
+<rect x="199" y="180" width="118" height="63" rx="18" fill="url(#bar)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<rect x="213" y="190" width="88" height="41" rx="12" fill="url(#hot)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<ellipse cx="226" cy="211" rx="7" ry="7" fill="url(#silver)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M222.5 214.5l7 -7" fill="none" stroke="#1b0928" stroke-width="2.4" opacity="1"/>
+<ellipse cx="288" cy="211" rx="7" ry="7" fill="url(#silver)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M284.5 214.5l7 -7" fill="none" stroke="#1b0928" stroke-width="2.4" opacity="1"/>
+<ellipse cx="257" cy="204" rx="10" ry="10" fill="#1b0928" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M253 208L246 225H268L262 208Z" fill="#1b0928" stroke="none" stroke-width="0" opacity="1"/>
+<g id="glimt-7" transform="translate(165 58) rotate(10) scale(0.54)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

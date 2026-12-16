@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="da" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d">
+<title id="t">Roset</title>
+<desc id="d">En blå og lilla førstepræmieroset med røde bånd og guldfarvet medalje.</desc>
+<defs>
+<linearGradient id="satin" x2="1" y2="0"><stop offset="0%" stop-color="#9d073e"/><stop offset="10%" stop-color="#ec176f"/><stop offset="20%" stop-color="#ff84b1"/><stop offset="30%" stop-color="#fff8ec"/><stop offset="40%" stop-color="#ff8fb5"/><stop offset="50%" stop-color="#f93181"/><stop offset="60%" stop-color="#d30060"/><stop offset="70%" stop-color="#7d074a"/><stop offset="80%" stop-color="#420f3a"/><stop offset="90%" stop-color="#a10a58"/><stop offset="100%" stop-color="#ff43a9"/></linearGradient>
+<linearGradient id="blue" x2="1" y2="1"><stop offset="0%" stop-color="#edfaff"/><stop offset="14%" stop-color="#5ff9ff"/><stop offset="29%" stop-color="#0fd3ff"/><stop offset="43%" stop-color="#0982da"/><stop offset="57%" stop-color="#1d37a4"/><stop offset="71%" stop-color="#251d75"/><stop offset="86%" stop-color="#5718a5"/><stop offset="100%" stop-color="#b499ff"/></linearGradient>
+<linearGradient id="gold" x2="1" y2="1"><stop offset="0%" stop-color="#ff9c6e"/><stop offset="13%" stop-color="#ffffa6"/><stop offset="25%" stop-color="#fffde1"/><stop offset="38%" stop-color="#ffd248"/><stop offset="50%" stop-color="#ff9838"/><stop offset="63%" stop-color="#c84c1f"/><stop offset="75%" stop-color="#7d1b32"/><stop offset="88%" stop-color="#ff6c3e"/><stop offset="100%" stop-color="#ffee87"/></linearGradient>
+<linearGradient id="yellow" x2="0" y2="1"><stop offset="0%" stop-color="#fffddd"/><stop offset="17%" stop-color="#fff67a"/><stop offset="33%" stop-color="#ffc93f"/><stop offset="50%" stop-color="#f89e21"/><stop offset="67%" stop-color="#f47c30"/><stop offset="83%" stop-color="#a83a43"/><stop offset="100%" stop-color="#f7726b"/></linearGradient>
+<linearGradient id="plum" x2="1" y2="1"><stop offset="0%" stop-color="#ffb9f4"/><stop offset="17%" stop-color="#d663fa"/><stop offset="33%" stop-color="#a636ed"/><stop offset="50%" stop-color="#6f16c9"/><stop offset="67%" stop-color="#391870"/><stop offset="83%" stop-color="#32134f"/><stop offset="100%" stop-color="#c258df"/></linearGradient>
+<linearGradient id="ribbon" x2="0" y2="1"><stop offset="0%" stop-color="#f36cbc"/><stop offset="17%" stop-color="#ffccc6"/><stop offset="33%" stop-color="#ff699f"/><stop offset="50%" stop-color="#ff0d80"/><stop offset="67%" stop-color="#b60166"/><stop offset="83%" stop-color="#60074f"/><stop offset="100%" stop-color="#fa2eac"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(256 256) scale(0.95725) translate(-241.92 -258.56)">
+<g id="roset-1" transform="rotate(12 256 256)">
+<g id="silkebaand-2" transform="translate(0 0)">
+<path d="M185 230L83 451L175 420L226 484L259 232Z" fill="url(#satin)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M145 422L216 278M220 448L242 322" fill="none" stroke="#fff2a1" stroke-width="5" opacity="1"/>
+</g>
+<g id="silkebaand-3" transform="translate(512 0) scale(-1 1)">
+<path d="M185 230L83 451L175 420L226 484L259 232Z" fill="url(#satin)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M145 422L216 278M220 448L242 322" fill="none" stroke="#fff2a1" stroke-width="5" opacity="1"/>
+</g>
+<g id="fold-4" transform="translate(256 198) rotate(0) scale(1)">
+<path d="M-16 -57L-27 -163Q-13 -177 8 -166L36 -152L13 -70Z" fill="url(#blue)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-14 -161L-5 -121" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+</g>
+<g id="fold-5" transform="translate(256 198) rotate(15) scale(1)">
+<path d="M-16 -57L-27 -163Q-13 -177 8 -166L36 -152L13 -70Z" fill="url(#plum)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-14 -161L-5 -121" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+</g>
+<g id="fold-6" transform="translate(256 198) rotate(30) scale(1)">
+<path d="M-16 -57L-27 -163Q-13 -177 8 -166L36 -152L13 -70Z" fill="url(#blue)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-14 -161L-5 -121" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+</g>
+<g id="fold-7" transform="translate(256 198) rotate(45) scale(1)">
+<path d="M-16 -57L-27 -163Q-13 -177 8 -166L36 -152L13 -70Z" fill="url(#plum)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-14 -161L-5 -121" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+</g>
+<g id="fold-8" transform="translate(256 198) rotate(60) scale(1)">
+<path d="M-16 -57L-27 -163Q-13 -177 8 -166L36 -152L13 -70Z" fill="url(#blue)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-14 -161L-5 -121" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+</g>
+<g id="fold-9" transform="translate(256 198) rotate(75) scale(1)">
+<path d="M-16 -57L-27 -163Q-13 -177 8 -166L36 -152L13 -70Z" fill="url(#plum)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-14 -161L-5 -121" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+</g>
+<g id="fold-10" transform="translate(256 198) rotate(90) scale(1)">
+<path d="M-16 -57L-27 -163Q-13 -177 8 -166L36 -152L13 -70Z" fill="url(#blue)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-14 -161L-5 -121" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+</g>
+<g id="fold-11" transform="translate(256 198) rotate(105) scale(1)">
+<path d="M-16 -57L-27 -163Q-13 -177 8 -166L36 -152L13 -70Z" fill="url(#plum)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-14 -161L-5 -121" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+</g>
+<g id="fold-12" transform="translate(256 198) rotate(120) scale(1)">
+<path d="M-16 -57L-27 -163Q-13 -177 8 -166L36 -152L13 -70Z" fill="url(#blue)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-14 -161L-5 -121" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+</g>
+<g id="fold-13" transform="translate(256 198) rotate(135) scale(1)">
+<path d="M-16 -57L-27 -163Q-13 -177 8 -166L36 -152L13 -70Z" fill="url(#plum)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-14 -161L-5 -121" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+</g>
+<g id="fold-14" transform="translate(256 198) rotate(150) scale(1)">
+<path d="M-16 -57L-27 -163Q-13 -177 8 -166L36 -152L13 -70Z" fill="url(#blue)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-14 -161L-5 -121" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+</g>
+<g id="fold-15" transform="translate(256 198) rotate(165) scale(1)">
+<path d="M-16 -57L-27 -163Q-13 -177 8 -166L36 -152L13 -70Z" fill="url(#plum)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-14 -161L-5 -121" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+</g>
+<g id="fold-16" transform="translate(256 198) rotate(180) scale(1)">
+<path d="M-16 -57L-27 -163Q-13 -177 8 -166L36 -152L13 -70Z" fill="url(#blue)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-14 -161L-5 -121" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+</g>
+<g id="fold-17" transform="translate(256 198) rotate(195) scale(1)">
+<path d="M-16 -57L-27 -163Q-13 -177 8 -166L36 -152L13 -70Z" fill="url(#plum)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-14 -161L-5 -121" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+</g>
+<g id="fold-18" transform="translate(256 198) rotate(210) scale(1)">
+<path d="M-16 -57L-27 -163Q-13 -177 8 -166L36 -152L13 -70Z" fill="url(#blue)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-14 -161L-5 -121" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+</g>
+<g id="fold-19" transform="translate(256 198) rotate(225) scale(1)">
+<path d="M-16 -57L-27 -163Q-13 -177 8 -166L36 -152L13 -70Z" fill="url(#plum)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-14 -161L-5 -121" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+</g>
+<g id="fold-20" transform="translate(256 198) rotate(240) scale(1)">
+<path d="M-16 -57L-27 -163Q-13 -177 8 -166L36 -152L13 -70Z" fill="url(#blue)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-14 -161L-5 -121" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+</g>
+<g id="fold-21" transform="translate(256 198) rotate(255) scale(1)">
+<path d="M-16 -57L-27 -163Q-13 -177 8 -166L36 -152L13 -70Z" fill="url(#plum)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-14 -161L-5 -121" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+</g>
+<g id="fold-22" transform="translate(256 198) rotate(270) scale(1)">
+<path d="M-16 -57L-27 -163Q-13 -177 8 -166L36 -152L13 -70Z" fill="url(#blue)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-14 -161L-5 -121" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+</g>
+<g id="fold-23" transform="translate(256 198) rotate(285) scale(1)">
+<path d="M-16 -57L-27 -163Q-13 -177 8 -166L36 -152L13 -70Z" fill="url(#plum)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-14 -161L-5 -121" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+</g>
+<g id="fold-24" transform="translate(256 198) rotate(300) scale(1)">
+<path d="M-16 -57L-27 -163Q-13 -177 8 -166L36 -152L13 -70Z" fill="url(#blue)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-14 -161L-5 -121" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+</g>
+<g id="fold-25" transform="translate(256 198) rotate(315) scale(1)">
+<path d="M-16 -57L-27 -163Q-13 -177 8 -166L36 -152L13 -70Z" fill="url(#plum)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-14 -161L-5 -121" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+</g>
+<g id="fold-26" transform="translate(256 198) rotate(330) scale(1)">
+<path d="M-16 -57L-27 -163Q-13 -177 8 -166L36 -152L13 -70Z" fill="url(#blue)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-14 -161L-5 -121" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+</g>
+<g id="fold-27" transform="translate(256 198) rotate(345) scale(1)">
+<path d="M-16 -57L-27 -163Q-13 -177 8 -166L36 -152L13 -70Z" fill="url(#plum)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-14 -161L-5 -121" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+</g>
+<ellipse cx="256" cy="198" rx="128" ry="128" fill="url(#satin)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<ellipse cx="256" cy="198" rx="112" ry="112" fill="url(#gold)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="256" cy="198" rx="95" ry="95" fill="url(#yellow)" stroke="#fffbbe" stroke-width="5" opacity="1"/>
+<ellipse cx="256" cy="198" rx="83" ry="83" fill="none" stroke="#c46c27" stroke-width="3" opacity="1"/>
+<path d="M206 165L245 132H278V239H307V264H206V239H238V173L223 187Z" fill="url(#ribbon)" stroke="#55083d" stroke-width="6" opacity="1"/>
+<path d="M245 143H268V229" fill="none" stroke="#ff71d0" stroke-width="4" opacity="1"/>
+<g id="glimt-28" transform="translate(175 133) rotate(10) scale(0.58)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="glimt-29" transform="translate(343 235) rotate(10) scale(0.34)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+</g>
+</g>
+</svg>

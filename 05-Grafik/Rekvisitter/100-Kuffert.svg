@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="da" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d">
+<title id="t">Kuffert</title>
+<desc id="d">Brun rejsekuffert med metalhjørner, blanke spænder og stjernemærkat.</desc>
+<defs>
+<linearGradient id="silver" x2="1" y2="1"><stop offset="0%" stop-color="#723671"/><stop offset="13%" stop-color="#f1e7ff"/><stop offset="25%" stop-color="#ffffff"/><stop offset="38%" stop-color="#95c3db"/><stop offset="50%" stop-color="#617099"/><stop offset="63%" stop-color="#38334c"/><stop offset="75%" stop-color="#675a8a"/><stop offset="88%" stop-color="#a3e5ff"/><stop offset="100%" stop-color="#d17ccc"/></linearGradient>
+<linearGradient id="ice" x2="0" y2="1"><stop offset="0%" stop-color="#d7fcff"/><stop offset="20%" stop-color="#44e8e7"/><stop offset="40%" stop-color="#21abc7"/><stop offset="60%" stop-color="#225689"/><stop offset="80%" stop-color="#1b2355"/><stop offset="100%" stop-color="#2b84bd"/></linearGradient>
+<linearGradient id="leather" x2="1" y2="1"><stop offset="0%" stop-color="#ffb277"/><stop offset="17%" stop-color="#cc5a34"/><stop offset="33%" stop-color="#a32937"/><stop offset="50%" stop-color="#771734"/><stop offset="67%" stop-color="#3f0b2b"/><stop offset="83%" stop-color="#711438"/><stop offset="100%" stop-color="#ff407a"/></linearGradient>
+<linearGradient id="gold" x2="1" y2="1"><stop offset="0%" stop-color="#ff9c6e"/><stop offset="13%" stop-color="#ffffa6"/><stop offset="25%" stop-color="#fffde1"/><stop offset="38%" stop-color="#ffd248"/><stop offset="50%" stop-color="#ff9838"/><stop offset="63%" stop-color="#c84c1f"/><stop offset="75%" stop-color="#7d1b32"/><stop offset="88%" stop-color="#ff6c3e"/><stop offset="100%" stop-color="#ffee87"/></linearGradient>
+<linearGradient id="black" x2="1" y2="0"><stop offset="0%" stop-color="#271435"/><stop offset="17%" stop-color="#625275"/><stop offset="33%" stop-color="#3a3456"/><stop offset="50%" stop-color="#211738"/><stop offset="67%" stop-color="#12112a"/><stop offset="83%" stop-color="#281c49"/><stop offset="100%" stop-color="#56497a"/></linearGradient>
+<linearGradient id="blackv" x2="0" y2="1"><stop offset="0%" stop-color="#915285"/><stop offset="20%" stop-color="#50486a"/><stop offset="40%" stop-color="#302946"/><stop offset="60%" stop-color="#22173b"/><stop offset="80%" stop-color="#0b0c1e"/><stop offset="100%" stop-color="#584779"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(256 256) scale(0.95725) translate(-258.56 -257.28)">
+<g id="rejsekuffert-1" transform="rotate(-10 256 256)">
+<path d="M177 154V111Q177 84 204 84H308Q335 84 335 111V154" fill="none" stroke="#1b0928" stroke-width="41" opacity="1"/>
+<path d="M177 154V111Q177 84 204 84H308Q335 84 335 111V154" fill="none" stroke="url(#leather)" stroke-width="27" opacity="1"/>
+<path d="M177 154V111Q177 84 204 84H308Q335 84 335 111V154" fill="none" stroke="#ffbeab" stroke-width="5.94" opacity="0.7"/>
+<rect x="54" y="143" width="412" height="281" rx="36" fill="url(#blackv)" stroke="#1b0928" stroke-width="10" opacity="1"/>
+<rect x="44" y="131" width="409" height="272" rx="35" fill="url(#leather)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<rect x="58" y="145" width="381" height="243" rx="25" fill="none" stroke="#ffb96a" stroke-width="3" opacity="0.7"/>
+<rect x="65" y="153" width="366" height="227" rx="17" fill="none" stroke="#4e142f" stroke-width="4" opacity="1"/>
+<path d="M54 202H445" fill="none" stroke="#1b0928" stroke-width="10" opacity="1"/>
+<path d="M54 198H445" fill="none" stroke="#ffb46f" stroke-width="3" opacity="1"/>
+<rect x="115" y="129" width="50" height="279" rx="7" fill="url(#black)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M125 139v257" fill="none" stroke="#ff71d0" stroke-width="2" opacity="1"/>
+<rect x="110" y="185" width="60" height="55" rx="8" fill="url(#gold)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<rect x="121" y="200" width="38" height="25" rx="5" fill="#1b0928" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="140" cy="212" rx="7" ry="7" fill="url(#gold)" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="140" cy="265" rx="6" ry="6" fill="url(#silver)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M137 268l6 -6" fill="none" stroke="#1b0928" stroke-width="2.4" opacity="1"/>
+<ellipse cx="140" cy="291" rx="6" ry="6" fill="url(#silver)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M137 294l6 -6" fill="none" stroke="#1b0928" stroke-width="2.4" opacity="1"/>
+<ellipse cx="140" cy="317" rx="6" ry="6" fill="url(#silver)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M137 320l6 -6" fill="none" stroke="#1b0928" stroke-width="2.4" opacity="1"/>
+<rect x="331" y="129" width="50" height="279" rx="7" fill="url(#black)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M341 139v257" fill="none" stroke="#ff71d0" stroke-width="2" opacity="1"/>
+<rect x="326" y="185" width="60" height="55" rx="8" fill="url(#gold)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<rect x="337" y="200" width="38" height="25" rx="5" fill="#1b0928" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="356" cy="212" rx="7" ry="7" fill="url(#gold)" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="356" cy="265" rx="6" ry="6" fill="url(#silver)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M353 268l6 -6" fill="none" stroke="#1b0928" stroke-width="2.4" opacity="1"/>
+<ellipse cx="356" cy="291" rx="6" ry="6" fill="url(#silver)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M353 294l6 -6" fill="none" stroke="#1b0928" stroke-width="2.4" opacity="1"/>
+<ellipse cx="356" cy="317" rx="6" ry="6" fill="url(#silver)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M353 320l6 -6" fill="none" stroke="#1b0928" stroke-width="2.4" opacity="1"/>
+<rect x="52" y="141" width="42" height="42" rx="12" fill="url(#gold)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<rect x="52" y="351" width="42" height="42" rx="12" fill="url(#gold)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<rect x="402" y="141" width="42" height="42" rx="12" fill="url(#gold)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<rect x="402" y="351" width="42" height="42" rx="12" fill="url(#gold)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<g id="bagagemaerke-2" transform="translate(255 296) rotate(24) scale(1)">
+<rect x="-61" y="-45" width="122" height="90" rx="16" fill="url(#ice)" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<g id="stjerne-3" transform="translate(0 0) rotate(-12) scale(0.76)">
+<path d="M0 -50L14 -16L48 -15L22 7L30 42L0 23L-30 42L-22 7L-48 -15L-14 -16Z" fill="url(#gold)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+</g>
+</g>
+<path d="M170 413H349" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+<g id="glimt-4" transform="translate(127 190) rotate(10) scale(0.5)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="glimt-5" transform="translate(410 144) rotate(10) scale(0.54)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+</g>
+</g>
+</svg>

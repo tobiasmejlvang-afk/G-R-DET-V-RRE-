@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">En gammel telefon</title>
+<desc id="d">Rød bordtelefon med drejeskive og sortkantet rør.</desc>
+<defs>
+<linearGradient id="chrome" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#2c1743"/><stop offset="9%" stop-color="#945f92"/><stop offset="19%" stop-color="#fff8fc"/><stop offset="28%" stop-color="#b59aba"/><stop offset="45%" stop-color="#504467"/><stop offset="50%" stop-color="#292442"/><stop offset="65%" stop-color="#977994"/><stop offset="80%" stop-color="#f2fbff"/><stop offset="88%" stop-color="#75dfff"/><stop offset="96%" stop-color="#5d416f"/><stop offset="100%" stop-color="#260f2c"/></linearGradient>
+<linearGradient id="velvet" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffabcd"/><stop offset="33%" stop-color="#fe1d70"/><stop offset="67%" stop-color="#b1085f"/><stop offset="100%" stop-color="#680048"/></linearGradient>
+<linearGradient id="night" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#676098"/><stop offset="25%" stop-color="#2b224f"/><stop offset="50%" stop-color="#18132f"/><stop offset="75%" stop-color="#080924"/><stop offset="100%" stop-color="#292050"/></linearGradient>
+<linearGradient id="paper" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="33%" stop-color="#fff1ef"/><stop offset="67%" stop-color="#eadcf3"/><stop offset="100%" stop-color="#b899cb"/></linearGradient>
+<linearGradient id="red" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffbba4"/><stop offset="25%" stop-color="#ff4058"/><stop offset="50%" stop-color="#e60d43"/><stop offset="75%" stop-color="#a50557"/><stop offset="100%" stop-color="#5c0246"/></linearGradient>
+<linearGradient id="pearl" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#9774b3"/><stop offset="17%" stop-color="#d2dbff"/><stop offset="33%" stop-color="#fffefe"/><stop offset="50%" stop-color="#fff1f0"/><stop offset="67%" stop-color="#b389ac"/><stop offset="83%" stop-color="#6c4687"/><stop offset="100%" stop-color="#d593d4"/></linearGradient>
+</defs>
+<g id="gammel-telefon" transform="rotate(-7 256 256)" >
+<path d="M96 354L139 172L361 188L419 341L429 408H78Z" fill="url(#red)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M129 202Q147 174 183 174H334Q366 174 382 207L454 360L456 394Q456 429 411 429H106Q54 429 54 392V365Z" fill="url(#velvet)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M68 379Q68 402 105 408H391Q436 408 438 384" fill="none" stroke="#ff57d7" stroke-width="8" opacity="1"/>
+<g id="drejeskive" transform="translate(254 295) scale(1 .72)" >
+<ellipse cx="0" cy="0" rx="133" ry="133" fill="url(#night)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<ellipse cx="0" cy="0" rx="123" ry="123" fill="url(#pearl)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="0" cy="0" rx="66" ry="66" fill="url(#velvet)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="0" cy="0" rx="50" ry="50" fill="url(#paper)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="-1.6405262051046468" cy="93.98568334470077" rx="17" ry="17" fill="url(#night)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="-48.4135790415451" cy="80.57372626599856" rx="17" ry="17" fill="url(#night)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="-82.2142524711032" cy="45.5721043031557" rx="17" ry="17" fill="url(#night)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="-93.98568334470077" cy="-1.64052620510462" rx="17" ry="17" fill="url(#night)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="-80.57372626599856" cy="-48.41357904154509" rx="17" ry="17" fill="url(#night)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="-45.57210430315566" cy="-82.21425247110321" rx="17" ry="17" fill="url(#night)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="1.640526205104614" cy="-93.98568334470077" rx="17" ry="17" fill="url(#night)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="48.41357904154509" cy="-80.57372626599856" rx="17" ry="17" fill="url(#night)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="82.21425247110321" cy="-45.57210430315567" rx="17" ry="17" fill="url(#night)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="93.98568334470077" cy="1.6405262051046088" rx="17" ry="17" fill="url(#night)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M61 57L126 70L114 94L41 95Z" fill="url(#chrome)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+</g>
+<rect x="154" y="132" width="27" height="73" rx="9" fill="url(#night)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<rect x="322" y="132" width="27" height="73" rx="9" fill="url(#night)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M41 152Q48 69 143 65Q252 48 376 67Q451 69 468 155L458 185L369 194L340 143Q253 121 166 144L137 194L50 185Z" fill="url(#red)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<g id="roer-101" transform="translate(101 176) rotate(7) scale(1)" >
+<rect x="-66" y="-20" width="132" height="54" rx="21" fill="url(#night)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M-51 16h96" fill="none" stroke="#55f6ff" stroke-width="5" opacity="1"/>
+</g>
+<g id="roer-410" transform="translate(410 176) rotate(-7) scale(1)" >
+<rect x="-66" y="-20" width="132" height="54" rx="21" fill="url(#night)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M-51 16h96" fill="none" stroke="#55f6ff" stroke-width="5" opacity="1"/>
+</g>
+<path d="M68 136Q82 80 165 82Q284 66 367 82M73 348L112 275" fill="none" stroke="#fffafb" stroke-width="8" opacity="1"/>
+<path d="M160 126Q264 107 342 128M421 103L440 135" fill="none" stroke="#ff57d7" stroke-width="7" opacity="1"/>
+</g>
+<path transform="translate(370 81) rotate(11) scale(0.6)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(165 248) rotate(11) scale(0.4)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(384 407) rotate(11) scale(0.26)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</svg>

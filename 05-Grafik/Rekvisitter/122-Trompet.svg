@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="da" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d">
+<title id="t">Trompet</title>
+<desc id="d">Blank trompet med tre ventiler, sølvfarvet mundstykke og stor klangtragt.</desc>
+<defs>
+<linearGradient id="rod" x2="1" y2="0"><stop offset="0%" stop-color="#43174f"/><stop offset="11%" stop-color="#91679a"/><stop offset="22%" stop-color="#fffafb"/><stop offset="33%" stop-color="#cedaff"/><stop offset="44%" stop-color="#807099"/><stop offset="56%" stop-color="#2b1d45"/><stop offset="67%" stop-color="#60557e"/><stop offset="78%" stop-color="#f7fdff"/><stop offset="89%" stop-color="#7ceaff"/><stop offset="100%" stop-color="#3b2757"/></linearGradient>
+<linearGradient id="bar" x2="0" y2="1"><stop offset="0%" stop-color="#291447"/><stop offset="11%" stop-color="#7a528d"/><stop offset="22%" stop-color="#ffecfe"/><stop offset="33%" stop-color="#ffffff"/><stop offset="44%" stop-color="#8a7fa4"/><stop offset="56%" stop-color="#453862"/><stop offset="67%" stop-color="#231b3e"/><stop offset="78%" stop-color="#d2e4ff"/><stop offset="89%" stop-color="#86f8ff"/><stop offset="100%" stop-color="#423457"/></linearGradient>
+<linearGradient id="hot" x2="1" y2="1"><stop offset="0%" stop-color="#ffcdf3"/><stop offset="14%" stop-color="#ff83d5"/><stop offset="29%" stop-color="#ff3e8e"/><stop offset="43%" stop-color="#ff026b"/><stop offset="57%" stop-color="#c10662"/><stop offset="71%" stop-color="#800951"/><stop offset="86%" stop-color="#560944"/><stop offset="100%" stop-color="#f971dc"/></linearGradient>
+<linearGradient id="leather" x2="1" y2="1"><stop offset="0%" stop-color="#ffb277"/><stop offset="17%" stop-color="#cc5a34"/><stop offset="33%" stop-color="#a32937"/><stop offset="50%" stop-color="#771734"/><stop offset="67%" stop-color="#3f0b2b"/><stop offset="83%" stop-color="#711438"/><stop offset="100%" stop-color="#ff407a"/></linearGradient>
+<linearGradient id="gold" x2="1" y2="1"><stop offset="0%" stop-color="#ff9c6e"/><stop offset="13%" stop-color="#ffffa6"/><stop offset="25%" stop-color="#fffde1"/><stop offset="38%" stop-color="#ffd248"/><stop offset="50%" stop-color="#ff9838"/><stop offset="63%" stop-color="#c84c1f"/><stop offset="75%" stop-color="#7d1b32"/><stop offset="88%" stop-color="#ff6c3e"/><stop offset="100%" stop-color="#ffee87"/></linearGradient>
+<linearGradient id="brass" x2="0" y2="1"><stop offset="0%" stop-color="#be5133"/><stop offset="11%" stop-color="#fffc89"/><stop offset="22%" stop-color="#fffdf3"/><stop offset="33%" stop-color="#ffd045"/><stop offset="44%" stop-color="#eb8c13"/><stop offset="56%" stop-color="#7d2814"/><stop offset="67%" stop-color="#5f182c"/><stop offset="78%" stop-color="#e68c40"/><stop offset="89%" stop-color="#ffed71"/><stop offset="100%" stop-color="#ed5c59"/></linearGradient>
+<linearGradient id="blackv" x2="0" y2="1"><stop offset="0%" stop-color="#915285"/><stop offset="20%" stop-color="#50486a"/><stop offset="40%" stop-color="#302946"/><stop offset="60%" stop-color="#22173b"/><stop offset="80%" stop-color="#0b0c1e"/><stop offset="100%" stop-color="#584779"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(256 256) scale(1.00126) translate(-253.44 -216.32)">
+<g id="trompet-1" transform="rotate(-26 256 256)">
+<path d="M181 224H114C39 224 39 336 110 336H289Q345 336 345 287Q345 245 297 245H57" fill="none" stroke="#1b0928" stroke-width="37" opacity="1"/>
+<path d="M181 224H114C39 224 39 336 110 336H289Q345 336 345 287Q345 245 297 245H57" fill="none" stroke="url(#gold)" stroke-width="23" opacity="1"/>
+<path d="M181 224H114C39 224 39 336 110 336H289Q345 336 345 287Q345 245 297 245H57" fill="none" stroke="#fff2a1" stroke-width="5.06" opacity="0.7"/>
+<path d="M174 203C305 203 369 187 421 79V362C379 261 323 230 174 230Z" fill="url(#brass)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M286 210Q370 189 408 125L387 219Z" fill="#fff2a1" stroke="none" stroke-width="0" opacity="0.7"/>
+<ellipse cx="423" cy="218" rx="58" ry="139" fill="url(#gold)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<ellipse cx="425" cy="218" rx="43" ry="123" fill="url(#leather)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="435" cy="217" rx="27" ry="84" fill="url(#blackv)" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M426 88Q373 102 371 238" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<rect x="44" y="221" width="49" height="47" rx="10" fill="url(#brass)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<rect x="28" y="212" width="27" height="64" rx="12" fill="url(#rod)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<g id="ventil-2" transform="translate(154 226) rotate(0) scale(1)">
+<rect x="-11" y="-89" width="22" height="93" rx="4" fill="url(#rod)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="0" cy="-89" rx="23" ry="11" fill="url(#hot)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<rect x="-19" y="-38" width="38" height="172" rx="8" fill="url(#gold)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<rect x="-23" y="-41" width="46" height="16" rx="6" fill="url(#bar)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<rect x="-23" y="104" width="46" height="19" rx="6" fill="url(#bar)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-10 -15V91" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<g id="ventil-3" transform="translate(212 226) rotate(0) scale(1)">
+<rect x="-11" y="-89" width="22" height="93" rx="4" fill="url(#rod)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="0" cy="-89" rx="23" ry="11" fill="url(#hot)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<rect x="-19" y="-38" width="38" height="172" rx="8" fill="url(#gold)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<rect x="-23" y="-41" width="46" height="16" rx="6" fill="url(#bar)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<rect x="-23" y="104" width="46" height="19" rx="6" fill="url(#bar)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-10 -15V91" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<g id="ventil-4" transform="translate(270 226) rotate(0) scale(1)">
+<rect x="-11" y="-89" width="22" height="93" rx="4" fill="url(#rod)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="0" cy="-89" rx="23" ry="11" fill="url(#hot)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<rect x="-19" y="-38" width="38" height="172" rx="8" fill="url(#gold)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<rect x="-23" y="-41" width="46" height="16" rx="6" fill="url(#bar)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<rect x="-23" y="104" width="46" height="19" rx="6" fill="url(#bar)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-10 -15V91" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<g id="glimt-5" transform="translate(379 162) rotate(10) scale(0.56)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="glimt-6" transform="translate(121 338) rotate(10) scale(0.48)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+</g>
+</g>
+</svg>

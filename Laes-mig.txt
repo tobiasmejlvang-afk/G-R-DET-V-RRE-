@@ -1,0 +1,92 @@
+GØR DET VÆRRE!   /   VERSION 1.1.0   /   3–8 SPILLERE   /   18+
+
+Dårlige forklaringer. Endnu dårligere selskab.
+
+KOM I GANG
+Pak hele ZIP-filen ud. Behold mapperne samlet, og åbn Start.html i en
+browser. Her finder du både spillet, designguiden og de kreative værktøjer.
+
+Vil I bare spille? Åbn Spil.html direkte i en nyere browser med JavaScript.
+Spillet ligger samlet i én fil, så du kan tage det med uden netforbindelse.
+Hvis din tablet blokerer genvejene fra startsiden, kan du åbne Spil.html
+direkte fra den udpakkede mappe med en browser. Brug lydknappen i toppen,
+hvis I vil høre værternes signaler. Lyden er slået fra ved start.
+
+BJARNES REKVISITKASSE
+Åbn 05-Grafik/Rekvisitter.html. Søg på en ting, en vært eller et
+kortnummer som B01. Tryk på et motiv for at hente det i SVG eller PNG.
+Vælg »Bonus« for at se de otte ekstra ting. »Forklar lige de to!« vælger et
+tilfældigt par fra det, der er på skærmen. Tryk »Nulstil« for at trække
+fra hele kassen igen.
+
+Til en fest uden skærm kan I printe 07-Print/Rekvisitter-A4.pdf i
+faktisk størrelse. Klip de 200 brikker ud, og læg dem med bagsiden op.
+Træk en ekstra ting midt i historien, og giv fortælleren ti sekunder til
+at få den med. Måske kan nogen forklare, hvorfor der er en pruttepude
+i brudebuketten.
+
+PÅ FØRSTE TUR
+1. Vælg »Start et spil«, skriv navnene, og vælg én til tre omgange.
+   Tilvælg evt. »Under disken · 18+« med 108 ekstra kort.
+   Vælg »Alle tre« og tre omgange, så alle prøver hver af værterne.
+2. Giv skærmen til fortælleren. Læs missionen i smug, vælg to ting,
+   og skjul svaret, før resten af bordet må se skærmen.
+3. Læs spørgsmålet og de tre svar højt. Få de to ting med i din historie.
+   Midt i forklaringen kan bordet bede om et benspænd. I kan også tilføje
+   jeres egen detalje eller vælge »Træk en ekstra ting«. Den nye ting
+   kommer fra kassen og ligger uden for kortets seks valg. Facit ligger fast.
+4. Alle undtagen fortælleren stemmer samtidig med én, to eller tre fingre.
+   Vis facit. Markér alle, der gættede rigtigt. Hver får ét point.
+   I kan altid springe en tur over. Den giver ingen point.
+
+TRE UNIVERSER
+Gør det værre!   Bjarne Brandvarm vil høre den detalje, du håbede at slippe for.
+Fuld forklaring  Finn på Is indkalder et vidne. Du har ti sekunder til dit alibi.
+På medhør!       Connie Cocktail skifter lytter efter første sætning.
+                 I spiller et opkald uden at ringe til nogen.
+
+KORT FRA JERES EGEN FEST
+Åbn 06-Kort/Kortvaerksted.html. Lav et nyt kort, eller duplikér et
+eksisterende kort og redigér kopien. Brug »Vælg fra 200 rekvisitter« for at
+erstatte alle seks ting på kortet. Vælg seks billeder, og tryk »Brug valget«.
+Skriver du en ting, der mangler i kassen, vises den som tekst.
+Tryk »Hent JSON«, før du lukker siden.
+I spillet vælger du »Start et spil« og derefter »Egne kort«. Vælg filen,
+og brug dine egne kort alene eller sammen med grundpakken. Ved samme kort-ID
+har jeres udgave forrang. I kan indlæse op til 300 kort ad gangen.
+Spillet gemmer lokalt, når browseren tillader det. Genindlæsning under
+missionen viser overdragelsen. Gem altid en JSON-kopi til næste fest.
+
+PRINT TIL BORDET
+Åbn 07-Print/Spillekort-A4.pdf. Print side 2–13 enkeltsidet på A4 i
+faktisk størrelse (100 %). Klip langs de hele linjer, og fold på midten
+med teksten udad. Lad fortælleren holde facit skjult.
+Side 1 giver spillereglerne. På side 14–16 finder I blanke kort,
+pointark og stemmekort. PDF'en indeholder de oprindelige kort.
+
+ARBEJD VIDERE MED DESIGNET
+• Designguide.pdf viser logo, værter, farver, skrift og spillernes valg.
+• 01–05 indeholder logoer, figurer, skrifter med licenser, knapper, ikoner,
+  baggrunde og rekvisitter. Installér skrifterne i 03-Skrifter, hvis dit
+  tegneprogram skal vise redigerbare tekster med de medfølgende skrifter.
+• 02-Figurer/Portraetter giver dig en enkel udgave af hver vært til små
+  knapper. Hver fil findes som SVG og PNG.
+• Prøv knapperne i 04-Komponenter/Komponenter.html, og hør lydene i
+  08-Lyd/Lyt.html. Tilpas invitationer i 09-Invitationer/Invitation.html.
+• I 11-Skaerme/Skaerme.html kan du sammenligne skitser til mobil og tablet.
+  De findes i SVG og PNG. Spillet tilpasser selv layoutet til skærmen.
+• 12-Bonus rummer »Kvitteringen, tak!« med Bonnie i kiosken.
+
+TIL UDVIKLING
+10-Designsystem indeholder farver og mål i JSON og CSS samt spillets
+kildekode. Kør eventuelt denne kommando fra mappen med Start.html
+
+    python3 10-Designsystem/spilkilde/byg.py
+
+Brug Python 3.10 eller nyere. På Windows kan du bruge py -3 i stedet
+for python3. Scriptet overskriver Spil.html med en ny udgave ud fra
+kildekoden, grafikken, lydene og 06-Kort/kort.json.
+05-Grafik/rekvisitter.json indeholder motivnavne, filnavne og kort-ID’er.
+Behold SVG-filerne i 05-Grafik/Rekvisitter, når du genbygger spillet.
+Bygningen opdaterer også kortdata i kortværkstedet og galleriet.
+Skærmskitser og trykfiler ændres ikke. Se README.md og TESTSTATUS.md.

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Sort handske</title>
+<desc id="d">Sort handske med trykknap og lyse stikninger.</desc>
+<defs>
+<linearGradient id="chrome" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#2c1743"/><stop offset="9%" stop-color="#945f92"/><stop offset="19%" stop-color="#fff8fc"/><stop offset="28%" stop-color="#b59aba"/><stop offset="45%" stop-color="#504467"/><stop offset="50%" stop-color="#292442"/><stop offset="65%" stop-color="#977994"/><stop offset="80%" stop-color="#f2fbff"/><stop offset="88%" stop-color="#75dfff"/><stop offset="96%" stop-color="#5d416f"/><stop offset="100%" stop-color="#260f2c"/></linearGradient>
+<linearGradient id="rubber" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#130c23"/><stop offset="17%" stop-color="#574968"/><stop offset="33%" stop-color="#262035"/><stop offset="50%" stop-color="#130d25"/><stop offset="67%" stop-color="#30203c"/><stop offset="83%" stop-color="#191121"/><stop offset="100%" stop-color="#402043"/></linearGradient>
+<linearGradient id="night" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#676098"/><stop offset="25%" stop-color="#2b224f"/><stop offset="50%" stop-color="#18132f"/><stop offset="75%" stop-color="#080924"/><stop offset="100%" stop-color="#292050"/></linearGradient>
+</defs>
+<g id="sort-handske" transform="rotate(12 256 256)" >
+<path d="M145 421L130 349L69 244C47 207 94 185 121 213L164 263L134 104C126 65 179 56 188 92L216 222L206 66C203 22 259 20 263 64L276 214L282 89C284 48 337 56 337 94L334 229L353 159C363 121 409 139 405 177L389 310Q382 347 352 382L343 434Z" fill="url(#night)" stroke="#1b0928" stroke-width="10" opacity="1"/>
+<path d="M77 230Q87 211 116 235L174 309M148 110Q141 76 170 89M218 70Q224 37 247 54M293 91Q299 61 318 84M362 181Q375 139 391 164" fill="none" stroke="#55f6ff" stroke-width="7" opacity="1"/>
+<path d="M384 222L376 302Q369 349 334 372M324 97L320 223M265 182L271 227M192 179L204 238" fill="none" stroke="#ff57d7" stroke-width="5" opacity="1"/>
+<path d="M173 239L231 311L182 278L116 215L176 318L157 364L203 379L303 370L342 338L369 257L321 305L282 329L211 231L214 192L241 251L222 78L249 130L274 242L294 135L312 120L300 267L378 176L351 271L383 225L370 294L340 335L256 361L188 360L175 310L109 216Z" fill="#655a86" stroke="none" stroke-width="0" opacity="0.49"/>
+<path d="M202 271l19 66M263 256l6 86M324 267l-11 71" fill="none" stroke="#b7a4cc" stroke-width="7" opacity="0.6"/>
+<path d="M124 381Q230 403 359 373L356 447Q228 479 125 452Z" fill="url(#rubber)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M140 393Q248 413 345 385" fill="none" stroke="#55f6ff" stroke-width="6" opacity="1"/>
+<path d="M137 441Q239 463 345 435" fill="none" stroke="#ff57d7" stroke-width="5" opacity="1"/>
+<ellipse cx="309" cy="416" rx="16" ry="16" fill="url(#chrome)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+</g>
+<path transform="translate(304 412) rotate(11) scale(0.34)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(228 67) rotate(11) scale(0.26)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</svg>

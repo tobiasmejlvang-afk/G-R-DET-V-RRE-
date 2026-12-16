@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Babypudder</title>
+<desc id="d">Lys pudderdåse med hullet låg og en sky på etiketten.</desc>
+<defs>
+<linearGradient id="pink" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#febabf"/><stop offset="20%" stop-color="#ff49b9"/><stop offset="40%" stop-color="#ff1780"/><stop offset="60%" stop-color="#a60060"/><stop offset="80%" stop-color="#600850"/><stop offset="100%" stop-color="#fb40ad"/></linearGradient>
+<linearGradient id="blue" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#c9ffff"/><stop offset="20%" stop-color="#48dafe"/><stop offset="40%" stop-color="#2585f3"/><stop offset="60%" stop-color="#162590"/><stop offset="80%" stop-color="#0a143d"/><stop offset="100%" stop-color="#5559cb"/></linearGradient>
+<linearGradient id="white" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fffffe"/><stop offset="25%" stop-color="#fff2fa"/><stop offset="50%" stop-color="#e1deff"/><stop offset="75%" stop-color="#c1c2ed"/><stop offset="100%" stop-color="#a197c6"/></linearGradient>
+<linearGradient id="paper" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#c696d5"/><stop offset="20%" stop-color="#fff7fb"/><stop offset="40%" stop-color="#ffffff"/><stop offset="60%" stop-color="#fffaf5"/><stop offset="80%" stop-color="#cdb8e6"/><stop offset="100%" stop-color="#8ddff1"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(15.10 6.16) scale(0.99341)">
+<g id="pudder" transform="rotate(18 256 256)" >
+<path d="M188 114Q102 137 140 210Q157 264 130 315Q110 369 119 408Q124 468 253 470Q381 468 394 410Q406 361 378 312Q350 251 373 205Q410 121 315 115Z" fill="url(#paper)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M140 222Q242 248 368 222Q353 268 380 323L390 358Q263 416 124 360L136 318Q155 274 140 222Z" fill="url(#blue)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M143 348Q253 396 381 347" fill="none" stroke="#42f7ff" stroke-width="4" opacity="1"/>
+<path d="M144 404Q165 456 328 444M151 167Q163 144 195 144" fill="none" stroke="#fffafb" stroke-width="8" opacity="1"/>
+<rect x="163" y="48" width="186" height="100" rx="21" fill="url(#pink)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<ellipse cx="256" cy="51" rx="89" ry="20" fill="url(#white)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="204" cy="52" rx="5" ry="4" fill="#2d2450" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="230" cy="52" rx="5" ry="4" fill="#2d2450" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="256" cy="52" rx="5" ry="4" fill="#2d2450" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="282" cy="52" rx="5" ry="4" fill="#2d2450" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="308" cy="52" rx="5" ry="4" fill="#2d2450" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M179 83v43" fill="none" stroke="#830d48" stroke-width="4" opacity="1"/>
+<path d="M193 83v43" fill="none" stroke="#830d48" stroke-width="4" opacity="1"/>
+<path d="M207 83v43" fill="none" stroke="#830d48" stroke-width="4" opacity="1"/>
+<path d="M221 83v43" fill="none" stroke="#830d48" stroke-width="4" opacity="1"/>
+<path d="M235 83v43" fill="none" stroke="#830d48" stroke-width="4" opacity="1"/>
+<path d="M249 83v43" fill="none" stroke="#830d48" stroke-width="4" opacity="1"/>
+<path d="M263 83v43" fill="none" stroke="#830d48" stroke-width="4" opacity="1"/>
+<path d="M277 83v43" fill="none" stroke="#830d48" stroke-width="4" opacity="1"/>
+<path d="M291 83v43" fill="none" stroke="#830d48" stroke-width="4" opacity="1"/>
+<path d="M305 83v43" fill="none" stroke="#830d48" stroke-width="4" opacity="1"/>
+<path d="M319 83v43" fill="none" stroke="#830d48" stroke-width="4" opacity="1"/>
+<path d="M333 83v43" fill="none" stroke="#830d48" stroke-width="4" opacity="1"/>
+<path d="M202 342C159 326 166 271 206 277Q223 216 280 269Q331 253 322 288C370 304 333 356 303 340Z" fill="url(#white)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M217 272Q232 249 257 268" fill="none" stroke="#fffafb" stroke-width="4" opacity="1"/>
+<path transform="translate(343 99) rotate(11) scale(0.46)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(171 349) rotate(11) scale(0.34)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</g>
+</svg>

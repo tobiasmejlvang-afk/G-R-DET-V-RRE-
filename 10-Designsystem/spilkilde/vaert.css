@@ -1,0 +1,85 @@
+/* Spillets udvidelser bruger værternes fælles farver og mål fra temaer.css. */
+.tools{display:flex;gap:8px 26px;flex-wrap:wrap;justify-content:center;margin-top:18px}
+.tool-link{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:var(--hit);font-weight:bold;font-size:.92rem;color:var(--muted);text-decoration:none}
+.tool-link:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+.tool-link:hover{color:var(--action);text-decoration:underline}
+.tool-link svg,.adult-pack svg{width:24px;height:24px;flex-shrink:0}
+.adult-pack{display:flex;align-items:center;justify-content:space-between;text-align:left;gap:10px;padding:13px 15px}
+.adult-pack small{display:block;color:inherit;font-weight:400;margin-top:4px}
+.adult-pack strong{display:block}
+.turn-host{display:flex;align-items:center;gap:12px}
+.turn-host .kicker{flex:1}
+.turn-host .kicker>div,.turn-host .kicker{min-width:0}
+.turn-host .label{overflow-wrap:anywhere}
+.turn-host .text{flex:none;color:var(--action)}
+.turn-host .text span{font-size:.87rem}
+.sound-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.sound-grid button{justify-content:flex-start;padding:10px;font-size:.9rem}
+.sound-grid svg{width:20px;height:20px}
+#volume{accent-color:var(--action);margin:0;padding:0;cursor:pointer}
+button[aria-pressed=true].sym{border-color:var(--action);color:var(--action)}
+dialog input[type=file]{padding:10px}
+input[type=file]::file-selector-button{border:none;background:var(--action);color:var(--background);min-height:var(--hit);font-weight:bold;padding:10px;border-radius:var(--radius);cursor:pointer}
+#customMessage:empty{display:none}
+#customMessage[data-error=true]{padding:12px;border:1px solid var(--accent);border-radius:var(--radius);color:var(--text)}
+.countdown{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.countdown .readout{flex:1;min-width:88px}
+#clock{display:block;white-space:nowrap;color:var(--action);font:1.55rem/1.2 var(--numbers)}
+#clock-progress{display:block;width:100%;margin-top:5px;height:5px;accent-color:var(--action)}
+.cards .win-choice{justify-content:space-between;align-items:center}
+.win-choice span{overflow-wrap:anywhere}
+.win-choice small{display:block;color:inherit;font-weight:400;margin-top:4px}
+.reveal-art{display:block;width:100%;height:clamp(125px,25svh,260px);object-fit:contain;object-position:left}
+.scoreline{min-width:0}
+.scoreline b{flex:none}
+.scoreline span{min-width:0}
+.scoreline.lead{border-color:var(--action)}
+body[data-stage=result] .hostnote{display:block}
+.third span,.carp .label{overflow-wrap:anywhere}
+.label,button span{overflow-wrap:anywhere}
+main>*{min-width:0}
+.cards .object span{max-width:100%}
+.sym,.text{min-width:var(--hit)}
+nav .mark{min-height:var(--hit)}
+nav .row{flex-shrink:0}
+nav .age{min-width:0}
+@media(max-width:760px){
+  nav .row{gap:4px}
+  nav .spacer{display:none}
+  .tools{gap:0 18px}
+  .tool-link{font-size:.88rem}
+  .reveal-art,body[data-stage=result] .hostnote{height:clamp(110px,22svh,192px);object-position:center;align-self:center}
+  .third{padding:10px}
+  .turn-host,.turn-host .kicker{gap:8px}
+  .countdown button{flex:1}
+  .countdown .readout{flex:0 1 98px}
+  .turn-host .text{padding:0 1px;gap:4px}
+}
+@media(max-width:500px){
+  nav [data-act=full]{display:none}
+  .turn-host .text span{display:none}
+  nav .mark{flex:1 1 110px;max-width:124px}
+  nav .mark img{min-width:0}
+  .turn-host .text{border:1px solid var(--edge);border-radius:var(--radius)}
+}
+@media(max-width:360px){
+  nav .row{gap:2px}
+  nav .age span{max-width:64px}
+  .sound-grid{grid-template-columns:1fr}
+  .cards .win-choice{padding-inline:7px;gap:4px}
+}
+/* Effekterne sættes kun på den komponent, der lige har ændret sig. */
+@media(prefers-reduced-motion:no-preference){
+  body[data-motion=on] .deal{animation:appear var(--normal) ease-out}
+  body[data-motion=on] .picked{animation:jump var(--normal) ease-out}
+  body[data-motion=on] .spotlight{animation:shine var(--slow) ease-out}
+  body[data-motion=on] .solved+.important{animation:appear var(--slow) ease-out}
+  body[data-motion=on][data-host=bjarne] .spotlight{animation:ember var(--slow) ease-out}
+  body[data-motion=on][data-host=connie] .spotlight{animation:ring var(--slow) ease-out}
+}
+@keyframes jump{0%{transform:scale(.94)}55%{transform:scale(1.025)}100%{transform:scale(1)}}
+@keyframes shine{0%{filter:drop-shadow(0 0 17px var(--accent)) brightness(1.28)}100%{filter:none}}
+@keyframes ember{0%{filter:drop-shadow(0 6px 6px var(--special)) brightness(1.12);transform:translateY(7px)}50%{filter:drop-shadow(0 -5px 15px var(--accent))}100%{transform:none;filter:none}}
+@keyframes ring{0%{filter:drop-shadow(6px 0 10px var(--accent));transform:rotate(-1.5deg)}42%{filter:drop-shadow(-5px 0 12px var(--edge));transform:rotate(1deg)}100%{transform:none;filter:none}}
+body[data-motion=off] *,body[data-motion=off] *::before,body[data-motion=off] *::after{transition:none!important;animation:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

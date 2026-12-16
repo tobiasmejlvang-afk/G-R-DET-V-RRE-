@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Sangbog</title>
+<desc id="d">Hindbærrød sangbog med forgyldte noder og turkis bogmærke.</desc>
+<defs>
+<linearGradient id="velvet" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffabcd"/><stop offset="33%" stop-color="#fe1d70"/><stop offset="67%" stop-color="#b1085f"/><stop offset="100%" stop-color="#680048"/></linearGradient>
+<linearGradient id="neon" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ff8be6"/><stop offset="33%" stop-color="#f526a5"/><stop offset="67%" stop-color="#90117b"/><stop offset="100%" stop-color="#421450"/></linearGradient>
+<linearGradient id="paper" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="33%" stop-color="#fff1ef"/><stop offset="67%" stop-color="#eadcf3"/><stop offset="100%" stop-color="#b899cb"/></linearGradient>
+<linearGradient id="teal" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#dbfff7"/><stop offset="33%" stop-color="#61fffd"/><stop offset="67%" stop-color="#03adbb"/><stop offset="100%" stop-color="#165878"/></linearGradient>
+<linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff9b8"/><stop offset="25%" stop-color="#ffd341"/><stop offset="50%" stop-color="#ff9d20"/><stop offset="75%" stop-color="#b03c0d"/><stop offset="100%" stop-color="#5d1938"/></linearGradient>
+</defs>
+<g id="sangbog" transform="rotate(-14 256 256)" >
+<rect x="110" y="91" width="311" height="363" rx="20" fill="url(#neon)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<rect x="106" y="92" width="301" height="346" rx="26" fill="url(#paper)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M144 406h250" fill="none" stroke="#703d71" stroke-width="2" opacity="1"/>
+<path d="M144 417h250" fill="none" stroke="#703d71" stroke-width="2" opacity="1"/>
+<path d="M144 428h250" fill="none" stroke="#703d71" stroke-width="2" opacity="1"/>
+<path d="M121 60H416V390H128Q94 390 94 425V96Q94 60 121 60Z" fill="url(#velvet)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M138 70V378" fill="none" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<rect x="158" y="82" width="236" height="288" rx="10" fill="none" stroke="#ffdc60" stroke-width="4" opacity="1"/>
+<path d="M109 363V100Q109 75 125 73M174 103H328" fill="none" stroke="#fffafb" stroke-width="6" opacity="1"/>
+<g id="noder-bog" transform="translate(288 217) rotate(0) scale(1.56)" >
+<path d="M-28 35V-42L50-61V17C50 44 5 49 5 25C5 12 23 3 37 7V-34L-15-20V36C-15 60-62 70-62 43Q-56 22-28 27Z" fill="url(#gold)" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<path d="M211 324h134" fill="none" stroke="#ffdc60" stroke-width="7" opacity="1"/>
+<path d="M239 342h83" fill="none" stroke="#fffafb" stroke-width="4" opacity="1"/>
+<path d="M316 397H359V473L338 456L316 473Z" fill="url(#teal)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M105 136h28" fill="none" stroke="#ffdc60" stroke-width="10" opacity="1"/>
+<path d="M105 331h28" fill="none" stroke="#ffdc60" stroke-width="10" opacity="1"/>
+</g>
+<path transform="translate(187 102) rotate(11) scale(0.48)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(317 249) rotate(11) scale(0.46)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</svg>

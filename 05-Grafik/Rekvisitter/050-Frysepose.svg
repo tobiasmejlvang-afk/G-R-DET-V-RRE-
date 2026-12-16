@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Frysepose</title>
+<desc id="d">Gennemsigtig frysepose med lynlukning og snekrystal.</desc>
+<defs>
+<linearGradient id="blue" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#99f8ff"/><stop offset="25%" stop-color="#12dbff"/><stop offset="50%" stop-color="#009bf9"/><stop offset="75%" stop-color="#3355db"/><stop offset="100%" stop-color="#16235e"/></linearGradient>
+<linearGradient id="pink" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffb5fa"/><stop offset="25%" stop-color="#ff41c2"/><stop offset="50%" stop-color="#f51274"/><stop offset="75%" stop-color="#b70b58"/><stop offset="100%" stop-color="#721343"/></linearGradient>
+<linearGradient id="pearl" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff9fd"/><stop offset="25%" stop-color="#fffce3"/><stop offset="50%" stop-color="#d7efff"/><stop offset="75%" stop-color="#9fb2da"/><stop offset="100%" stop-color="#6f6291"/></linearGradient>
+</defs>
+<g id="rekvisit-50" transform="translate(7.57 16.94) scale(0.95213)">
+<g id="pose" transform="rotate(-13 256 256)" >
+<path d="M93 57L418 57L408 98L444 410L402 435L110 448L76 415L104 96Z" fill="#acf6ff" stroke="none" stroke-width="0" opacity="0.46"/>
+<path d="M93 57L418 57L408 98L444 410L402 435L110 448L76 415L104 96Z" fill="none" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M107 110L405 113L431 396L395 427L102 436L85 412Z" fill="url(#blue)" stroke="none" stroke-width="0" opacity="0.38"/>
+<path d="M115 121L96 389L130 419M143 162L136 265M388 125L417 395M178 434L377 421" fill="none" stroke="#81fcff" stroke-width="8" opacity="1"/>
+<path d="M86 415L156 390L321 407L432 378M107 267L122 320" fill="none" stroke="#38143c" stroke-width="4" opacity="1"/>
+<rect x="85" y="62" width="343" height="39" rx="9" fill="url(#pink)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M99 77H413" fill="none" stroke="#fffafb" stroke-width="4" opacity="1"/>
+<rect x="113" y="44" width="50" height="73" rx="9" fill="url(#pearl)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<rect x="149" y="174" width="208" height="156" rx="11" fill="url(#pearl)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<g id="isgren0" transform="rotate(0 252 252)" >
+<path d="M252 200V252M237 211L252 226L267 211" fill="none" stroke="#1387da" stroke-width="7" opacity="1"/>
+</g>
+<g id="isgren1" transform="rotate(60 252 252)" >
+<path d="M252 200V252M237 211L252 226L267 211" fill="none" stroke="#1387da" stroke-width="7" opacity="1"/>
+</g>
+<g id="isgren2" transform="rotate(120 252 252)" >
+<path d="M252 200V252M237 211L252 226L267 211" fill="none" stroke="#1387da" stroke-width="7" opacity="1"/>
+</g>
+<g id="isgren3" transform="rotate(180 252 252)" >
+<path d="M252 200V252M237 211L252 226L267 211" fill="none" stroke="#1387da" stroke-width="7" opacity="1"/>
+</g>
+<g id="isgren4" transform="rotate(240 252 252)" >
+<path d="M252 200V252M237 211L252 226L267 211" fill="none" stroke="#1387da" stroke-width="7" opacity="1"/>
+</g>
+<g id="isgren5" transform="rotate(300 252 252)" >
+<path d="M252 200V252M237 211L252 226L267 211" fill="none" stroke="#1387da" stroke-width="7" opacity="1"/>
+</g>
+</g>
+<path transform="translate(371 80) rotate(11) scale(0.46)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

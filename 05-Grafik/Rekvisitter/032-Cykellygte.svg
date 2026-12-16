@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Cykellygte</title>
+<desc id="d">Cykelforlygte med rillet hus, holder og kraftig LED-pære.</desc>
+<defs>
+<linearGradient id="steelY" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#362940"/><stop offset="14%" stop-color="#c190bc"/><stop offset="29%" stop-color="#ffffff"/><stop offset="43%" stop-color="#9982a2"/><stop offset="57%" stop-color="#44335a"/><stop offset="71%" stop-color="#c2effc"/><stop offset="86%" stop-color="#49d9ff"/><stop offset="100%" stop-color="#483671"/></linearGradient>
+<linearGradient id="ice" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="25%" stop-color="#ccfcff"/><stop offset="46%" stop-color="#54ddff"/><stop offset="75%" stop-color="#515ab7"/><stop offset="100%" stop-color="#120e49"/></linearGradient>
+<linearGradient id="dark" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#6e5380"/><stop offset="20%" stop-color="#271737"/><stop offset="40%" stop-color="#130e28"/><stop offset="60%" stop-color="#4b3b64"/><stop offset="80%" stop-color="#201930"/><stop offset="100%" stop-color="#0f0925"/></linearGradient>
+<linearGradient id="coal" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#241837"/><stop offset="17%" stop-color="#70567e"/><stop offset="33%" stop-color="#3d3252"/><stop offset="50%" stop-color="#170e2f"/><stop offset="67%" stop-color="#352a46"/><stop offset="83%" stop-color="#10051c"/><stop offset="100%" stop-color="#523650"/></linearGradient>
+<linearGradient id="glow" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#fffada"/><stop offset="25%" stop-color="#fff59b"/><stop offset="50%" stop-color="#ffb11e"/><stop offset="75%" stop-color="#ff5135"/><stop offset="100%" stop-color="#be0f34"/></linearGradient>
+<linearGradient id="hot" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ff829d"/><stop offset="17%" stop-color="#ff3650"/><stop offset="33%" stop-color="#ff184a"/><stop offset="50%" stop-color="#a40632"/><stop offset="67%" stop-color="#640530"/><stop offset="83%" stop-color="#e20861"/><stop offset="100%" stop-color="#ff7dd6"/></linearGradient>
+<linearGradient id="red" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#911044"/><stop offset="14%" stop-color="#ff1743"/><stop offset="29%" stop-color="#ff5437"/><stop offset="43%" stop-color="#ff1328"/><stop offset="57%" stop-color="#b60834"/><stop offset="71%" stop-color="#661432"/><stop offset="86%" stop-color="#d01251"/><stop offset="100%" stop-color="#ff57b0"/></linearGradient>
+<linearGradient id="white" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fffffe"/><stop offset="25%" stop-color="#fff2fa"/><stop offset="50%" stop-color="#e1deff"/><stop offset="75%" stop-color="#c1c2ed"/><stop offset="100%" stop-color="#a197c6"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(23.95 -17.42) scale(1.00893)">
+<g id="cykellygte" transform="rotate(-19 256 256)" >
+<path d="M134 303L176 391Q194 439 249 439Q328 441 332 373L322 296Z" fill="url(#dark)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<ellipse cx="248" cy="370" rx="50" ry="45" fill="url(#coal)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M212 391Q185 341 248 334M304 389Q292 430 247 430" fill="none" stroke="#42f7ff" stroke-width="4" opacity="1"/>
+<rect x="135" y="300" width="224" height="50" rx="20" fill="url(#red)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M66 180L205 133L352 141L432 168L458 263L419 303L198 338L77 314Z" fill="url(#dark)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<rect x="163" y="117" width="166" height="43" rx="15" fill="url(#coal)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<rect x="202" y="108" width="97" height="30" rx="10" fill="url(#hot)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M224 118H280" fill="none" stroke="#fffafb" stroke-width="4" opacity="1"/>
+<path d="M211 175Q301 148 418 180M409 295L235 314" fill="none" stroke="#42f7ff" stroke-width="5" opacity="1"/>
+<path d="M247 217L420 201L422 257L244 276Z" fill="url(#coal)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M268 226l14 33" fill="none" stroke="#85639b" stroke-width="5" opacity="1"/>
+<path d="M287 224.1l14 33" fill="none" stroke="#85639b" stroke-width="5" opacity="1"/>
+<path d="M306 222.2l14 33" fill="none" stroke="#85639b" stroke-width="5" opacity="1"/>
+<path d="M325 220.3l14 33" fill="none" stroke="#85639b" stroke-width="5" opacity="1"/>
+<path d="M344 218.4l14 33" fill="none" stroke="#85639b" stroke-width="5" opacity="1"/>
+<path d="M363 216.5l14 33" fill="none" stroke="#85639b" stroke-width="5" opacity="1"/>
+<path d="M382 214.6l14 33" fill="none" stroke="#85639b" stroke-width="5" opacity="1"/>
+<path d="M401 212.7l14 33" fill="none" stroke="#85639b" stroke-width="5" opacity="1"/>
+<ellipse cx="142" cy="250" rx="116" ry="123" fill="url(#coal)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<ellipse cx="132" cy="250" rx="96" ry="109" fill="url(#steelY)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<ellipse cx="128" cy="251" rx="79" ry="89" fill="url(#ice)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="128" cy="251" rx="60" ry="74" fill="url(#white)" stroke="#42f7ff" stroke-width="4" opacity="1"/>
+<ellipse cx="128" cy="251" rx="36" ry="39" fill="url(#glow)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<ellipse cx="128" cy="250" rx="24" ry="24" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+<path transform="translate(56 122) rotate(11) scale(0.42)" fill="#42f7ff" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(127 92) rotate(11) scale(0.48)" fill="#42f7ff" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(196 110) rotate(11) scale(0.3)" fill="#42f7ff" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(125 244) rotate(11) scale(1.28)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(385 167) rotate(11) scale(0.38)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</g>
+</svg>

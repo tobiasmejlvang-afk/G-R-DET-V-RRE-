@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Billet</title>
+<desc id="d">Skrå rød entrébillet med guldstjerne og perforeret kontrolstykke.</desc>
+<defs>
+<linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#ff9231"/><stop offset="14%" stop-color="#ffee67"/><stop offset="29%" stop-color="#fffbcf"/><stop offset="43%" stop-color="#ffb422"/><stop offset="57%" stop-color="#d35a21"/><stop offset="71%" stop-color="#863627"/><stop offset="86%" stop-color="#ffba26"/><stop offset="100%" stop-color="#fff0a6"/></linearGradient>
+<linearGradient id="honey" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffad"/><stop offset="25%" stop-color="#ffd13e"/><stop offset="50%" stop-color="#ff7520"/><stop offset="75%" stop-color="#b53932"/><stop offset="100%" stop-color="#ffc03d"/></linearGradient>
+<linearGradient id="red" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ff606d"/><stop offset="25%" stop-color="#ff283f"/><stop offset="50%" stop-color="#e40b35"/><stop offset="75%" stop-color="#820331"/><stop offset="100%" stop-color="#ff386c"/></linearGradient>
+</defs>
+<g id="billet" transform="translate(32 32) scale(.875) rotate(-28 256 256)" >
+<path d="M29 122H483V213C432 213 432 299 483 299V390H29V299C80 299 80 213 29 213Z" fill="url(#honey)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M54 144H327V368H54V322C100 293 100 219 54 190Z" fill="url(#red)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M350 139v12" fill="none" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M350 165v12" fill="none" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M350 191v12" fill="none" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M350 217v12" fill="none" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M350 243v12" fill="none" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M350 269v12" fill="none" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M350 295v12" fill="none" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M350 321v12" fill="none" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M350 347v12" fill="none" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M350 373v12" fill="none" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M374 155h66" fill="none" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M374 165h66" fill="none" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M374 175h66" fill="none" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M374 185h66" fill="none" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M374 195h66" fill="none" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M374 205h47" fill="none" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M374 215h47" fill="none" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M374 225h47" fill="none" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M374 235h47" fill="none" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M374 245h47" fill="none" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M374 255h47" fill="none" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M374 265h47" fill="none" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M374 275h47" fill="none" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M374 285h47" fill="none" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M374 295h47" fill="none" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M374 305h47" fill="none" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M374 315h66" fill="none" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M374 325h66" fill="none" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M374 335h66" fill="none" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M374 345h66" fill="none" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M374 355h66" fill="none" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M104 167H304 M104 346H304" fill="none" stroke="#ffda67" stroke-width="7" opacity="1"/>
+<path d="M203 181L225 228L277 236L239 272L248 323L203 299L158 323L167 272L129 236L181 228Z" fill="url(#gold)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M203 206L189 239L150 244" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path transform="translate(141 168) rotate(11) scale(0.56)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(158.64 148.96) rotate(11) scale(0.1848)" fill="#72ffff" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(350 354) rotate(11) scale(0.48)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

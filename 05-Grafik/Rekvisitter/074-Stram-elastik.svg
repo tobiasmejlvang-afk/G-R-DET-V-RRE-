@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Stram elastik</title>
+<desc id="d">Stram pink elastik med gylden inderside og spændingsstreger.</desc>
+<defs>
+<linearGradient id="goldy" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#fff2b3"/><stop offset="20%" stop-color="#ffc24f"/><stop offset="40%" stop-color="#ffc92a"/><stop offset="60%" stop-color="#ef7813"/><stop offset="80%" stop-color="#ab390a"/><stop offset="100%" stop-color="#ff9c26"/></linearGradient>
+<linearGradient id="rosex" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#fff1f6"/><stop offset="20%" stop-color="#ff91ab"/><stop offset="40%" stop-color="#ff2983"/><stop offset="60%" stop-color="#f30548"/><stop offset="80%" stop-color="#9b073e"/><stop offset="100%" stop-color="#ff4fac"/></linearGradient>
+</defs>
+<g id="elastik" transform="rotate(-36 256 256)" >
+<ellipse cx="256" cy="241" rx="224" ry="98" fill="none" stroke="#1b0928" stroke-width="43" opacity="1"/>
+<ellipse cx="256" cy="241" rx="224" ry="98" fill="none" stroke="url(#goldy)" stroke-width="29" opacity="1"/>
+<path d="M49 205Q56 177 124 163" fill="none" stroke="#fffafb" stroke-width="6" opacity="1"/>
+<path d="M115 313Q214 349 319 331" fill="none" stroke="#7f2821" stroke-width="6" opacity="1"/>
+<path d="M32 248C38 353 473 353 480 248V281C473 390 37 390 32 281Z" fill="url(#rosex)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M49 272Q75 315 214 331 M261 338Q376 339 448 296" fill="none" stroke="#fffafb" stroke-width="4" opacity="1"/>
+<path d="M185 350Q225 358 344 349" fill="none" stroke="#ff73d3" stroke-width="5" opacity="1"/>
+<g id="spaend-0" transform="" >
+<path d="M183 115l-20 -36 M234 108v-52 M290 110l19 -40" fill="none" stroke="#1b0928" stroke-width="16" opacity="1"/>
+<path d="M183 115l-20 -36 M234 108v-52 M290 110l19 -40" fill="none" stroke="#ffd76e" stroke-width="10" opacity="1"/>
+</g>
+<g id="spaend-1" transform="translate(512 512) rotate(180)" >
+<path d="M183 115l-20 -36 M234 108v-52 M290 110l19 -40" fill="none" stroke="#1b0928" stroke-width="16" opacity="1"/>
+<path d="M183 115l-20 -36 M234 108v-52 M290 110l19 -40" fill="none" stroke="#ffd76e" stroke-width="10" opacity="1"/>
+</g>
+</g>
+<path transform="translate(107 314) rotate(11) scale(0.52)" fill="#fffafb" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(130.4 290.6) rotate(11) scale(0.1924)" fill="#90ffff" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(388 89) rotate(11) scale(0.44)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</svg>

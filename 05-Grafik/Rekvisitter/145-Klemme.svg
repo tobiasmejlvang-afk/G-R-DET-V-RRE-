@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Klemme</title>
+<desc id="d">Tøjklemme i lyst træ med oprullet stålfjeder.</desc>
+<defs>
+<linearGradient id="chrome" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#2c1743"/><stop offset="9%" stop-color="#945f92"/><stop offset="19%" stop-color="#fff8fc"/><stop offset="28%" stop-color="#b59aba"/><stop offset="45%" stop-color="#504467"/><stop offset="50%" stop-color="#292442"/><stop offset="65%" stop-color="#977994"/><stop offset="80%" stop-color="#f2fbff"/><stop offset="88%" stop-color="#75dfff"/><stop offset="96%" stop-color="#5d416f"/><stop offset="100%" stop-color="#260f2c"/></linearGradient>
+<linearGradient id="velvet" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#39297c"/><stop offset="33%" stop-color="#332055"/><stop offset="67%" stop-color="#1c0c3f"/><stop offset="100%" stop-color="#a53889"/></linearGradient>
+<linearGradient id="caramel" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffdf9a"/><stop offset="25%" stop-color="#f8b564"/><stop offset="50%" stop-color="#c97748"/><stop offset="75%" stop-color="#ab4a37"/><stop offset="100%" stop-color="#b2345b"/></linearGradient>
+</defs>
+<g id="klemme" transform="rotate(42 256 256)" >
+<g id="ben-0" transform="" >
+<path d="M256 34H186L174 191L144 441Q143 459 160 459H191L251 268V213C212 202 211 144 255 130V92L221 77L256 64Z" fill="url(#caramel)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M196 47L186 178L159 428 M199 58L219 51" fill="none" stroke="#ffda67" stroke-width="6" opacity="1"/>
+<path d="M202 239L178 382 M218 246L199 287" fill="none" stroke="#9e4b40" stroke-width="3" opacity="1"/>
+</g>
+<g id="ben-1" transform="translate(512 0) scale(-1 1)" >
+<path d="M256 34H186L174 191L144 441Q143 459 160 459H191L251 268V213C212 202 211 144 255 130V92L221 77L256 64Z" fill="url(#caramel)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M196 47L186 178L159 428 M199 58L219 51" fill="none" stroke="#ffda67" stroke-width="6" opacity="1"/>
+<path d="M202 239L178 382 M218 246L199 287" fill="none" stroke="#9e4b40" stroke-width="3" opacity="1"/>
+</g>
+<path d="M171 229L157 280L237 311M341 229L355 280L275 311" fill="none" stroke="#1b0928" stroke-width="18" opacity="1"/>
+<path d="M171 229L157 280L237 311M341 229L355 280L275 311" fill="none" stroke="url(#chrome)" stroke-width="10" opacity="1"/>
+<ellipse cx="256" cy="245" rx="65" ry="65" fill="url(#chrome)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<ellipse cx="256" cy="245" rx="48" ry="48" fill="url(#chrome)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="256" cy="245" rx="32" ry="32" fill="url(#chrome)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="256" cy="245" rx="16" ry="16" fill="url(#velvet)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path transform="translate(206 211) rotate(11) scale(0.72)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(228.68 186.52) rotate(11) scale(0.2376)" fill="#72ffff" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(301 64) rotate(11) scale(0.36)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

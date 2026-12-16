@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Portræt</title>
+<desc id="d">Et ovalt selskabsportræt af en herre med overskæg, solbriller og butterfly.</desc>
+<defs>
+<linearGradient id="hot" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ffaddb"/><stop offset="20%" stop-color="#ff417f"/><stop offset="40%" stop-color="#f3055e"/><stop offset="60%" stop-color="#ad0041"/><stop offset="80%" stop-color="#640c37"/><stop offset="100%" stop-color="#ff3c89"/></linearGradient>
+<linearGradient id="cold" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#8cffff"/><stop offset="20%" stop-color="#09d5ff"/><stop offset="40%" stop-color="#067bf2"/><stop offset="60%" stop-color="#253288"/><stop offset="80%" stop-color="#1c1860"/><stop offset="100%" stop-color="#35bfff"/></linearGradient>
+<linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#ff9231"/><stop offset="14%" stop-color="#ffee67"/><stop offset="29%" stop-color="#fffbcf"/><stop offset="43%" stop-color="#ffb422"/><stop offset="57%" stop-color="#d35a21"/><stop offset="71%" stop-color="#863627"/><stop offset="86%" stop-color="#ffba26"/><stop offset="100%" stop-color="#fff0a6"/></linearGradient>
+<linearGradient id="honey" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffad"/><stop offset="25%" stop-color="#ffd13e"/><stop offset="50%" stop-color="#ff7520"/><stop offset="75%" stop-color="#b53932"/><stop offset="100%" stop-color="#ffc03d"/></linearGradient>
+<linearGradient id="snow" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fcffff"/><stop offset="25%" stop-color="#ffffee"/><stop offset="50%" stop-color="#ebeaff"/><stop offset="75%" stop-color="#b2b4e9"/><stop offset="100%" stop-color="#ff9cdb"/></linearGradient>
+<linearGradient id="midnight" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#0b163b"/><stop offset="20%" stop-color="#4c4381"/><stop offset="40%" stop-color="#39205a"/><stop offset="60%" stop-color="#1c1031"/><stop offset="80%" stop-color="#26113a"/><stop offset="100%" stop-color="#803b88"/></linearGradient>
+<linearGradient id="velvet" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#39297c"/><stop offset="33%" stop-color="#332055"/><stop offset="67%" stop-color="#1c0c3f"/><stop offset="100%" stop-color="#a53889"/></linearGradient>
+<linearGradient id="caramel" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffdf9a"/><stop offset="25%" stop-color="#f8b564"/><stop offset="50%" stop-color="#c97748"/><stop offset="75%" stop-color="#ab4a37"/><stop offset="100%" stop-color="#b2345b"/></linearGradient>
+</defs>
+<g id="portraet" transform="rotate(7 256 256)" >
+<rect x="72" y="40" width="368" height="432" rx="29" fill="url(#gold)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<rect x="88" y="56" width="336" height="400" rx="19" fill="url(#velvet)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<ellipse cx="256" cy="256" rx="156" ry="188" fill="url(#honey)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="256" cy="256" rx="143" ry="175" fill="url(#cold)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="115" cy="86" rx="14" ry="14" fill="url(#hot)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="115" cy="426" rx="14" ry="14" fill="url(#hot)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="397" cy="86" rx="14" ry="14" fill="url(#hot)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="397" cy="426" rx="14" ry="14" fill="url(#hot)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<g id="model" transform="" >
+<path d="M149 372Q165 310 221 307H294Q352 315 363 372Q255 481 149 372Z" fill="url(#midnight)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M207 317L256 395L303 317Z" fill="url(#snow)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M190 188C184 122 245 100 313 129C364 150 318 231 314 263Q295 316 250 314Q192 301 190 188Z" fill="url(#caramel)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M191 228C145 201 165 123 210 125Q248 72 332 123Q357 142 343 169Q305 197 221 177L208 229Z" fill="url(#velvet)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M192 162Q199 142 219 147 M228 135Q245 107 293 128" fill="none" stroke="#ff57d7" stroke-width="6" opacity="1"/>
+<ellipse cx="224" cy="220" rx="30" ry="30" fill="url(#midnight)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M211 227l21 -21" fill="none" stroke="#72ffff" stroke-width="5" opacity="1"/>
+<ellipse cx="292" cy="220" rx="30" ry="30" fill="url(#midnight)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M279 227l21 -21" fill="none" stroke="#72ffff" stroke-width="5" opacity="1"/>
+<path d="M254 219H262" fill="none" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M257 256Q279 272 311 255Q299 290 256 281Q214 292 201 255Q232 274 257 256Z" fill="url(#velvet)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M256 340L211 321V367L256 352L300 367V321Z" fill="url(#hot)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="256" cy="345" rx="14" ry="14" fill="url(#hot)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+</g>
+<path transform="translate(144 148) rotate(11) scale(0.6)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(162.9 127.6) rotate(11) scale(0.198)" fill="#72ffff" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(393 338) rotate(11) scale(0.44)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Optager</title>
+<desc id="d">Bærbar kassetteoptager med rødt optagelys og fire taster.</desc>
+<defs>
+<linearGradient id="chrome" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#2c1743"/><stop offset="9%" stop-color="#945f92"/><stop offset="19%" stop-color="#fff8fc"/><stop offset="28%" stop-color="#b59aba"/><stop offset="45%" stop-color="#504467"/><stop offset="50%" stop-color="#292442"/><stop offset="65%" stop-color="#977994"/><stop offset="80%" stop-color="#f2fbff"/><stop offset="88%" stop-color="#75dfff"/><stop offset="96%" stop-color="#5d416f"/><stop offset="100%" stop-color="#260f2c"/></linearGradient>
+<linearGradient id="velvet" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffabcd"/><stop offset="33%" stop-color="#fe1d70"/><stop offset="67%" stop-color="#b1085f"/><stop offset="100%" stop-color="#680048"/></linearGradient>
+<linearGradient id="night" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#676098"/><stop offset="25%" stop-color="#2b224f"/><stop offset="50%" stop-color="#18132f"/><stop offset="75%" stop-color="#080924"/><stop offset="100%" stop-color="#292050"/></linearGradient>
+<linearGradient id="grey" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff8fc"/><stop offset="33%" stop-color="#bbcedf"/><stop offset="67%" stop-color="#8878a3"/><stop offset="100%" stop-color="#504267"/></linearGradient>
+<linearGradient id="red" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffbba4"/><stop offset="25%" stop-color="#ff4058"/><stop offset="50%" stop-color="#e60d43"/><stop offset="75%" stop-color="#a50557"/><stop offset="100%" stop-color="#5c0246"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(22 25) scale(0.9)">
+<g id="optager" transform="rotate(16 256 256)" >
+<rect x="108" y="43" width="295" height="434" rx="34" fill="url(#night)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<rect x="102" y="34" width="292" height="418" rx="34" fill="url(#grey)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<rect x="120" y="54" width="257" height="98" rx="15" fill="url(#night)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M137 69v67" fill="none" stroke="#703d71" stroke-width="7" opacity="1"/>
+<path d="M153 69v67" fill="none" stroke="#703d71" stroke-width="7" opacity="1"/>
+<path d="M169 69v67" fill="none" stroke="#703d71" stroke-width="7" opacity="1"/>
+<path d="M185 69v67" fill="none" stroke="#703d71" stroke-width="7" opacity="1"/>
+<path d="M201 69v67" fill="none" stroke="#703d71" stroke-width="7" opacity="1"/>
+<path d="M217 69v67" fill="none" stroke="#703d71" stroke-width="7" opacity="1"/>
+<path d="M233 69v67" fill="none" stroke="#703d71" stroke-width="7" opacity="1"/>
+<path d="M249 69v67" fill="none" stroke="#703d71" stroke-width="7" opacity="1"/>
+<path d="M265 69v67" fill="none" stroke="#703d71" stroke-width="7" opacity="1"/>
+<path d="M281 69v67" fill="none" stroke="#703d71" stroke-width="7" opacity="1"/>
+<ellipse cx="334" cy="104" rx="27" ry="27" fill="url(#red)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="329" cy="96" rx="10" ry="6" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M127 66H262" fill="none" stroke="#55f6ff" stroke-width="4" opacity="1"/>
+<rect x="119" y="163" width="258" height="172" rx="13" fill="url(#night)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<rect x="131" y="177" width="235" height="109" rx="9" fill="url(#velvet)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<ellipse cx="197" cy="234" rx="44" ry="44" fill="url(#night)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="197" cy="234" rx="26" ry="26" fill="url(#chrome)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<ellipse cx="197" cy="234" rx="10" ry="10" fill="url(#night)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="302" cy="234" rx="44" ry="44" fill="url(#night)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="302" cy="234" rx="26" ry="26" fill="url(#chrome)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<ellipse cx="302" cy="234" rx="10" ry="10" fill="url(#night)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M175 305h147" fill="none" stroke="#ff57d7" stroke-width="10" opacity="1"/>
+<path d="M176 305h85" fill="none" stroke="#55f6ff" stroke-width="6" opacity="1"/>
+<rect x="122" y="351" width="56" height="74" rx="10" fill="url(#red)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M130 416h40" fill="none" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<rect x="185" y="351" width="56" height="74" rx="10" fill="url(#grey)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M193 416h40" fill="none" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<rect x="248" y="351" width="56" height="74" rx="10" fill="url(#grey)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M256 416h40" fill="none" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<rect x="311" y="351" width="56" height="74" rx="10" fill="url(#grey)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M319 416h40" fill="none" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="150" cy="382" rx="12" ry="12" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M201 368V397L229 382Z M264 368h25v25H264Z M325 369h8v27h-8Z M342 369h8v27h-8Z" fill="#1b0928" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M120 435H368" fill="none" stroke="#55f6ff" stroke-width="5" opacity="1"/>
+<path d="M390 170V323" fill="none" stroke="#ff57d7" stroke-width="4" opacity="1"/>
+</g>
+<path transform="translate(155 111) rotate(11) scale(0.38)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(303 232) rotate(11) scale(0.36)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(175 367) rotate(11) scale(0.52)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

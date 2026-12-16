@@ -1,0 +1,71 @@
+{
+  "version": "1.1",
+  "themes": {
+    "bjarne": {
+      "name": "Gør det værre!",
+      "host": "Bjarne Brandvarm",
+      "package": "Ekstra stærk",
+      "background": "#190918",
+      "surface": "#310F27",
+      "edge": "#8F3D63",
+      "muted": "#E6BED3",
+      "accent": "#FF709F",
+      "action": "#FFE061",
+      "text": "#FFF8ED",
+      "special": "#CC123E",
+      "headline": "Barlow Condensed",
+      "shape": "skrå snit",
+      "sound": "bjarne.wav"
+    },
+    "finn": {
+      "name": "Fuld forklaring",
+      "host": "Finn på Is",
+      "package": "Under bordet",
+      "background": "#031C1A",
+      "surface": "#0B302A",
+      "edge": "#916D40",
+      "muted": "#C3D7CC",
+      "accent": "#FAC778",
+      "action": "#FFD78A",
+      "text": "#FFF8ED",
+      "special": "#FAC778",
+      "headline": "Fraunces",
+      "shape": "dobbelte guldrammer",
+      "sound": "finn.wav"
+    },
+    "connie": {
+      "name": "På medhør!",
+      "host": "Connie Cocktail",
+      "package": "Forkert nummer",
+      "background": "#100C35",
+      "surface": "#241651",
+      "edge": "#705BAB",
+      "muted": "#D8CCF9",
+      "accent": "#65F4FF",
+      "action": "#76F4FF",
+      "text": "#FFF8ED",
+      "special": "#76F4FF",
+      "headline": "Jost",
+      "shape": "afrundede ender",
+      "sound": "connie.wav"
+    }
+  },
+  "space": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64
+  ],
+  "hitTarget": 48,
+  "body": "DM Sans",
+  "numbers": "DM Mono",
+  "motionMs": {
+    "press": 100,
+    "open": 220,
+    "reveal": 320
+  }
+}

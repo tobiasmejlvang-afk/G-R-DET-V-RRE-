@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Papæske</title>
+<desc id="d">Åben papæske med fire flapper og en lille stregkode.</desc>
+<defs>
+<linearGradient id="snow" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fcffff"/><stop offset="25%" stop-color="#ffffee"/><stop offset="50%" stop-color="#ebeaff"/><stop offset="75%" stop-color="#b2b4e9"/><stop offset="100%" stop-color="#ff9cdb"/></linearGradient>
+<linearGradient id="caramel" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffdf9a"/><stop offset="25%" stop-color="#f8b564"/><stop offset="50%" stop-color="#c97748"/><stop offset="75%" stop-color="#ab4a37"/><stop offset="100%" stop-color="#b2345b"/></linearGradient>
+</defs>
+<g id="papaeske" transform="rotate(-4 256 256)" >
+<path d="M90 186L263 128L433 184V365L250 453L90 362Z" fill="url(#caramel)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M250 248L433 184V365L250 453Z" fill="#ac5240" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M90 186L263 128L433 184L250 248Z" fill="#693138" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M263 129V242" fill="none" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M90 186L45 115L212 63L263 128Z" fill="url(#caramel)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M263 128L315 67L466 117L433 184Z" fill="url(#caramel)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M90 186L250 248L183 329L28 255Z" fill="url(#caramel)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M250 248L433 184L478 250L304 325Z" fill="url(#caramel)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M104 201L232 252 M273 253L426 197 M64 122L208 76" fill="none" stroke="#ffda67" stroke-width="6" opacity="1"/>
+<path d="M265 335V426L420 356" fill="none" stroke="#ff57d7" stroke-width="4" opacity="0.67"/>
+<path d="M309 344L393 310V353L309 393Z" fill="url(#snow)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M322 351v21" fill="none" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M330 347.6v21" fill="none" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M338 344.2v21" fill="none" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M346 340.8v21" fill="none" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M354 337.4v21" fill="none" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M362 334v21" fill="none" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M370 330.6v21" fill="none" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M378 327.2v21" fill="none" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M131 337L205 378 M131 350L193 385" fill="none" stroke="#843238" stroke-width="5" opacity="1"/>
+<path transform="translate(136 214) rotate(11) scale(0.42)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(149.23 199.72) rotate(11) scale(0.1386)" fill="#72ffff" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(414 219) rotate(11) scale(0.32)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

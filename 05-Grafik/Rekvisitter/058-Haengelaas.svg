@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Hængelås</title>
+<desc id="d">Hængelås i messing med blank bøjle og nøglehul.</desc>
+<defs>
+<linearGradient id="chrome" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#2c1743"/><stop offset="9%" stop-color="#945f92"/><stop offset="19%" stop-color="#fff8fc"/><stop offset="28%" stop-color="#b59aba"/><stop offset="45%" stop-color="#504467"/><stop offset="50%" stop-color="#292442"/><stop offset="65%" stop-color="#977994"/><stop offset="80%" stop-color="#f2fbff"/><stop offset="88%" stop-color="#75dfff"/><stop offset="96%" stop-color="#5d416f"/><stop offset="100%" stop-color="#260f2c"/></linearGradient>
+<linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fffbaa"/><stop offset="20%" stop-color="#ffd665"/><stop offset="40%" stop-color="#ffaa1a"/><stop offset="60%" stop-color="#fbed75"/><stop offset="80%" stop-color="#ba4709"/><stop offset="100%" stop-color="#ff9726"/></linearGradient>
+<linearGradient id="coal" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#7c6ba1"/><stop offset="20%" stop-color="#3c345d"/><stop offset="40%" stop-color="#312347"/><stop offset="60%" stop-color="#1d1730"/><stop offset="80%" stop-color="#171120"/><stop offset="100%" stop-color="#563450"/></linearGradient>
+<linearGradient id="amber" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffd58a"/><stop offset="25%" stop-color="#f2a348"/><stop offset="50%" stop-color="#c66521"/><stop offset="75%" stop-color="#91341e"/><stop offset="100%" stop-color="#5e1c2a"/></linearGradient>
+</defs>
+<g id="rekvisit-58" transform="translate(21.25 14.02) scale(0.97814)">
+<g id="laas" transform="rotate(13 256 256)" >
+<path d="M133 249V170C133 15 377 15 377 170V249" fill="none" stroke="#1b0928" stroke-width="65" opacity="1"/>
+<path d="M133 249V170C133 15 377 15 377 170V249" fill="none" stroke="url(#chrome)" stroke-width="55" opacity="1"/>
+<path d="M133 249V170C133 15 377 15 377 170V249" fill="none" stroke="#fffafb" stroke-width="10.45" opacity="0.73"/>
+<path d="M113 180Q110 88 194 63" fill="none" stroke="#81fcff" stroke-width="6" opacity="1"/>
+<path d="M388 143V234" fill="none" stroke="#fc52dc" stroke-width="8" opacity="1"/>
+<rect x="79" y="211" width="353" height="228" rx="39" fill="url(#gold)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M94 264Q91 229 125 227H388" fill="none" stroke="#fffafb" stroke-width="9" opacity="1"/>
+<path d="M131 423H390Q416 422 420 392" fill="none" stroke="#f77614" stroke-width="9" opacity="1"/>
+<path d="M86 286H167M86 311H151M341 287H425M353 311H425" fill="none" stroke="#b45a0a" stroke-width="5" opacity="1"/>
+<ellipse cx="256" cy="326" rx="80" ry="80" fill="url(#amber)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="256" cy="326" rx="69" ry="69" fill="url(#gold)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M242 329A30 30 0 1 1 272 329L284 372H229Z" fill="url(#coal)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+</g>
+<path transform="translate(152 72) rotate(11) scale(0.6)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(363 436) rotate(11) scale(0.5)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

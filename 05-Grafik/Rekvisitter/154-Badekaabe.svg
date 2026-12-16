@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Badekåbe</title>
+<desc id="d">Blå badekåbe med lyse opslag, sjalskrave og knyttet bælte.</desc>
+<defs>
+<linearGradient id="cold" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#8cffff"/><stop offset="20%" stop-color="#09d5ff"/><stop offset="40%" stop-color="#067bf2"/><stop offset="60%" stop-color="#253288"/><stop offset="80%" stop-color="#1c1860"/><stop offset="100%" stop-color="#35bfff"/></linearGradient>
+<linearGradient id="snow" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fcffff"/><stop offset="25%" stop-color="#ffffee"/><stop offset="50%" stop-color="#ebeaff"/><stop offset="75%" stop-color="#b2b4e9"/><stop offset="100%" stop-color="#ff9cdb"/></linearGradient>
+<linearGradient id="velvet" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#39297c"/><stop offset="33%" stop-color="#332055"/><stop offset="67%" stop-color="#1c0c3f"/><stop offset="100%" stop-color="#a53889"/></linearGradient>
+<linearGradient id="aqua" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#d1ffff"/><stop offset="25%" stop-color="#45e7ff"/><stop offset="50%" stop-color="#1080f4"/><stop offset="75%" stop-color="#442681"/><stop offset="100%" stop-color="#eb39b1"/></linearGradient>
+</defs>
+<g id="badekaabe" transform="rotate(4 256 256)" >
+<path d="M194 62H318L402 100L466 296L376 324L350 226L382 454Q253 478 130 454L162 226L136 324L46 296L110 100Z" fill="url(#cold)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M191 62L256 208L321 62Z" fill="url(#velvet)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M185 55L154 81L246 256L277 208Z" fill="url(#snow)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M325 54L354 82L242 273L224 465L187 462L206 257Z" fill="url(#snow)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M160 246Q256 262 352 246L356 279Q256 294 156 279Z" fill="url(#aqua)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M245 257L313 389L275 396L227 291L206 371L170 354L220 259Z" fill="url(#aqua)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<rect x="211" y="246" width="52" height="48" rx="13" fill="url(#snow)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<g id="opslag-0" transform="" >
+<path d="M58 254L149 283L136 324L46 296Z" fill="url(#snow)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M71 246L119 111L148 98" fill="none" stroke="#72ffff" stroke-width="6" opacity="1"/>
+<path d="M161 175L166 212" fill="none" stroke="#43174f" stroke-width="6" opacity="1"/>
+</g>
+<g id="opslag-1" transform="translate(512 0) scale(-1 1)" >
+<path d="M58 254L149 283L136 324L46 296Z" fill="url(#snow)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M71 246L119 111L148 98" fill="none" stroke="#72ffff" stroke-width="6" opacity="1"/>
+<path d="M161 175L166 212" fill="none" stroke="#43174f" stroke-width="6" opacity="1"/>
+</g>
+<path d="M148 442Q251 453 360 443" fill="none" stroke="#72ffff" stroke-width="4" opacity="0.72"/>
+<path transform="translate(278 169) rotate(11) scale(0.6)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(296.9 148.6) rotate(11) scale(0.198)" fill="#72ffff" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(97 276) rotate(11) scale(0.48)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

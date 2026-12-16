@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="da" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d">
+<title id="t">Paryk</title>
+<desc id="d">Varm pink pageparyk med pandehår og et gyldent stjernespænde.</desc>
+<defs>
+<linearGradient id="hot" x2="1" y2="1"><stop offset="0%" stop-color="#ffcdf3"/><stop offset="14%" stop-color="#ff83d5"/><stop offset="29%" stop-color="#ff3e8e"/><stop offset="43%" stop-color="#ff026b"/><stop offset="57%" stop-color="#c10662"/><stop offset="71%" stop-color="#800951"/><stop offset="86%" stop-color="#560944"/><stop offset="100%" stop-color="#f971dc"/></linearGradient>
+<linearGradient id="gold" x2="1" y2="1"><stop offset="0%" stop-color="#ff9c6e"/><stop offset="13%" stop-color="#ffffa6"/><stop offset="25%" stop-color="#fffde1"/><stop offset="38%" stop-color="#ffd248"/><stop offset="50%" stop-color="#ff9838"/><stop offset="63%" stop-color="#c84c1f"/><stop offset="75%" stop-color="#7d1b32"/><stop offset="88%" stop-color="#ff6c3e"/><stop offset="100%" stop-color="#ffee87"/></linearGradient>
+<linearGradient id="blackv" x2="0" y2="1"><stop offset="0%" stop-color="#915285"/><stop offset="20%" stop-color="#50486a"/><stop offset="40%" stop-color="#302946"/><stop offset="60%" stop-color="#22173b"/><stop offset="80%" stop-color="#0b0c1e"/><stop offset="100%" stop-color="#584779"/></linearGradient>
+<linearGradient id="plum" x2="1" y2="1"><stop offset="0%" stop-color="#ffb9f4"/><stop offset="17%" stop-color="#d663fa"/><stop offset="33%" stop-color="#a636ed"/><stop offset="50%" stop-color="#6f16c9"/><stop offset="67%" stop-color="#391870"/><stop offset="83%" stop-color="#32134f"/><stop offset="100%" stop-color="#c258df"/></linearGradient>
+<linearGradient id="ribbon" x2="0" y2="1"><stop offset="0%" stop-color="#f36cbc"/><stop offset="17%" stop-color="#ffccc6"/><stop offset="33%" stop-color="#ff699f"/><stop offset="50%" stop-color="#ff0d80"/><stop offset="67%" stop-color="#b60166"/><stop offset="83%" stop-color="#60074f"/><stop offset="100%" stop-color="#fa2eac"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(256 256) scale(0.96253) translate(-267.52 -250.88)">
+<g id="paryk-1" transform="rotate(-5 256 256)">
+<path d="M42 380C81 280 -8 16 256 38C482 11 450 246 467 307L483 385Q255 556 42 380Z" fill="url(#plum)" stroke="#1b0928" stroke-width="10" opacity="1"/>
+<path d="M83 379C120 315 98 184 251 154Q398 150 419 379Q238 517 83 379Z" fill="url(#blackv)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<g id="lok-2" transform="translate(0 0)">
+<path d="M246 52C7 54 100 290 30 377Q53 413 145 439C86 347 165 296 118 215Q174 126 246 52Z" fill="url(#hot)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M253 39Q65 42 117 255L134 225L149 246L169 216L186 239L205 210L218 230L256 182Q276 94 253 39Z" fill="url(#ribbon)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M194 61Q91 89 123 217M229 60Q143 88 159 211M234 78Q186 117 198 201M248 110L228 192M100 149Q50 288 85 384M103 247Q122 299 110 390" fill="none" stroke="#55083d" stroke-width="5" opacity="0.68"/>
+<path d="M146 99Q123 130 127 164M175 114L167 146M212 132L209 149M75 199Q75 296 55 363" fill="none" stroke="#fffafb" stroke-width="6" opacity="1"/>
+<path d="M43 373Q59 392 111 411" fill="none" stroke="#ff71d0" stroke-width="5" opacity="1"/>
+</g>
+<g id="lok-3" transform="translate(512 0) scale(-1 1)">
+<path d="M246 52C7 54 100 290 30 377Q53 413 145 439C86 347 165 296 118 215Q174 126 246 52Z" fill="url(#hot)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M253 39Q65 42 117 255L134 225L149 246L169 216L186 239L205 210L218 230L256 182Q276 94 253 39Z" fill="url(#ribbon)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M194 61Q91 89 123 217M229 60Q143 88 159 211M234 78Q186 117 198 201M248 110L228 192M100 149Q50 288 85 384M103 247Q122 299 110 390" fill="none" stroke="#55083d" stroke-width="5" opacity="0.68"/>
+<path d="M146 99Q123 130 127 164M175 114L167 146M212 132L209 149M75 199Q75 296 55 363" fill="none" stroke="#fffafb" stroke-width="6" opacity="1"/>
+<path d="M43 373Q59 392 111 411" fill="none" stroke="#ff71d0" stroke-width="5" opacity="1"/>
+</g>
+<g id="stjerne-4" transform="translate(356 153) rotate(-12) scale(0.84)">
+<path d="M0 -50L14 -16L48 -15L22 7L30 42L0 23L-30 42L-22 7L-48 -15L-14 -16Z" fill="url(#gold)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+</g>
+<g id="glimt-5" transform="translate(132 106) rotate(10) scale(0.76)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="glimt-6" transform="translate(354 139) rotate(10) scale(0.34)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+</g>
+</g>
+</svg>

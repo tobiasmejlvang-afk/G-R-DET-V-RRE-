@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Dørskilt</title>
+<desc id="d">Rødt hotelskilt med udskåret ophæng og en overstreget klokke.</desc>
+<defs>
+<linearGradient id="hot" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ffaddb"/><stop offset="20%" stop-color="#ff417f"/><stop offset="40%" stop-color="#f3055e"/><stop offset="60%" stop-color="#ad0041"/><stop offset="80%" stop-color="#640c37"/><stop offset="100%" stop-color="#ff3c89"/></linearGradient>
+<linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#ff9231"/><stop offset="14%" stop-color="#ffee67"/><stop offset="29%" stop-color="#fffbcf"/><stop offset="43%" stop-color="#ffb422"/><stop offset="57%" stop-color="#d35a21"/><stop offset="71%" stop-color="#863627"/><stop offset="86%" stop-color="#ffba26"/><stop offset="100%" stop-color="#fff0a6"/></linearGradient>
+<linearGradient id="honey" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffad"/><stop offset="25%" stop-color="#ffd13e"/><stop offset="50%" stop-color="#ff7520"/><stop offset="75%" stop-color="#b53932"/><stop offset="100%" stop-color="#ffc03d"/></linearGradient>
+<linearGradient id="snow" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fcffff"/><stop offset="25%" stop-color="#ffffee"/><stop offset="50%" stop-color="#ebeaff"/><stop offset="75%" stop-color="#b2b4e9"/><stop offset="100%" stop-color="#ff9cdb"/></linearGradient>
+<linearGradient id="velvet" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#39297c"/><stop offset="33%" stop-color="#332055"/><stop offset="67%" stop-color="#1c0c3f"/><stop offset="100%" stop-color="#a53889"/></linearGradient>
+</defs>
+<g id="doerskilt" transform="rotate(17 256 256)" >
+<path d="M141 421V134C141 -3 371 -3 371 134V154H298V134C298 74 214 74 214 134C214 178 262 190 305 183L371 183V421Q371 469 323 469H189Q141 469 141 421Z" fill="url(#hot)" stroke="#1b0928" stroke-width="10" opacity="1"/>
+<path d="M154 365V130C155 68 206 39 252 43 M151 396V417Q151 452 183 455" fill="none" stroke="#fffafb" stroke-width="6" opacity="1"/>
+<path d="M355 200V423Q355 452 321 453H235" fill="none" stroke="#ff57d7" stroke-width="6" opacity="1"/>
+<ellipse cx="256" cy="295" rx="86" ry="86" fill="url(#gold)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="256" cy="295" rx="73" ry="73" fill="url(#velvet)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M242 341H270V351Q256 374 242 351Z" fill="url(#honey)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<ellipse cx="256" cy="244" rx="10" ry="10" fill="url(#gold)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M209 326Q223 315 223 288Q223 254 256 251Q289 254 289 288Q289 316 303 326Z" fill="url(#gold)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M200 351L312 241" fill="none" stroke="#1b0928" stroke-width="21" opacity="1"/>
+<path d="M200 351L312 241" fill="none" stroke="#ff2558" stroke-width="13" opacity="1"/>
+<path d="M219 327L305 242" fill="none" stroke="#fffafb" stroke-width="3" opacity="1"/>
+<g transform="translate(256 406) scale(0.55)">
+<path d="M0 50Q-78 3 -43 -32Q-22 -50 0 -24Q20 -51 43 -32Q79 2 0 50Z" fill="url(#snow)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M-37 -13Q-32 -31 -15 -22" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<path transform="translate(333 113) rotate(11) scale(0.56)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(350.64 93.96) rotate(11) scale(0.1848)" fill="#72ffff" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(180 420) rotate(11) scale(0.42)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

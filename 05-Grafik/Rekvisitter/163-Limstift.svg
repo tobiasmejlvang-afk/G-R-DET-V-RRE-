@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Limstift</title>
+<desc id="d">Lyserød limstift med det turkis låg ved siden af.</desc>
+<defs>
+<linearGradient id="night" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#676098"/><stop offset="25%" stop-color="#2b224f"/><stop offset="50%" stop-color="#18132f"/><stop offset="75%" stop-color="#080924"/><stop offset="100%" stop-color="#292050"/></linearGradient>
+<linearGradient id="aqua" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#c5ffff"/><stop offset="25%" stop-color="#48edff"/><stop offset="50%" stop-color="#169fe0"/><stop offset="75%" stop-color="#1654a3"/><stop offset="100%" stop-color="#222059"/></linearGradient>
+<linearGradient id="paper" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="33%" stop-color="#fff1ef"/><stop offset="67%" stop-color="#eadcf3"/><stop offset="100%" stop-color="#b899cb"/></linearGradient>
+<linearGradient id="teal" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#dbfff7"/><stop offset="33%" stop-color="#61fffd"/><stop offset="67%" stop-color="#03adbb"/><stop offset="100%" stop-color="#165878"/></linearGradient>
+<linearGradient id="candy" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#861365"/><stop offset="17%" stop-color="#fc4b8c"/><stop offset="33%" stop-color="#ffdafc"/><stop offset="50%" stop-color="#ff4894"/><stop offset="67%" stop-color="#c40861"/><stop offset="83%" stop-color="#6a1344"/><stop offset="100%" stop-color="#da4799"/></linearGradient>
+<linearGradient id="pearl" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#9774b3"/><stop offset="17%" stop-color="#d2dbff"/><stop offset="33%" stop-color="#fffefe"/><stop offset="50%" stop-color="#fff1f0"/><stop offset="67%" stop-color="#b389ac"/><stop offset="83%" stop-color="#6c4687"/><stop offset="100%" stop-color="#d593d4"/></linearGradient>
+</defs>
+<g id="limstift" transform="rotate(26 256 256) translate(-9 2)" >
+<rect x="157" y="353" width="159" height="115" rx="23" fill="url(#aqua)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M172 413v40" fill="none" stroke="#1b0928" stroke-width="4" opacity="0.55"/>
+<path d="M183 413v40" fill="none" stroke="#1b0928" stroke-width="4" opacity="0.55"/>
+<path d="M194 413v40" fill="none" stroke="#1b0928" stroke-width="4" opacity="0.55"/>
+<path d="M205 413v40" fill="none" stroke="#1b0928" stroke-width="4" opacity="0.55"/>
+<path d="M216 413v40" fill="none" stroke="#1b0928" stroke-width="4" opacity="0.55"/>
+<path d="M227 413v40" fill="none" stroke="#1b0928" stroke-width="4" opacity="0.55"/>
+<path d="M238 413v40" fill="none" stroke="#1b0928" stroke-width="4" opacity="0.55"/>
+<path d="M249 413v40" fill="none" stroke="#1b0928" stroke-width="4" opacity="0.55"/>
+<path d="M260 413v40" fill="none" stroke="#1b0928" stroke-width="4" opacity="0.55"/>
+<path d="M271 413v40" fill="none" stroke="#1b0928" stroke-width="4" opacity="0.55"/>
+<path d="M282 413v40" fill="none" stroke="#1b0928" stroke-width="4" opacity="0.55"/>
+<path d="M293 413v40" fill="none" stroke="#1b0928" stroke-width="4" opacity="0.55"/>
+<rect x="180" y="45" width="113" height="99" rx="13" fill="url(#pearl)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<ellipse cx="237" cy="48" rx="57" ry="14" fill="url(#paper)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<rect x="146" y="123" width="181" height="279" rx="20" fill="url(#candy)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<rect x="152" y="178" width="169" height="161" rx="1" fill="url(#pearl)" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M154 178h164" fill="none" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M154 339h164" fill="none" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M165 148V375" fill="none" stroke="#fffafb" stroke-width="9" opacity="0.7"/>
+<path d="M236 199C237 220 278 252 278 280A42 42 0 0 1 194 280C194 253 231 222 236 199Z" fill="url(#aqua)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M224 248Q199 278 219 293" fill="none" stroke="#fffafb" stroke-width="8" opacity="1"/>
+</g>
+<g id="haette" transform="rotate(14 373 379)" >
+<rect x="305" y="323" width="152" height="125" rx="24" fill="url(#aqua)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<ellipse cx="381" cy="331" rx="76" ry="21" fill="url(#teal)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<ellipse cx="381" cy="330" rx="61" ry="11" fill="url(#night)" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M323 356V416Q324 432 344 434" fill="none" stroke="#fffafb" stroke-width="7" opacity="1"/>
+</g>
+<path transform="translate(275 87) rotate(11) scale(0.4)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(170 308) rotate(11) scale(0.54)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(393 351) rotate(11) scale(0.44)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</svg>

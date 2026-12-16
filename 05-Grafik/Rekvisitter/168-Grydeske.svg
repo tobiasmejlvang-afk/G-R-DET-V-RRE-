@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Grydeske</title>
+<desc id="d">Lakeret træske med udhulet hoved, årer og hul til ophæng.</desc>
+<defs>
+<linearGradient id="brass" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#a6432e"/><stop offset="20%" stop-color="#fff293"/><stop offset="40%" stop-color="#ffb01f"/><stop offset="60%" stop-color="#ad4a1b"/><stop offset="80%" stop-color="#ffe55a"/><stop offset="100%" stop-color="#ff9223"/></linearGradient>
+<linearGradient id="amber" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ffe380"/><stop offset="33%" stop-color="#ec944c"/><stop offset="67%" stop-color="#ae5028"/><stop offset="100%" stop-color="#69355c"/></linearGradient>
+</defs>
+<g id="grydeske" transform="rotate(42 256 256)" >
+<path d="M235 212C118 151 172 -11 256 -11C340 -11 394 151 277 212L290 475C291 527 223 527 222 475Z" fill="url(#brass)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<ellipse cx="256" cy="105" rx="66" ry="91" fill="url(#amber)" stroke="#943411" stroke-width="5" opacity="1"/>
+<path d="M194 110C191 29 269 -28 312 77C282 23 222 54 216 143Z" fill="#863c1f" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M204 111Q229 44 256 63T289 106T277 153Q242 187 232 130Q228 108 252 96M205 132Q239 198 278 167M243 221L236 449M250 269Q262 386 257 424" fill="none" stroke="#9b4119" stroke-width="3" opacity="0.7"/>
+<path d="M270 190Q312 175 320 117M194 46Q228 -6 261 0M243 232L239 320" fill="none" stroke="#fff5b4" stroke-width="6" opacity="1"/>
+<ellipse cx="256" cy="474" rx="13" ry="13" fill="#1b0928" stroke="#1b0928" stroke-width="4" opacity="1"/>
+</g>
+<path transform="translate(310 130) rotate(11) scale(0.42)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(150 353) rotate(11) scale(0.38)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</svg>

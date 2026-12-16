@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gør det værre! · Hør lydene</title>
+<style>
+@font-face{font-family:Barlow;src:url(../03-Skrifter/BarlowCondensed_700Bold_Italic.ttf);font-weight:700;font-style:italic;font-display:swap}
+@font-face{font-family:DM;src:url(../03-Skrifter/DMSans_400Regular.ttf);font-display:swap}
+:root{color-scheme:dark;--base:#11091c;--fg:#fff6e8;--gold:#ffdf57;--pink:#ff447d;--mid:#c9bdd4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--fg);font:17px/1.4 DM,system-ui,sans-serif}
+main{width:min(1120px,93%);margin:0 auto;padding:clamp(22px,6vh,60px) 0}
+header,footer,.left,.right,.head,.controls,.track,.rack,.gain{display:flex;align-items:center}
+header,footer,.head,.rack,.controls{justify-content:space-between}
+.small,footer,.head,.time,.meta{font:500 13px/1.45 'Consolas','Courier New',monospace;text-transform:uppercase;letter-spacing:1.55px}
+header{border-bottom:1px solid #523351;padding-bottom:15px;gap:12px;flex-wrap:wrap}
+.logo{font:italic 700 25px/1 Barlow,Impact,sans-serif;text-shadow:1px 2px 0 #b71a45}
+.meta{color:var(--mid)}
+h1,h2,h3,p{margin:0}
+h1{font:italic 700 clamp(46px,6.7vw,87px)/1.03 Barlow,Impact,sans-serif;letter-spacing:-.02em;text-transform:uppercase}
+h1 em{color:var(--gold)}
+h2{font-size:21px}
+.rack{flex-wrap:wrap;gap:22px;margin:34px 0 28px}
+.controls{gap:20px;flex-wrap:wrap}
+.gain{gap:11px;color:var(--mid)}
+input[type=range]{accent-color:var(--gold);width:116px;height:44px;cursor:pointer;margin:0}
+button,a{font:inherit;cursor:pointer;border:0;text-decoration:none;color:inherit}
+:focus-visible{outline:3px solid white;outline-offset:3px}
+#all{border-radius:8px;display:flex;align-items:center;gap:12px;padding:13px 22px;background:var(--gold);color:var(--base);font-weight:700;min-height:50px}
+.pict{width:0;height:0;display:block;border:7px solid transparent;border-left:11px solid currentColor;border-right-width:0;margin-left:2px}
+.playing .pict{width:11px;height:11px;border:0;background:currentColor;border-radius:1px;margin:0}
+.hosts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:32px}
+.host{border-radius:14px;overflow:hidden;padding:21px 22px 13px;border:1px solid color-mix(in srgb,var(--theme),transparent 58%);background:var(--panel)}
+.head{color:var(--theme);margin-bottom:14px;font-size:12px}
+h3{font-size:23px}
+.host .desc{font-size:16px;color:#dfd3e2;margin-top:3px}
+.host .track{margin:18px 0 0;padding-top:8px;border-top:1px solid #ffffff25}
+.track{gap:10px}
+.hit{display:flex;gap:16px;align-items:center;flex:1;background:none;text-align:left;padding:9px 0;min-width:0}
+.action{display:flex;align-items:center;justify-content:center;flex:0 0 42px;height:42px;width:42px;border-radius:50%;border:1.5px solid var(--theme);color:var(--theme)}
+.hit:hover .action,.playing .action{background:var(--theme);color:var(--base)}
+.copy{flex:1 0 270px;line-height:1.25}
+.copy strong{display:block;font-size:18px}
+.copy small{color:var(--mid);font-size:14px}
+.bars{height:36px;max-width:400px;display:flex;align-items:center;gap:2px;flex:1;min-width:10px;overflow:hidden}
+.bars i{display:block;min-width:0;flex:1;background:var(--theme);opacity:.64;border-radius:3px}
+.hit:hover .bars i{opacity:.9}
+.playing .bars i{opacity:.35}
+.playing .bars i.past{opacity:1}
+.time{color:var(--mid);text-transform:none;white-space:nowrap;letter-spacing:0;font-size:13px}
+.track a{width:43px;min-height:44px;text-align:center;padding:11px 0;color:var(--theme);font-size:13px;border-radius:8px}
+.track a:hover{background:#ffffff18;text-decoration:underline}
+.library{--theme:#ffdf57;border-top:1px solid #4f344c;margin-top:12px}
+.library .track{border-bottom:1px solid #392740;padding:4px 0}
+footer{padding-top:17px;color:var(--mid);gap:10px;font-size:12px;flex-wrap:wrap;text-transform:none;letter-spacing:0}
+#status{color:var(--gold)}
+@media(max-width:980px){.hosts{grid-template-columns:none;gap:12px}.host{padding:16px 19px 8px}.host .head{margin-bottom:5px}.host .track{margin-top:7px;padding-top:1px}.host .desc{font-size:15px}.host .bars{max-width:none}}
+@media(max-width:670px){.library .bars{display:none}.hit{gap:11px}.track{gap:4px}.copy{flex:1 1 170px}.copy small{font-size:13px}.copy strong{font-size:16px}.controls{gap:14px;width:100%}.gain{font-size:14px;gap:6px}.meta{font-size:11px}.rack{margin:22px 0 20px;gap:12px}.time{font-size:12px}#all{padding:13px 16px}.track a{font-size:12px}.host .bars{gap:1px}}
+@media(max-width:380px){input[type=range]{width:89px}.copy small{display:none}.rack h1{font-size:40px}}
+
+/* Betjening 1.1.0 */
+@media screen{a,button,select,input:not([type=checkbox]){min-width:48px;min-height:48px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ffe061;outline-offset:3px}
+.action,.track a{flex-basis:48px;width:48px;height:48px;min-width:48px}
+.track a,header a,footer a{display:inline-flex;align-items:center;justify-content:center}
+input[type=range]{height:48px}
+}
+</style>
+</head>
+<body><a href="../Start.html" style="color:inherit;display:inline-block;padding:15px 4vw">← Til startsiden</a>
+<main>
+<header><div class="logo">GØR DET VÆRRE!</div><span class="meta">Lyd · 09 effekter</span></header>
+<div class="rack">
+<h1>Skru op for <em>balladen.</em></h1>
+<div class="controls">
+<label class="gain">Lydstyrke <input type="range" min="0" max="100" step="1" value="70" id="gain"></label>
+<button id="all" type="button"><i aria-hidden="true" class="pict"></i><span>Hør alle</span></button>
+</div>
+</div>
+<section class="hosts" aria-label="De tre værter">
+<article class="host" style="--theme:#ff719d;--panel:#2d0d24"><div class="head"><span>Gør det værre!</span><span>01</span></div>
+<h3>Bjarne Brandvarm</h3><p class="desc">En gnist tænder op i kortbunken.</p><div class="track">
+<button class="hit" type="button" aria-label="Afspil eller stop Bjarne Brandvarm" aria-pressed="false" data-name="Bjarne Brandvarm" data-path="bjarne.wav"><span class="action"><i aria-hidden="true" class="pict"></i></span>
+<span class="bars" aria-hidden="true"><i style="height:92%"></i><i style="height:80%"></i><i style="height:63%"></i><i style="height:56%"></i><i style="height:72%"></i><i style="height:84%"></i><i style="height:91%"></i><i style="height:99%"></i><i style="height:93%"></i><i style="height:82%"></i><i style="height:85%"></i><i style="height:77%"></i><i style="height:76%"></i><i style="height:73%"></i><i style="height:74%"></i><i style="height:65%"></i><i style="height:59%"></i><i style="height:54%"></i><i style="height:49%"></i><i style="height:56%"></i><i style="height:55%"></i><i style="height:48%"></i><i style="height:42%"></i><i style="height:39%"></i><i style="height:46%"></i><i style="height:31%"></i><i style="height:29%"></i><i style="height:38%"></i><i style="height:35%"></i><i style="height:31%"></i><i style="height:26%"></i><i style="height:23%"></i><i style="height:32%"></i><i style="height:20%"></i><i style="height:24%"></i><i style="height:21%"></i><i style="height:16%"></i><i style="height:23%"></i><i style="height:20%"></i><i style="height:21%"></i><i style="height:14%"></i><i style="height:11%"></i><i style="height:9%"></i><i style="height:8%"></i><i style="height:7%"></i><i style="height:6%"></i><i style="height:4%"></i><i style="height:4%"></i><i style="height:3%"></i><i style="height:3%"></i><i style="height:2%"></i><i style="height:1%"></i></span><span class="time">0,96 s</span></button>
+<a href="bjarne.wav" download aria-label="Hent Bjarne Brandvarm som WAV" title="Hent bjarne.wav">WAV</a></div></article><article class="host" style="--theme:#fac778;--panel:#072421"><div class="head"><span>Fuld forklaring</span><span>02</span></div>
+<h3>Finn på Is</h3><p class="desc">En jeton hopper. To glas klirrer.</p><div class="track">
+<button class="hit" type="button" aria-label="Afspil eller stop Finn på Is" aria-pressed="false" data-name="Finn på Is" data-path="finn.wav"><span class="action"><i aria-hidden="true" class="pict"></i></span>
+<span class="bars" aria-hidden="true"><i style="height:89%"></i><i style="height:63%"></i><i style="height:49%"></i><i style="height:67%"></i><i style="height:49%"></i><i style="height:52%"></i><i style="height:41%"></i><i style="height:34%"></i><i style="height:58%"></i><i style="height:85%"></i><i style="height:83%"></i><i style="height:79%"></i><i style="height:87%"></i><i style="height:99%"></i><i style="height:92%"></i><i style="height:89%"></i><i style="height:83%"></i><i style="height:83%"></i><i style="height:78%"></i><i style="height:65%"></i><i style="height:63%"></i><i style="height:63%"></i><i style="height:60%"></i><i style="height:51%"></i><i style="height:40%"></i><i style="height:31%"></i><i style="height:32%"></i><i style="height:33%"></i><i style="height:32%"></i><i style="height:30%"></i><i style="height:26%"></i><i style="height:21%"></i><i style="height:18%"></i><i style="height:17%"></i><i style="height:15%"></i><i style="height:14%"></i><i style="height:15%"></i><i style="height:13%"></i><i style="height:12%"></i><i style="height:11%"></i><i style="height:9%"></i><i style="height:6%"></i><i style="height:5%"></i><i style="height:5%"></i><i style="height:6%"></i><i style="height:5%"></i><i style="height:4%"></i><i style="height:4%"></i><i style="height:4%"></i><i style="height:4%"></i><i style="height:3%"></i><i style="height:2%"></i></span><span class="time">1,09 s</span></button>
+<a href="finn.wav" download aria-label="Hent Finn på Is som WAV" title="Hent finn.wav">WAV</a></div></article><article class="host" style="--theme:#64f3ff;--panel:#1a1140"><div class="head"><span>På medhør!</span><span>03</span></div>
+<h3>Connie Cocktail</h3><p class="desc">To ring. Et klik. Hvem lytter med?</p><div class="track">
+<button class="hit" type="button" aria-label="Afspil eller stop Connie Cocktail" aria-pressed="false" data-name="Connie Cocktail" data-path="connie.wav"><span class="action"><i aria-hidden="true" class="pict"></i></span>
+<span class="bars" aria-hidden="true"><i style="height:86%"></i><i style="height:92%"></i><i style="height:81%"></i><i style="height:82%"></i><i style="height:87%"></i><i style="height:82%"></i><i style="height:89%"></i><i style="height:91%"></i><i style="height:83%"></i><i style="height:74%"></i><i style="height:99%"></i><i style="height:89%"></i><i style="height:95%"></i><i style="height:83%"></i><i style="height:72%"></i><i style="height:51%"></i><i style="height:39%"></i><i style="height:32%"></i><i style="height:29%"></i><i style="height:24%"></i><i style="height:70%"></i><i style="height:87%"></i><i style="height:93%"></i><i style="height:90%"></i><i style="height:82%"></i><i style="height:99%"></i><i style="height:96%"></i><i style="height:93%"></i><i style="height:80%"></i><i style="height:88%"></i><i style="height:78%"></i><i style="height:87%"></i><i style="height:90%"></i><i style="height:87%"></i><i style="height:77%"></i><i style="height:68%"></i><i style="height:46%"></i><i style="height:33%"></i><i style="height:32%"></i><i style="height:98%"></i><i style="height:96%"></i><i style="height:84%"></i><i style="height:59%"></i><i style="height:39%"></i><i style="height:36%"></i><i style="height:23%"></i><i style="height:18%"></i><i style="height:17%"></i><i style="height:12%"></i><i style="height:9%"></i><i style="height:7%"></i><i style="height:4%"></i></span><span class="time">1,29 s</span></button>
+<a href="connie.wav" download aria-label="Hent Connie Cocktail som WAV" title="Hent connie.wav">WAV</a></div></article>
+</section>
+<section>
+<h2>Fra første kort til sidste point</h2>
+<div class="library">
+<div class="track">
+<button class="hit" type="button" aria-label="Afspil eller stop Træk et kort" aria-pressed="false" data-name="Træk et kort" data-path="kort.wav"><span class="action"><i aria-hidden="true" class="pict"></i></span><span class="copy"><strong>Træk et kort</strong><small>Kortet smutter fri af bunken.</small></span>
+<span class="bars" aria-hidden="true"><i style="height:1%"></i><i style="height:7%"></i><i style="height:15%"></i><i style="height:50%"></i><i style="height:51%"></i><i style="height:52%"></i><i style="height:48%"></i><i style="height:66%"></i><i style="height:75%"></i><i style="height:67%"></i><i style="height:75%"></i><i style="height:89%"></i><i style="height:94%"></i><i style="height:89%"></i><i style="height:84%"></i><i style="height:83%"></i><i style="height:81%"></i><i style="height:90%"></i><i style="height:89%"></i><i style="height:81%"></i><i style="height:80%"></i><i style="height:85%"></i><i style="height:76%"></i><i style="height:70%"></i><i style="height:87%"></i><i style="height:97%"></i><i style="height:99%"></i><i style="height:79%"></i><i style="height:65%"></i><i style="height:49%"></i><i style="height:45%"></i><i style="height:56%"></i><i style="height:42%"></i><i style="height:41%"></i><i style="height:37%"></i><i style="height:26%"></i><i style="height:23%"></i><i style="height:24%"></i><i style="height:21%"></i><i style="height:20%"></i><i style="height:16%"></i><i style="height:13%"></i><i style="height:12%"></i><i style="height:9%"></i><i style="height:9%"></i><i style="height:10%"></i><i style="height:6%"></i><i style="height:7%"></i><i style="height:5%"></i><i style="height:5%"></i><i style="height:2%"></i><i style="height:1%"></i></span><span class="time">0,35 s</span></button>
+<a href="kort.wav" download aria-label="Hent Træk et kort som WAV" title="Hent kort.wav">WAV</a></div><div class="track">
+<button class="hit" type="button" aria-label="Afspil eller stop Vælg en ting" aria-pressed="false" data-name="Vælg en ting" data-path="valg.wav"><span class="action"><i aria-hidden="true" class="pict"></i></span><span class="copy"><strong>Vælg en ting</strong><small>Et lille plop for hvert valg.</small></span>
+<span class="bars" aria-hidden="true"><i style="height:79%"></i><i style="height:99%"></i><i style="height:91%"></i><i style="height:93%"></i><i style="height:85%"></i><i style="height:80%"></i><i style="height:74%"></i><i style="height:70%"></i><i style="height:65%"></i><i style="height:61%"></i><i style="height:56%"></i><i style="height:53%"></i><i style="height:48%"></i><i style="height:46%"></i><i style="height:42%"></i><i style="height:39%"></i><i style="height:36%"></i><i style="height:34%"></i><i style="height:31%"></i><i style="height:29%"></i><i style="height:27%"></i><i style="height:25%"></i><i style="height:23%"></i><i style="height:21%"></i><i style="height:20%"></i><i style="height:18%"></i><i style="height:17%"></i><i style="height:15%"></i><i style="height:15%"></i><i style="height:13%"></i><i style="height:13%"></i><i style="height:10%"></i><i style="height:7%"></i><i style="height:4%"></i><i style="height:1%"></i><i style="height:1%"></i><i style="height:1%"></i><i style="height:1%"></i><i style="height:1%"></i><i style="height:1%"></i><i style="height:1%"></i><i style="height:1%"></i><i style="height:1%"></i><i style="height:1%"></i><i style="height:1%"></i><i style="height:1%"></i><i style="height:1%"></i><i style="height:1%"></i><i style="height:1%"></i><i style="height:1%"></i><i style="height:1%"></i><i style="height:1%"></i></span><span class="time">0,17 s</span></button>
+<a href="valg.wav" download aria-label="Hent Vælg en ting som WAV" title="Hent valg.wav">WAV</a></div><div class="track">
+<button class="hit" type="button" aria-label="Afspil eller stop Lås valget" aria-pressed="false" data-name="Lås valget" data-path="laas.wav"><span class="action"><i aria-hidden="true" class="pict"></i></span><span class="copy"><strong>Lås valget</strong><small>Et dobbeltklik låser de to ting.</small></span>
+<span class="bars" aria-hidden="true"><i style="height:81%"></i><i style="height:96%"></i><i style="height:84%"></i><i style="height:70%"></i><i style="height:71%"></i><i style="height:71%"></i><i style="height:70%"></i><i style="height:65%"></i><i style="height:55%"></i><i style="height:54%"></i><i style="height:46%"></i><i style="height:41%"></i><i style="height:60%"></i><i style="height:99%"></i><i style="height:85%"></i><i style="height:93%"></i><i style="height:79%"></i><i style="height:80%"></i><i style="height:70%"></i><i style="height:75%"></i><i style="height:68%"></i><i style="height:61%"></i><i style="height:49%"></i><i style="height:44%"></i><i style="height:49%"></i><i style="height:44%"></i><i style="height:41%"></i><i style="height:39%"></i><i style="height:37%"></i><i style="height:31%"></i><i style="height:28%"></i><i style="height:26%"></i><i style="height:23%"></i><i style="height:21%"></i><i style="height:20%"></i><i style="height:17%"></i><i style="height:17%"></i><i style="height:15%"></i><i style="height:13%"></i><i style="height:11%"></i><i style="height:9%"></i><i style="height:9%"></i><i style="height:7%"></i><i style="height:4%"></i><i style="height:4%"></i><i style="height:4%"></i><i style="height:3%"></i><i style="height:3%"></i><i style="height:2%"></i><i style="height:2%"></i><i style="height:1%"></i><i style="height:1%"></i></span><span class="time">0,36 s</span></button>
+<a href="laas.wav" download aria-label="Hent Lås valget som WAV" title="Hent laas.wav">WAV</a></div><div class="track">
+<button class="hit" type="button" aria-label="Afspil eller stop Afslør svaret" aria-pressed="false" data-name="Afslør svaret" data-path="afsloer.wav"><span class="action"><i aria-hidden="true" class="pict"></i></span><span class="copy"><strong>Afslør svaret</strong><small>En kort akkord røber facit.</small></span>
+<span class="bars" aria-hidden="true"><i style="height:6%"></i><i style="height:19%"></i><i style="height:34%"></i><i style="height:86%"></i><i style="height:81%"></i><i style="height:77%"></i><i style="height:80%"></i><i style="height:90%"></i><i style="height:76%"></i><i style="height:62%"></i><i style="height:82%"></i><i style="height:83%"></i><i style="height:73%"></i><i style="height:64%"></i><i style="height:99%"></i><i style="height:94%"></i><i style="height:87%"></i><i style="height:88%"></i><i style="height:79%"></i><i style="height:84%"></i><i style="height:76%"></i><i style="height:71%"></i><i style="height:69%"></i><i style="height:60%"></i><i style="height:59%"></i><i style="height:53%"></i><i style="height:49%"></i><i style="height:46%"></i><i style="height:41%"></i><i style="height:40%"></i><i style="height:37%"></i><i style="height:35%"></i><i style="height:33%"></i><i style="height:31%"></i><i style="height:29%"></i><i style="height:28%"></i><i style="height:25%"></i><i style="height:24%"></i><i style="height:22%"></i><i style="height:21%"></i><i style="height:21%"></i><i style="height:18%"></i><i style="height:18%"></i><i style="height:16%"></i><i style="height:15%"></i><i style="height:14%"></i><i style="height:12%"></i><i style="height:11%"></i><i style="height:8%"></i><i style="height:7%"></i><i style="height:7%"></i><i style="height:4%"></i></span><span class="time">0,92 s</span></button>
+<a href="afsloer.wav" download aria-label="Hent Afslør svaret som WAV" title="Hent afsloer.wav">WAV</a></div><div class="track">
+<button class="hit" type="button" aria-label="Afspil eller stop Giv point" aria-pressed="false" data-name="Giv point" data-path="point.wav"><span class="action"><i aria-hidden="true" class="pict"></i></span><span class="copy"><strong>Giv point</strong><small>To toner belønner et godt gæt.</small></span>
+<span class="bars" aria-hidden="true"><i style="height:96%"></i><i style="height:92%"></i><i style="height:86%"></i><i style="height:79%"></i><i style="height:61%"></i><i style="height:48%"></i><i style="height:43%"></i><i style="height:40%"></i><i style="height:55%"></i><i style="height:99%"></i><i style="height:94%"></i><i style="height:90%"></i><i style="height:85%"></i><i style="height:81%"></i><i style="height:81%"></i><i style="height:74%"></i><i style="height:73%"></i><i style="height:68%"></i><i style="height:64%"></i><i style="height:61%"></i><i style="height:59%"></i><i style="height:54%"></i><i style="height:50%"></i><i style="height:46%"></i><i style="height:41%"></i><i style="height:38%"></i><i style="height:35%"></i><i style="height:32%"></i><i style="height:30%"></i><i style="height:29%"></i><i style="height:26%"></i><i style="height:25%"></i><i style="height:23%"></i><i style="height:21%"></i><i style="height:20%"></i><i style="height:18%"></i><i style="height:17%"></i><i style="height:16%"></i><i style="height:15%"></i><i style="height:14%"></i><i style="height:13%"></i><i style="height:11%"></i><i style="height:7%"></i><i style="height:5%"></i><i style="height:5%"></i><i style="height:4%"></i><i style="height:3%"></i><i style="height:3%"></i><i style="height:3%"></i><i style="height:2%"></i><i style="height:1%"></i><i style="height:1%"></i></span><span class="time">0,44 s</span></button>
+<a href="point.wav" download aria-label="Hent Giv point som WAV" title="Hent point.wav">WAV</a></div><div class="track">
+<button class="hit" type="button" aria-label="Afspil eller stop Kår vinderen" aria-pressed="false" data-name="Kår vinderen" data-path="vinder.wav"><span class="action"><i aria-hidden="true" class="pict"></i></span><span class="copy"><strong>Kår vinderen</strong><small>Et par takter fra dansegulvet.</small></span>
+<span class="bars" aria-hidden="true"><i style="height:93%"></i><i style="height:87%"></i><i style="height:77%"></i><i style="height:66%"></i><i style="height:55%"></i><i style="height:59%"></i><i style="height:70%"></i><i style="height:56%"></i><i style="height:57%"></i><i style="height:43%"></i><i style="height:33%"></i><i style="height:88%"></i><i style="height:85%"></i><i style="height:77%"></i><i style="height:57%"></i><i style="height:85%"></i><i style="height:61%"></i><i style="height:50%"></i><i style="height:43%"></i><i style="height:82%"></i><i style="height:75%"></i><i style="height:54%"></i><i style="height:80%"></i><i style="height:87%"></i><i style="height:76%"></i><i style="height:62%"></i><i style="height:54%"></i><i style="height:46%"></i><i style="height:79%"></i><i style="height:69%"></i><i style="height:59%"></i><i style="height:59%"></i><i style="height:36%"></i><i style="height:72%"></i><i style="height:99%"></i><i style="height:90%"></i><i style="height:81%"></i><i style="height:72%"></i><i style="height:62%"></i><i style="height:53%"></i><i style="height:43%"></i><i style="height:37%"></i><i style="height:32%"></i><i style="height:27%"></i><i style="height:24%"></i><i style="height:22%"></i><i style="height:20%"></i><i style="height:18%"></i><i style="height:16%"></i><i style="height:14%"></i><i style="height:13%"></i><i style="height:10%"></i></span><span class="time">2,11 s</span></button>
+<a href="vinder.wav" download aria-label="Hent Kår vinderen som WAV" title="Hent vinder.wav">WAV</a></div>
+</div>
+</section>
+<footer><span id="status" role="status">Vælg en lyd, eller hent filen med WAV.</span><span>WAV · 44,1 kHz · 16 bit · Mono</span></footer>
+</main>
+<script>
+'use strict';
+const list=Array.from(document.querySelectorAll('.hit'));
+const group=document.querySelector('#all');
+const message=document.querySelector('#status');
+const gain=document.querySelector('#gain');
+let index=-1,allMode=false,next,epoch=0,frame,player;
+const tracks=list.map((btn,i)=>{
+ const el=new Audio(btn.dataset.path);
+ el.preload='auto';
+ btn.addEventListener('click',()=>index===i?stop():play(i));
+ return el;
+});
+function reset(){
+ ++epoch;
+ clearTimeout(next);
+ cancelAnimationFrame(frame);
+ if(player){player.pause();player.onended=null;player=null}
+ if(index!==-1){
+  list[index].classList.remove('playing');
+  list[index].setAttribute('aria-pressed','false');
+ }
+ index=-1;allMode=false;
+ group.classList.remove('playing');
+ group.querySelector('span').textContent='Hør alle';
+}
+function stop(text='Afspilning stoppet.'){
+ reset();message.textContent=text;
+}
+function play(i,sequence=false){
+ reset();
+ const e=epoch;
+ index=i;allMode=sequence;
+ const btn=list[i],bars=[...btn.querySelectorAll('.bars i')];
+ player=tracks[i];player.currentTime=0;
+ player.volume=Number(gain.value)/100;
+ btn.classList.add('playing');
+ btn.setAttribute('aria-pressed','true');
+ group.classList.toggle('playing',sequence);
+ group.querySelector('span').textContent=sequence?'Stop alle':'Hør alle';
+ message.textContent='Nu spiller '+btn.dataset.name+'.';
+ function move(){
+  if(e!==epoch)return;
+  const ratio=player.currentTime/(player.duration||1);
+  bars.forEach((v,j)=>v.classList.toggle('past',j/bars.length<=ratio));
+  frame=requestAnimationFrame(move);
+ }
+ move();
+ player.onended=()=>{
+  if(e!==epoch)return;
+  if(sequence && i+1<list.length){
+   next=setTimeout(()=>play(i+1,true),330)
+  }else stop(sequence?'Alle ni lyde er afspillet.':'Vælg den næste lyd.');
+ };
+ player.play().catch(()=>{if(e===epoch)stop('Åbn den udpakkede mappe i en browser med WAV-understøttelse.')});
+}
+group.addEventListener('click',()=>allMode?stop():play(0,true));
+gain.addEventListener('input',()=>{if(player)player.volume=Number(gain.value)/100});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')stop()});
+window.addEventListener('pagehide',reset);
+</script>
+</body>
+</html>

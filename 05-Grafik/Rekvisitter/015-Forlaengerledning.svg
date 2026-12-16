@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Forlængerledning</title>
+<desc id="d">Rød ledning i løkker med stikprop og rundt udtag.</desc>
+<defs>
+<linearGradient id="steelY" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#362940"/><stop offset="14%" stop-color="#c190bc"/><stop offset="29%" stop-color="#ffffff"/><stop offset="43%" stop-color="#9982a2"/><stop offset="57%" stop-color="#44335a"/><stop offset="71%" stop-color="#c2effc"/><stop offset="86%" stop-color="#49d9ff"/><stop offset="100%" stop-color="#483671"/></linearGradient>
+<linearGradient id="dark" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#6e5380"/><stop offset="20%" stop-color="#271737"/><stop offset="40%" stop-color="#130e28"/><stop offset="60%" stop-color="#4b3b64"/><stop offset="80%" stop-color="#201930"/><stop offset="100%" stop-color="#0f0925"/></linearGradient>
+<linearGradient id="coal" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#241837"/><stop offset="17%" stop-color="#70567e"/><stop offset="33%" stop-color="#3d3252"/><stop offset="50%" stop-color="#170e2f"/><stop offset="67%" stop-color="#352a46"/><stop offset="83%" stop-color="#10051c"/><stop offset="100%" stop-color="#523650"/></linearGradient>
+<linearGradient id="hot" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ff829d"/><stop offset="17%" stop-color="#ff3650"/><stop offset="33%" stop-color="#ff184a"/><stop offset="50%" stop-color="#a40632"/><stop offset="67%" stop-color="#640530"/><stop offset="83%" stop-color="#e20861"/><stop offset="100%" stop-color="#ff7dd6"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(4.56 -15.90) scale(0.99779)">
+<g id="kabel" transform="" >
+<path d="M85 324C38 260 48 164 113 115C221 25 395 73 440 184C499 287 381 437 255 406C95 371 60 167 215 123C356 84 445 240 353 328Q296 387 201 334" fill="none" stroke="#1b0928" stroke-width="42" opacity="1"/>
+<path d="M85 324C38 260 48 164 113 115C221 25 395 73 440 184C499 287 381 437 255 406C95 371 60 167 215 123C356 84 445 240 353 328Q296 387 201 334" fill="none" stroke="url(#hot)" stroke-width="29" opacity="1"/>
+<path d="M85 324C38 260 48 164 113 115C221 25 395 73 440 184C499 287 381 437 255 406C95 371 60 167 215 123C356 84 445 240 353 328Q296 387 201 334" fill="none" stroke="#ffac80" stroke-width="5" opacity="0.86"/>
+<path d="M201 334C124 271 150 178 249 172Q338 168 324 247C304 329 156 314 121 379Q96 436 190 443L340 442" fill="none" stroke="#1b0928" stroke-width="42" opacity="1"/>
+<path d="M201 334C124 271 150 178 249 172Q338 168 324 247C304 329 156 314 121 379Q96 436 190 443L340 442" fill="none" stroke="url(#hot)" stroke-width="29" opacity="1"/>
+<path d="M201 334C124 271 150 178 249 172Q338 168 324 247C304 329 156 314 121 379Q96 436 190 443L340 442" fill="none" stroke="#ffac80" stroke-width="5" opacity="0.86"/>
+</g>
+<g id="stik" transform="rotate(-34 137 311)" >
+<rect x="34" y="265" width="94" height="23" rx="10" fill="url(#steelY)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<rect x="34" y="323" width="94" height="23" rx="10" fill="url(#steelY)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<rect x="170" y="268" width="67" height="78" rx="13" fill="url(#coal)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<rect x="104" y="233" width="97" height="145" rx="22" fill="url(#dark)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M115 329V254H184" fill="none" stroke="#ff57d7" stroke-width="4" opacity="1"/>
+<path d="M129 292v35" fill="none" stroke="#2d2450" stroke-width="5" opacity="1"/>
+<path d="M144 292v35" fill="none" stroke="#2d2450" stroke-width="5" opacity="1"/>
+<path d="M159 292v35" fill="none" stroke="#2d2450" stroke-width="5" opacity="1"/>
+<path d="M174 292v35" fill="none" stroke="#2d2450" stroke-width="5" opacity="1"/>
+</g>
+<g id="udtag" transform="rotate(-11 362 406)" >
+<rect x="219" y="390" width="98" height="57" rx="14" fill="url(#coal)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<rect x="272" y="351" width="150" height="132" rx="22" fill="url(#dark)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<ellipse cx="407" cy="416" rx="66" ry="74" fill="url(#hot)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<ellipse cx="408" cy="416" rx="48" ry="55" fill="url(#coal)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="407" cy="395" rx="12" ry="12" fill="#1b0928" stroke="#42f7ff" stroke-width="3" opacity="1"/>
+<ellipse cx="407" cy="434" rx="12" ry="12" fill="#1b0928" stroke="#42f7ff" stroke-width="3" opacity="1"/>
+<path d="M283 373H349L365 358" fill="none" stroke="#42f7ff" stroke-width="5" opacity="1"/>
+<path transform="translate(421 354) rotate(11) scale(0.38)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+<path transform="translate(156 91) rotate(11) scale(0.42)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

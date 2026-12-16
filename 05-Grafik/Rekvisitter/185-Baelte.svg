@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Bælte</title>
+<desc id="d">Brunt læderbælte med guldfarvet spænde og huller.</desc>
+<defs>
+<linearGradient id="night" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#676098"/><stop offset="25%" stop-color="#2b224f"/><stop offset="50%" stop-color="#18132f"/><stop offset="75%" stop-color="#080924"/><stop offset="100%" stop-color="#292050"/></linearGradient>
+<linearGradient id="brass" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#a6432e"/><stop offset="20%" stop-color="#fff293"/><stop offset="40%" stop-color="#ffb01f"/><stop offset="60%" stop-color="#ad4a1b"/><stop offset="80%" stop-color="#ffe55a"/><stop offset="100%" stop-color="#ff9223"/></linearGradient>
+<linearGradient id="amber" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ffe380"/><stop offset="33%" stop-color="#ec944c"/><stop offset="67%" stop-color="#ae5028"/><stop offset="100%" stop-color="#69355c"/></linearGradient>
+<linearGradient id="leather" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#bf5b32"/><stop offset="33%" stop-color="#7f2e21"/><stop offset="67%" stop-color="#4f1021"/><stop offset="100%" stop-color="#421334"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(2 11) scale(0.96)">
+<g id="baelte" transform="rotate(-12 256 256)" >
+<path d="M41 233C41 41 456 41 456 233V334C456 155 41 155 41 334Z" fill="url(#leather)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M65 193C143 84 342 78 427 181M83 253C138 180 345 171 415 245" fill="none" stroke="#d4581c" stroke-width="5" opacity="1"/>
+<path d="M41 214Q35 305 221 289L242 417Q40 393 41 315Z" fill="url(#amber)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M456 216Q446 275 348 291L352 410Q449 394 456 328Z" fill="url(#amber)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M198 279L414 297L481 365L412 414L198 406Z" fill="url(#leather)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<g id="stikninger" transform="" stroke-dasharray="9 8">
+<path d="M313 302L403 310L450 358L411 399H324" fill="none" stroke="#ffdc60" stroke-width="4" opacity="1"/>
+</g>
+<ellipse cx="348" cy="353" rx="10" ry="10" fill="url(#night)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<ellipse cx="391" cy="353" rx="10" ry="10" fill="url(#night)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<rect x="131" y="263" width="178" height="151" rx="27" fill="none" stroke="#1b0928" stroke-width="43" opacity="1"/>
+<rect x="131" y="263" width="178" height="151" rx="27" fill="none" stroke="url(#brass)" stroke-width="26" opacity="1"/>
+<path d="M136 342H319" fill="none" stroke="#1b0928" stroke-width="32" opacity="1"/>
+<path d="M136 342H319" fill="none" stroke="#d4581c" stroke-width="17" opacity="1"/>
+<path d="M136 342H319" fill="none" stroke="#ffdc60" stroke-width="12.48" opacity="1"/>
+<path d="M136 342H319" fill="none" stroke="#fffafb" stroke-width="2.72" opacity="0.78"/>
+<rect x="67" y="241" width="40" height="130" rx="10" fill="url(#leather)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M133 290Q133 255 162 256H261M151 405H229" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M64 317V273M366 302H409" fill="none" stroke="#ff57d7" stroke-width="5" opacity="1"/>
+</g>
+<path transform="translate(167 254) rotate(11) scale(0.52)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(313 344) rotate(11) scale(0.34)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

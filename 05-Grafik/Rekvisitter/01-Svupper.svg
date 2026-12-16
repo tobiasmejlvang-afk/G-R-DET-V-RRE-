@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Svupper</title>
+<desc id="d">Blank rød gummisvupper med lakeret træskaft.</desc>
+<defs>
+<linearGradient id="wood" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ff8172"/><stop offset="11%" stop-color="#ffa24b"/><stop offset="22%" stop-color="#ffd680"/><stop offset="33%" stop-color="#fffee0"/><stop offset="44%" stop-color="#ffb44c"/><stop offset="56%" stop-color="#e78029"/><stop offset="67%" stop-color="#b24516"/><stop offset="78%" stop-color="#8c2513"/><stop offset="89%" stop-color="#b13c19"/><stop offset="100%" stop-color="#ff6783"/></linearGradient>
+<linearGradient id="dome" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ff3498"/><stop offset="8%" stop-color="#ff223b"/><stop offset="20%" stop-color="#ff494c"/><stop offset="33%" stop-color="#ff141b"/><stop offset="52%" stop-color="#c6082b"/><stop offset="74%" stop-color="#7e0027"/><stop offset="87%" stop-color="#b40037"/><stop offset="97%" stop-color="#ff226e"/><stop offset="100%" stop-color="#ff93ef"/></linearGradient>
+<linearGradient id="ring" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#fb2386"/><stop offset="17%" stop-color="#ff383b"/><stop offset="33%" stop-color="#ff171d"/><stop offset="50%" stop-color="#aa0627"/><stop offset="67%" stop-color="#690022"/><stop offset="83%" stop-color="#ad002d"/><stop offset="100%" stop-color="#ff3ba6"/></linearGradient>
+<linearGradient id="inside" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#320921"/><stop offset="20%" stop-color="#640016"/><stop offset="40%" stop-color="#a50015"/><stop offset="60%" stop-color="#d00817"/><stop offset="80%" stop-color="#ff291e"/><stop offset="100%" stop-color="#ff6865"/></linearGradient>
+<linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ff54be"/><stop offset="16%" stop-color="#fffff9"/><stop offset="29%" stop-color="#ff544a"/><stop offset="44%" stop-color="#e00c22"/><stop offset="62%" stop-color="#a80525"/><stop offset="89%" stop-color="#ff493d"/><stop offset="100%" stop-color="#ff7eca"/></linearGradient>
+</defs>
+<g id="svupper" transform="translate(28 -20) scale(.95) rotate(-37 256 256)" >
+<g id="traeskaft" transform="" >
+<rect x="201" y="227" width="326" height="58" rx="26" fill="url(#wood)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M250 237H493 Q510 237 515 248" fill="none" stroke="#ffedac" stroke-width="4" opacity="1"/>
+<path d="M299 243Q352 242 379 245T451 244 M392 249Q460 252 489 246 M436 264Q480 255 512 259 M266 261Q290 264 335 259T430 258 M357 266Q382 262 407 264 M269 271H378 M408 271Q485 265 504 271" fill="none" stroke="#9e361c" stroke-width="2.4" opacity="0.53"/>
+<path d="M279 245H357 M409 241H488" fill="none" stroke="#fffafb" stroke-width="2.4" opacity="0.8"/>
+</g>
+<g id="gummifatning" transform="" >
+<rect x="178" y="208" width="96" height="96" rx="16" fill="url(#ring)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M245 214Q258 249 245 297" fill="none" stroke="#8b0316" stroke-width="4" opacity="1"/>
+<path d="M252 214Q264 255 252 295" fill="none" stroke="#ff354b" stroke-width="3" opacity="1"/>
+<path d="M213 216H259Q269 218 268 231L231 227Z" fill="#ff9b94" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M230 219H259" fill="none" stroke="#fffafb" stroke-width="4" opacity="1"/>
+</g>
+<g id="gummihoved" transform="" >
+<path d="M62 112 C156 112 240 165 240 256 C240 347 156 400 62 400Z" fill="url(#dome)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M100 121C153 128 210 157 226 210" fill="none" stroke="#ff80ba" stroke-width="5" opacity="1"/>
+<path d="M100 137 Q171 143 205 194 Q147 164 106 174Z" fill="#ff877b" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M121 143Q158 151 177 169Q144 157 124 162Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M213 278Q213 330 155 359Q198 324 213 278Z" fill="#ff4492" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M68 103H86C170 103 170 409 86 409H68Z" fill="url(#ring)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<ellipse cx="66" cy="256" rx="61" ry="153" fill="url(#rim)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<ellipse cx="65" cy="256" rx="47" ry="135" fill="url(#inside)" stroke="#83001c" stroke-width="5" opacity="1"/>
+<path d="M65 122 C32 124 18 204 18 248C40 259 80 255 109 291C117 206 91 120 65 122 Z" fill="#410014" stroke="none" stroke-width="0" opacity="0.7"/>
+<path d="M81 134C41 148 31 329 86 371" fill="none" stroke="#720011" stroke-width="4" opacity="1"/>
+<path d="M22 310Q39 405 78 383" fill="none" stroke="#ffaaa1" stroke-width="4" opacity="1"/>
+<path d="M11 230Q16 125 59 108" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M116 241Q121 326 92 377" fill="none" stroke="#ff6761" stroke-width="3" opacity="1"/>
+</g>
+</g>
+<path transform="translate(116 211) rotate(11) scale(0.76)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(190 179) rotate(11) scale(0.26)" fill="#fff6bc" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(403 98) rotate(11) scale(0.4)" fill="#fff1c7" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</svg>

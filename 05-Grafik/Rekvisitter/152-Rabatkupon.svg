@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Rabatkupon</title>
+<desc id="d">Pink rabatkupon med guldfarvet procenttegn og stiplede kanter.</desc>
+<defs>
+<linearGradient id="hot" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ffaddb"/><stop offset="20%" stop-color="#ff417f"/><stop offset="40%" stop-color="#f3055e"/><stop offset="60%" stop-color="#ad0041"/><stop offset="80%" stop-color="#640c37"/><stop offset="100%" stop-color="#ff3c89"/></linearGradient>
+<linearGradient id="pink" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ff69ee"/><stop offset="25%" stop-color="#ff1bb5"/><stop offset="50%" stop-color="#a90c77"/><stop offset="75%" stop-color="#57085b"/><stop offset="100%" stop-color="#ff56d8"/></linearGradient>
+<linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#ff9231"/><stop offset="14%" stop-color="#ffee67"/><stop offset="29%" stop-color="#fffbcf"/><stop offset="43%" stop-color="#ffb422"/><stop offset="57%" stop-color="#d35a21"/><stop offset="71%" stop-color="#863627"/><stop offset="86%" stop-color="#ffba26"/><stop offset="100%" stop-color="#fff0a6"/></linearGradient>
+<linearGradient id="velvet" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#39297c"/><stop offset="33%" stop-color="#332055"/><stop offset="67%" stop-color="#1c0c3f"/><stop offset="100%" stop-color="#a53889"/></linearGradient>
+</defs>
+<g id="rabatkupon" transform="translate(14 14) scale(.945) rotate(17 256 256)" >
+<path d="M54 94H458V214C400 214 400 298 458 298V418H54V298C112 298 112 214 54 214Z" fill="url(#pink)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M79 119H433V193C365 220 365 292 433 319V393H79V319C147 292 147 220 79 193Z" fill="url(#hot)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M112 145h19" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M146 145h19" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M180 145h19" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M214 145h19" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M248 145h19" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M282 145h19" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M316 145h19" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M350 145h19" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M384 145h19" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M112 365h19" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M146 365h19" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M180 365h19" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M214 365h19" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M248 365h19" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M282 365h19" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M316 365h19" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M350 365h19" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M384 365h19" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<ellipse cx="198" cy="218" rx="43" ry="43" fill="url(#gold)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<ellipse cx="198" cy="218" rx="18" ry="18" fill="url(#velvet)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M168 218q0 -32 30 -32" fill="none" stroke="#fffafb" stroke-width="4" opacity="1"/>
+<ellipse cx="314" cy="294" rx="43" ry="43" fill="url(#gold)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<ellipse cx="314" cy="294" rx="18" ry="18" fill="url(#velvet)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M284 294q0 -32 30 -32" fill="none" stroke="#fffafb" stroke-width="4" opacity="1"/>
+<path d="M197 329L314 183" fill="none" stroke="#1b0928" stroke-width="39" opacity="1"/>
+<path d="M197 329L314 183" fill="none" stroke="url(#gold)" stroke-width="26" opacity="1"/>
+<path d="M200 319L309 182" fill="none" stroke="#fffafb" stroke-width="4" opacity="1"/>
+<path transform="translate(118 147) rotate(11) scale(0.64)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(138.16 125.24) rotate(11) scale(0.2112)" fill="#72ffff" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(381 368) rotate(11) scale(0.48)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Spejl</title>
+<desc id="d">Ovalt håndspejl med guldkant og et mørklilla skaft.</desc>
+<defs>
+<linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fd8c27"/><stop offset="14%" stop-color="#fff696"/><stop offset="29%" stop-color="#fffff4"/><stop offset="43%" stop-color="#ffd15a"/><stop offset="57%" stop-color="#c44412"/><stop offset="71%" stop-color="#7c271f"/><stop offset="86%" stop-color="#ffb42a"/><stop offset="100%" stop-color="#fff796"/></linearGradient>
+<linearGradient id="pink" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#febabf"/><stop offset="20%" stop-color="#ff49b9"/><stop offset="40%" stop-color="#ff1780"/><stop offset="60%" stop-color="#a60060"/><stop offset="80%" stop-color="#600850"/><stop offset="100%" stop-color="#fb40ad"/></linearGradient>
+<linearGradient id="plum" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#401242"/><stop offset="14%" stop-color="#9b386d"/><stop offset="29%" stop-color="#e650b7"/><stop offset="43%" stop-color="#812361"/><stop offset="57%" stop-color="#361941"/><stop offset="71%" stop-color="#54165e"/><stop offset="86%" stop-color="#290d3e"/><stop offset="100%" stop-color="#d73799"/></linearGradient>
+<linearGradient id="glass" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#82efff"/><stop offset="20%" stop-color="#caecff"/><stop offset="40%" stop-color="#9796e4"/><stop offset="60%" stop-color="#5c60b3"/><stop offset="80%" stop-color="#162557"/><stop offset="100%" stop-color="#14244f"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(-29.60 9.14) scale(0.99341)">
+<g id="haandspejl" transform="rotate(26 256 256)" >
+<rect x="228" y="306" width="56" height="186" rx="25" fill="url(#plum)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M238 354V455" fill="none" stroke="#ff57d7" stroke-width="4" opacity="1"/>
+<rect x="217" y="318" width="78" height="32" rx="12" fill="url(#gold)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="256" cy="185" rx="158" ry="168" fill="url(#plum)" stroke="#1b0928" stroke-width="10" opacity="1"/>
+<ellipse cx="256" cy="182" rx="144" ry="153" fill="url(#gold)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="256" cy="182" rx="132" ry="142" fill="url(#glass)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M131 183A125 134 0 0 1 270 49M381 190A125 131 0 0 1 239 314" fill="none" stroke="#42f7ff" stroke-width="5" opacity="1"/>
+<path d="M137 218L291 55Q319 60 337 82L166 269Q141 244 137 218ZM177 279L346 89L359 104L194 293Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="0.81"/>
+<path d="M247 312L370 174L368 196L265 312Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="0.4"/>
+<path transform="translate(171 93) rotate(11) scale(0.52)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(351 265) rotate(11) scale(0.48)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(145 102) rotate(11) scale(0.22)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<ellipse cx="256" cy="459" rx="15" ry="15" fill="url(#pink)" stroke="#ffe068" stroke-width="4" opacity="1"/>
+</g>
+</g>
+</svg>

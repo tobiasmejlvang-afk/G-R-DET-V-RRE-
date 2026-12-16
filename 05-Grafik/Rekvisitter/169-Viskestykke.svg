@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Viskestykke</title>
+<desc id="d">Foldet viskestykke i turkise tern og hindbærrøde striber.</desc>
+<defs>
+<linearGradient id="aqua" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#c5ffff"/><stop offset="25%" stop-color="#48edff"/><stop offset="50%" stop-color="#169fe0"/><stop offset="75%" stop-color="#1654a3"/><stop offset="100%" stop-color="#222059"/></linearGradient>
+<linearGradient id="paper" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="33%" stop-color="#fff1ef"/><stop offset="67%" stop-color="#eadcf3"/><stop offset="100%" stop-color="#b899cb"/></linearGradient>
+<clipPath id="stof"><path d="M100 117Q111 71 153 71H377Q336 72 332 115L360 439H83Z"/></clipPath>
+</defs>
+<g id="viskestykke" transform="rotate(13 256 256)" >
+<path d="M152 71H367Q408 72 404 107L418 401L167 440Z" fill="url(#aqua)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M100 117Q111 71 153 71H377Q336 72 332 115L360 439H83Z" fill="url(#paper)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<g id="gruppe-stof" transform="" clip-path="url(#stof)">
+<path d="M94 68l-3 383" fill="none" stroke="#0eadb3" stroke-width="12" opacity="0.54"/>
+<path d="M126 68l-3 383" fill="none" stroke="#ed2076" stroke-width="12" opacity="0.54"/>
+<path d="M158 68l-3 383" fill="none" stroke="#0eadb3" stroke-width="12" opacity="0.54"/>
+<path d="M190 68l-3 383" fill="none" stroke="#0eadb3" stroke-width="12" opacity="0.54"/>
+<path d="M222 68l-3 383" fill="none" stroke="#0eadb3" stroke-width="12" opacity="0.54"/>
+<path d="M254 68l-3 383" fill="none" stroke="#0eadb3" stroke-width="12" opacity="0.54"/>
+<path d="M286 68l-3 383" fill="none" stroke="#0eadb3" stroke-width="12" opacity="0.54"/>
+<path d="M318 68l-3 383" fill="none" stroke="#ed2076" stroke-width="12" opacity="0.54"/>
+<path d="M350 68l-3 383" fill="none" stroke="#0eadb3" stroke-width="12" opacity="0.54"/>
+<path d="M382 68l-3 383" fill="none" stroke="#0eadb3" stroke-width="12" opacity="0.54"/>
+<path d="M70 87h301" fill="none" stroke="#0eadb3" stroke-width="14" opacity="1"/>
+<path d="M70 116h301" fill="none" stroke="#0eadb3" stroke-width="14" opacity="1"/>
+<path d="M70 145h301" fill="none" stroke="#0eadb3" stroke-width="14" opacity="1"/>
+<path d="M70 174h301" fill="none" stroke="#0eadb3" stroke-width="14" opacity="1"/>
+<path d="M70 203h301" fill="none" stroke="#0eadb3" stroke-width="14" opacity="1"/>
+<path d="M70 232h301" fill="none" stroke="#0eadb3" stroke-width="14" opacity="1"/>
+<path d="M70 261h301" fill="none" stroke="#0eadb3" stroke-width="14" opacity="1"/>
+<path d="M70 290h301" fill="none" stroke="#0eadb3" stroke-width="14" opacity="1"/>
+<path d="M70 319h301" fill="none" stroke="#0eadb3" stroke-width="14" opacity="1"/>
+<path d="M70 348h301" fill="none" stroke="#0eadb3" stroke-width="14" opacity="1"/>
+<path d="M70 377h301" fill="none" stroke="#0eadb3" stroke-width="22" opacity="1"/>
+<path d="M70 406h301" fill="none" stroke="#ed2076" stroke-width="14" opacity="1"/>
+<path d="M70 435h301" fill="none" stroke="#0eadb3" stroke-width="14" opacity="1"/>
+<path d="M80 99Q144 260 111 446H81ZM312 90Q290 242 321 451H370L344 80Z" fill="#703d71" stroke="none" stroke-width="0" opacity="0.33"/>
+<path d="M165 114Q182 207 153 383M283 138Q274 264 298 385" fill="none" stroke="#fffafb" stroke-width="11" opacity="0.5"/>
+</g>
+<path d="M100 117Q111 71 153 71H377Q336 72 332 115L360 439H83Z" fill="none" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M125 128Q122 84 167 84H323M96 427H345" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M400 206L406 380" fill="none" stroke="#55f6ff" stroke-width="6" opacity="1"/>
+</g>
+<path transform="translate(132 137) rotate(11) scale(0.38)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(349 365) rotate(11) scale(0.36)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</svg>

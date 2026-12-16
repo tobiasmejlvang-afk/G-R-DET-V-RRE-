@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Dørstopper</title>
+<desc id="d">Skrå dørkile i gummi med riflet overside og et greb i bagenden.</desc>
+<defs>
+<linearGradient id="velvet" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffabcd"/><stop offset="33%" stop-color="#fe1d70"/><stop offset="67%" stop-color="#b1085f"/><stop offset="100%" stop-color="#680048"/></linearGradient>
+<linearGradient id="night" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#676098"/><stop offset="25%" stop-color="#2b224f"/><stop offset="50%" stop-color="#18132f"/><stop offset="75%" stop-color="#080924"/><stop offset="100%" stop-color="#292050"/></linearGradient>
+<linearGradient id="grey" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff8fc"/><stop offset="33%" stop-color="#bbcedf"/><stop offset="67%" stop-color="#8878a3"/><stop offset="100%" stop-color="#504267"/></linearGradient>
+<linearGradient id="red" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffbba4"/><stop offset="25%" stop-color="#ff4058"/><stop offset="50%" stop-color="#e60d43"/><stop offset="75%" stop-color="#a50557"/><stop offset="100%" stop-color="#5c0246"/></linearGradient>
+</defs>
+<g id="doerstopper" transform="rotate(-8 256 256)" >
+<path d="M43 322L157 181L467 114V297L349 397Z" fill="url(#red)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M43 322L157 181L467 114L348 202Z" fill="url(#velvet)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M40 316L348 194V397L40 357Z" fill="url(#night)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M348 194L467 114V297L348 397Z" fill="url(#velvet)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<ellipse cx="405" cy="252" rx="31" ry="42" fill="url(#night)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<ellipse cx="410" cy="244" rx="16" ry="29" fill="url(#grey)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M93 281l87 -92" fill="none" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M93 287l87 -92" fill="none" stroke="#ff57d7" stroke-width="4" opacity="1"/>
+<path d="M118 271.5l87 -88.1" fill="none" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M118 277.5l87 -88.1" fill="none" stroke="#ff57d7" stroke-width="4" opacity="1"/>
+<path d="M143 262l87 -84.2" fill="none" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M143 268l87 -84.2" fill="none" stroke="#ff57d7" stroke-width="4" opacity="1"/>
+<path d="M168 252.5l87 -80.3" fill="none" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M168 258.5l87 -80.3" fill="none" stroke="#ff57d7" stroke-width="4" opacity="1"/>
+<path d="M193 243l87 -76.4" fill="none" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M193 249l87 -76.4" fill="none" stroke="#ff57d7" stroke-width="4" opacity="1"/>
+<path d="M218 233.5l87 -72.5" fill="none" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M218 239.5l87 -72.5" fill="none" stroke="#ff57d7" stroke-width="4" opacity="1"/>
+<path d="M243 224l87 -68.6" fill="none" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M243 230l87 -68.6" fill="none" stroke="#ff57d7" stroke-width="4" opacity="1"/>
+<path d="M268 214.5l87 -64.7" fill="none" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M268 220.5l87 -64.7" fill="none" stroke="#ff57d7" stroke-width="4" opacity="1"/>
+<path d="M293 205l87 -60.8" fill="none" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M293 211l87 -60.8" fill="none" stroke="#ff57d7" stroke-width="4" opacity="1"/>
+<path d="M318 195.5l87 -56.9" fill="none" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M318 201.5l87 -56.9" fill="none" stroke="#ff57d7" stroke-width="4" opacity="1"/>
+<path d="M72 322L335 216M74 349L335 383" fill="none" stroke="#55f6ff" stroke-width="4" opacity="1"/>
+<path d="M368 200L455 138V233M168 188L232 174" fill="none" stroke="#fffafb" stroke-width="6" opacity="1"/>
+<path d="M243 313h66" fill="none" stroke="#ed2076" stroke-width="8" opacity="1"/>
+</g>
+<path transform="translate(360 180) rotate(11) scale(0.5)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(175 188) rotate(11) scale(0.28)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</svg>

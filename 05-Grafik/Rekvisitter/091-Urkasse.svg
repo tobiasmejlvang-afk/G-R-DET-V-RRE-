@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Kassen til et ur</title>
+<desc id="d">Åben æske med et urmotiv i låget, en lille pude og en blank lås.</desc>
+<defs>
+<linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff2b3"/><stop offset="20%" stop-color="#ffc24f"/><stop offset="40%" stop-color="#ffc92a"/><stop offset="60%" stop-color="#ef7813"/><stop offset="80%" stop-color="#ab390a"/><stop offset="100%" stop-color="#ff9c26"/></linearGradient>
+<linearGradient id="ash" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#303a68"/><stop offset="25%" stop-color="#464065"/><stop offset="50%" stop-color="#302347"/><stop offset="75%" stop-color="#18142f"/><stop offset="100%" stop-color="#562454"/></linearGradient>
+<linearGradient id="purple" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ecaaff"/><stop offset="20%" stop-color="#c372ff"/><stop offset="40%" stop-color="#9e40f7"/><stop offset="60%" stop-color="#4d259e"/><stop offset="80%" stop-color="#1e1755"/><stop offset="100%" stop-color="#7665ec"/></linearGradient>
+<linearGradient id="cloud" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="20%" stop-color="#fef7ff"/><stop offset="40%" stop-color="#e3f6ff"/><stop offset="60%" stop-color="#b6c7f7"/><stop offset="80%" stop-color="#7974b5"/><stop offset="100%" stop-color="#f1a4da"/></linearGradient>
+<linearGradient id="cloudy" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="20%" stop-color="#fef7ff"/><stop offset="40%" stop-color="#e3f6ff"/><stop offset="60%" stop-color="#b6c7f7"/><stop offset="80%" stop-color="#7974b5"/><stop offset="100%" stop-color="#f1a4da"/></linearGradient>
+</defs>
+<g id="urkasse" transform="rotate(-8 256 256)" >
+<rect x="85" y="57" width="342" height="216" rx="30" fill="url(#ash)" stroke="#1b0928" stroke-width="10" opacity="1"/>
+<rect x="103" y="77" width="306" height="181" rx="14" fill="url(#purple)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<rect x="118" y="90" width="276" height="160" rx="14" fill="url(#cloud)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="256" cy="164" rx="50" ry="50" fill="url(#ash)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<ellipse cx="256" cy="164" rx="39" ry="39" fill="url(#gold)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M256 140V166L278 176" fill="none" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<rect x="142" y="231" width="53" height="51" rx="9" fill="url(#gold)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<rect x="312" y="231" width="53" height="51" rx="9" fill="url(#gold)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M89 269H423L455 337V420Q455 446 431 446H81Q59 446 59 420V337Z" fill="url(#ash)" stroke="#1b0928" stroke-width="10" opacity="1"/>
+<path d="M89 264H423L445 346H68Z" fill="url(#purple)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M111 279H401L421 334H91Z" fill="url(#ash)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<rect x="153" y="243" width="206" height="93" rx="33" fill="url(#cloudy)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M168 287Q172 259 200 258H321" fill="none" stroke="#fffafb" stroke-width="6" opacity="1"/>
+<path d="M71 358H441" fill="none" stroke="#ffd76e" stroke-width="6" opacity="1"/>
+<path d="M80 425H430" fill="none" stroke="#ff73d3" stroke-width="4" opacity="1"/>
+<rect x="213" y="349" width="86" height="52" rx="10" fill="url(#gold)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="256" cy="372" rx="9" ry="10" fill="#1b0928" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<path transform="translate(134 100) rotate(11) scale(0.46)" fill="#fffafb" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(154.7 79.3) rotate(11) scale(0.1702)" fill="#90ffff" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(244 375) rotate(11) scale(0.36)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</svg>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Nøgle</title>
+<desc id="d">En enkelt blank messingnøgle med kantet hoved og to tænder.</desc>
+<defs>
+<linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff2b3"/><stop offset="20%" stop-color="#ffc24f"/><stop offset="40%" stop-color="#ffc92a"/><stop offset="60%" stop-color="#ef7813"/><stop offset="80%" stop-color="#ab390a"/><stop offset="100%" stop-color="#ff9c26"/></linearGradient>
+<linearGradient id="goldy" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#fff2b3"/><stop offset="20%" stop-color="#ffc24f"/><stop offset="40%" stop-color="#ffc92a"/><stop offset="60%" stop-color="#ef7813"/><stop offset="80%" stop-color="#ab390a"/><stop offset="100%" stop-color="#ff9c26"/></linearGradient>
+<linearGradient id="goldx" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#fff2b3"/><stop offset="20%" stop-color="#ffc24f"/><stop offset="40%" stop-color="#ffc92a"/><stop offset="60%" stop-color="#ef7813"/><stop offset="80%" stop-color="#ab390a"/><stop offset="100%" stop-color="#ff9c26"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(256 256) scale(1.08) translate(-256 -256)">
+<g id="noegle" transform="rotate(39 256 256)" >
+<path d="M221 147H291V354H326V379H304V398H328V438H291V477H221Z" fill="url(#goldx)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M238 237V463 M285 423H311" fill="none" stroke="#fffafb" stroke-width="6" opacity="1"/>
+<path d="M211 50Q254 14 301 50L371 131L311 222H201L141 131Z M206 109A50 34 0 1 0 306 109A50 34 0 1 0 206 109Z" fill="url(#gold)" stroke="#1b0928" stroke-width="10" opacity="1"/>
+<path d="M165 126L216 63Q256 33 288 58 M217 195H285" fill="none" stroke="#fffafb" stroke-width="6" opacity="1"/>
+<rect x="195" y="216" width="122" height="41" rx="9" fill="url(#goldy)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M207 227H296" fill="none" stroke="#fffafb" stroke-width="4" opacity="1"/>
+</g>
+<path transform="translate(273 115) rotate(11) scale(0.62)" fill="#fffafb" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(300.9 87.1) rotate(11) scale(0.22940000000000002)" fill="#90ffff" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(183 352) rotate(11) scale(0.5)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

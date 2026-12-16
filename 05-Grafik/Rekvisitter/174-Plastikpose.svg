@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Plastikpose</title>
+<desc id="d">Lyseblå bærepose med to hanke, folder og lyserødt hjerte.</desc>
+<defs>
+<linearGradient id="velvet" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffabcd"/><stop offset="33%" stop-color="#fe1d70"/><stop offset="67%" stop-color="#b1085f"/><stop offset="100%" stop-color="#680048"/></linearGradient>
+<linearGradient id="aqua" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#c5ffff"/><stop offset="25%" stop-color="#48edff"/><stop offset="50%" stop-color="#169fe0"/><stop offset="75%" stop-color="#1654a3"/><stop offset="100%" stop-color="#222059"/></linearGradient>
+<linearGradient id="paper" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="33%" stop-color="#fff1ef"/><stop offset="67%" stop-color="#eadcf3"/><stop offset="100%" stop-color="#b899cb"/></linearGradient>
+</defs>
+<g id="plastikpose" transform="rotate(-7 256 256)" >
+<path d="M83 438L105 203L126 53Q161 38 187 53L189 168Q257 200 319 168L324 53Q357 44 380 55L402 204L427 436Q398 465 355 445Q262 464 139 445L91 457Z" fill="url(#aqua)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M119 423L134 209L147 78H173L155 190L219 214L175 233L220 297L185 272Z M347 69L366 70L387 211L390 417L348 395L287 439L345 377L364 222L311 195L349 174Z" fill="url(#paper)" stroke="none" stroke-width="0" opacity="0.54"/>
+<path d="M101 441L159 378L136 440L209 437L231 401L293 417L316 439L383 408L413 439L390 241L371 157L363 262L289 363L229 342L178 244Z" fill="#703d71" stroke="none" stroke-width="0" opacity="0.38"/>
+<path d="M256 265C209 201 138 283 256 362C374 283 303 201 256 265Z" fill="url(#velvet)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M200 292Q187 257 222 253 M103 379L120 213L138 69L158 62M333 127L338 65M203 202Q252 222 303 206" fill="none" stroke="#fffafb" stroke-width="6" opacity="1"/>
+<path d="M392 262L412 417M160 430L195 434" fill="none" stroke="#ff57d7" stroke-width="6" opacity="1"/>
+</g>
+<path transform="translate(128 170) rotate(11) scale(0.48)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(328 335) rotate(11) scale(0.38)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</svg>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Slips</title>
+<desc id="d">Blåt slips med skrå pink og gule striber.</desc>
+<defs>
+<linearGradient id="blue" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#99f8ff"/><stop offset="25%" stop-color="#12dbff"/><stop offset="50%" stop-color="#009bf9"/><stop offset="75%" stop-color="#3355db"/><stop offset="100%" stop-color="#16235e"/></linearGradient>
+<linearGradient id="pink" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffb5fa"/><stop offset="25%" stop-color="#ff41c2"/><stop offset="50%" stop-color="#f51274"/><stop offset="75%" stop-color="#b70b58"/><stop offset="100%" stop-color="#721343"/></linearGradient>
+</defs>
+<g id="rekvisit-68" transform="translate(-8.86 1.04) scale(1.00562)">
+<g id="slips" transform="rotate(16 256 256)" >
+<path d="M218 139L292 139L341 402L254 477L172 402Z" fill="url(#blue)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<defs><clipPath id="striber"><path d="M218 139L292 139L341 402L254 477L172 402Z"/></clipPath></defs>
+<g id="striber-gruppe" transform="" clip-path="url(#striber)">
+<path d="M160 148l210 -92" fill="none" stroke="url(#pink)" stroke-width="33" opacity="1"/>
+<path d="M160 172l210 -92" fill="none" stroke="#ffe960" stroke-width="8" opacity="1"/>
+<path d="M160 225l210 -92" fill="none" stroke="url(#pink)" stroke-width="33" opacity="1"/>
+<path d="M160 249l210 -92" fill="none" stroke="#ffe960" stroke-width="8" opacity="1"/>
+<path d="M160 302l210 -92" fill="none" stroke="url(#pink)" stroke-width="33" opacity="1"/>
+<path d="M160 326l210 -92" fill="none" stroke="#ffe960" stroke-width="8" opacity="1"/>
+<path d="M160 379l210 -92" fill="none" stroke="url(#pink)" stroke-width="33" opacity="1"/>
+<path d="M160 403l210 -92" fill="none" stroke="#ffe960" stroke-width="8" opacity="1"/>
+<path d="M160 456l210 -92" fill="none" stroke="url(#pink)" stroke-width="33" opacity="1"/>
+<path d="M160 480l210 -92" fill="none" stroke="#ffe960" stroke-width="8" opacity="1"/>
+<path d="M179 386L246 166L258 174L207 418L191 405Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="0.24"/>
+</g>
+<path d="M218 139L292 139L341 402L254 477L172 402Z" fill="none" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M187 394L224 185" fill="none" stroke="#81fcff" stroke-width="5" opacity="1"/>
+<path d="M268 448L327 399" fill="none" stroke="#fc52dc" stroke-width="7" opacity="1"/>
+<path d="M167 74Q252 -1 344 74L296 150Q258 180 215 150Z" fill="url(#blue)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M176 68Q259 22 336 71Q238 71 221 129Z" fill="url(#pink)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M195 64Q242 34 303 51" fill="none" stroke="#fffafb" stroke-width="6" opacity="1"/>
+</g>
+<path transform="translate(300 97) rotate(11) scale(0.56)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(232 381) rotate(11) scale(0.42)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

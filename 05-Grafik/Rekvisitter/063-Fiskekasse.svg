@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Fiskekasse</title>
+<desc id="d">Blå fiskekasse med håndtag og en sølvblank fisk.</desc>
+<defs>
+<linearGradient id="blue" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#99f8ff"/><stop offset="25%" stop-color="#12dbff"/><stop offset="50%" stop-color="#009bf9"/><stop offset="75%" stop-color="#3355db"/><stop offset="100%" stop-color="#16235e"/></linearGradient>
+<linearGradient id="teal" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#dcfff6"/><stop offset="25%" stop-color="#33fdec"/><stop offset="50%" stop-color="#05b9bc"/><stop offset="75%" stop-color="#067f9c"/><stop offset="100%" stop-color="#153c67"/></linearGradient>
+<linearGradient id="pearl" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff9fd"/><stop offset="25%" stop-color="#fffce3"/><stop offset="50%" stop-color="#d7efff"/><stop offset="75%" stop-color="#9fb2da"/><stop offset="100%" stop-color="#6f6291"/></linearGradient>
+<linearGradient id="coal" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#7c6ba1"/><stop offset="20%" stop-color="#3c345d"/><stop offset="40%" stop-color="#312347"/><stop offset="60%" stop-color="#1d1730"/><stop offset="80%" stop-color="#171120"/><stop offset="100%" stop-color="#563450"/></linearGradient>
+</defs>
+<g id="rekvisit-63" transform="translate(1.61 21.09) scale(0.98895)">
+<g id="kasse" transform="" >
+<path d="M48 225L142 130H456L469 321L384 409H66Z" fill="url(#blue)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M49 221L145 135H452L368 224Z" fill="url(#coal)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<g id="fisk" transform="translate(0 -61) rotate(-8 256 207)" >
+<path d="M131 210Q237 121 348 195L418 150L399 210L418 270L348 229Q224 303 131 210Z" fill="url(#teal)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M211 175L228 136L287 160L322 190Z" fill="url(#blue)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M146 220Q211 183 287 220L324 206L348 226Q219 287 146 220Z" fill="url(#pearl)" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="179" cy="202" rx="15" ry="15" fill="#fffafb" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="175" cy="200" rx="7" ry="7" fill="#1b0928" stroke="#1b0928" stroke-width="1" opacity="1"/>
+<path d="M207 177Q185 206 222 234M136 211L156 214" fill="none" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M232 188q-14 14 0 23" fill="none" stroke="#81fcff" stroke-width="5" opacity="1"/>
+<path d="M251 188q-14 14 0 23" fill="none" stroke="#81fcff" stroke-width="5" opacity="1"/>
+<path d="M270 188q-14 14 0 23" fill="none" stroke="#81fcff" stroke-width="5" opacity="1"/>
+<path d="M289 188q-14 14 0 23" fill="none" stroke="#81fcff" stroke-width="5" opacity="1"/>
+<path d="M308 188q-14 14 0 23" fill="none" stroke="#81fcff" stroke-width="5" opacity="1"/>
+</g>
+<path d="M47 227H376L458 139L467 314L383 408L64 404Z" fill="url(#blue)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M378 242L461 156L464 315L384 403Z" fill="url(#teal)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M39 219H370L448 137L472 140L475 176L391 266H39Z" fill="url(#teal)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<rect x="129" y="281" width="163" height="36" rx="17" fill="url(#coal)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M60 232H368L455 146" fill="none" stroke="#81fcff" stroke-width="7" opacity="1"/>
+<path d="M78 342H362M85 367H364" fill="none" stroke="#81fcff" stroke-width="8" opacity="1"/>
+<path d="M391 281L398 383" fill="none" stroke="#fc52dc" stroke-width="4" opacity="1"/>
+</g>
+<path transform="translate(115 230) rotate(11) scale(0.5)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(304 138) rotate(11) scale(0.5)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

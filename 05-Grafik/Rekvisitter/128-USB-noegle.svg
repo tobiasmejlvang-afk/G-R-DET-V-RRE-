@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="da" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d">
+<title id="t">USB-nøgle</title>
+<desc id="d">Turkis USB-nøgle med metalstik, datamærke og hul til en nøglering.</desc>
+<defs>
+<linearGradient id="silver" x2="1" y2="1"><stop offset="0%" stop-color="#723671"/><stop offset="13%" stop-color="#f1e7ff"/><stop offset="25%" stop-color="#ffffff"/><stop offset="38%" stop-color="#95c3db"/><stop offset="50%" stop-color="#617099"/><stop offset="63%" stop-color="#38334c"/><stop offset="75%" stop-color="#675a8a"/><stop offset="88%" stop-color="#a3e5ff"/><stop offset="100%" stop-color="#d17ccc"/></linearGradient>
+<linearGradient id="hot" x2="1" y2="1"><stop offset="0%" stop-color="#ffcdf3"/><stop offset="14%" stop-color="#ff83d5"/><stop offset="29%" stop-color="#ff3e8e"/><stop offset="43%" stop-color="#ff026b"/><stop offset="57%" stop-color="#c10662"/><stop offset="71%" stop-color="#800951"/><stop offset="86%" stop-color="#560944"/><stop offset="100%" stop-color="#f971dc"/></linearGradient>
+<linearGradient id="aqua" x2="1" y2="0"><stop offset="0%" stop-color="#304179"/><stop offset="13%" stop-color="#53d4da"/><stop offset="25%" stop-color="#cfffff"/><stop offset="38%" stop-color="#76ffff"/><stop offset="50%" stop-color="#16c1ed"/><stop offset="63%" stop-color="#206dc9"/><stop offset="75%" stop-color="#28378a"/><stop offset="88%" stop-color="#301763"/><stop offset="100%" stop-color="#6fd6ff"/></linearGradient>
+<linearGradient id="gold" x2="1" y2="1"><stop offset="0%" stop-color="#ff9c6e"/><stop offset="13%" stop-color="#ffffa6"/><stop offset="25%" stop-color="#fffde1"/><stop offset="38%" stop-color="#ffd248"/><stop offset="50%" stop-color="#ff9838"/><stop offset="63%" stop-color="#c84c1f"/><stop offset="75%" stop-color="#7d1b32"/><stop offset="88%" stop-color="#ff6c3e"/><stop offset="100%" stop-color="#ffee87"/></linearGradient>
+<linearGradient id="black" x2="1" y2="0"><stop offset="0%" stop-color="#271435"/><stop offset="17%" stop-color="#625275"/><stop offset="33%" stop-color="#3a3456"/><stop offset="50%" stop-color="#211738"/><stop offset="67%" stop-color="#12112a"/><stop offset="83%" stop-color="#281c49"/><stop offset="100%" stop-color="#56497a"/></linearGradient>
+<linearGradient id="blackv" x2="0" y2="1"><stop offset="0%" stop-color="#915285"/><stop offset="20%" stop-color="#50486a"/><stop offset="40%" stop-color="#302946"/><stop offset="60%" stop-color="#22173b"/><stop offset="80%" stop-color="#0b0c1e"/><stop offset="100%" stop-color="#584779"/></linearGradient>
+<linearGradient id="vinyl" x2="1" y2="1"><stop offset="0%" stop-color="#b84a97"/><stop offset="17%" stop-color="#625484"/><stop offset="33%" stop-color="#373256"/><stop offset="50%" stop-color="#1f1a3b"/><stop offset="67%" stop-color="#101529"/><stop offset="83%" stop-color="#332f66"/><stop offset="100%" stop-color="#7aefff"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(256 256) scale(0.96788) translate(-259.84 -248.32)">
+<g id="usb-noegle-1" transform="rotate(40 256 256)">
+<rect x="160" y="28" width="192" height="193" rx="10" fill="url(#silver)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<rect x="172" y="37" width="168" height="162" rx="7" fill="none" stroke="#fffafb" stroke-width="4" opacity="1"/>
+<rect x="193" y="71" width="45" height="38" rx="4" fill="url(#blackv)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M193 115h45" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+<rect x="274" y="71" width="45" height="38" rx="4" fill="url(#blackv)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M274 115h45" fill="none" stroke="#70faff" stroke-width="4" opacity="1"/>
+<rect x="127" y="170" width="258" height="286" rx="45" fill="url(#vinyl)" stroke="#1b0928" stroke-width="10" opacity="1"/>
+<rect x="132" y="151" width="248" height="277" rx="35" fill="url(#aqua)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<rect x="150" y="171" width="212" height="238" rx="25" fill="url(#black)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M172 371V215Q172 197 193 197H291Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="0.12"/>
+<path d="M256 362V224M256 326L210 285V252M256 302L303 271V237" fill="none" stroke="#fffafb" stroke-width="12" opacity="1"/>
+<ellipse cx="256" cy="351" rx="22" ry="22" fill="url(#hot)" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<ellipse cx="210" cy="249" rx="15" ry="15" fill="url(#gold)" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<rect x="289" y="225" width="29" height="29" rx="3" fill="url(#hot)" stroke="#fffafb" stroke-width="4" opacity="1"/>
+<path d="M256 196L235 231H277Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="209" y="397" width="94" height="59" rx="25" fill="url(#silver)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<rect x="225" y="410" width="62" height="31" rx="16" fill="#1b0928" stroke="none" stroke-width="0" opacity="1"/>
+<g id="glimt-2" transform="translate(179 137) rotate(10) scale(0.62)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="glimt-3" transform="translate(341 353) rotate(10) scale(0.34)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Fløjte</title>
+<desc id="d">Rød dommerfløjte med nøglerring og åbent mundstykke.</desc>
+<defs>
+<linearGradient id="pink" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffb5fa"/><stop offset="25%" stop-color="#ff41c2"/><stop offset="50%" stop-color="#f51274"/><stop offset="75%" stop-color="#b70b58"/><stop offset="100%" stop-color="#721343"/></linearGradient>
+<linearGradient id="red" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffb79b"/><stop offset="25%" stop-color="#ff5047"/><stop offset="50%" stop-color="#f40b31"/><stop offset="75%" stop-color="#b5043b"/><stop offset="100%" stop-color="#570832"/></linearGradient>
+<linearGradient id="amber" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffd58a"/><stop offset="25%" stop-color="#f2a348"/><stop offset="50%" stop-color="#c66521"/><stop offset="75%" stop-color="#91341e"/><stop offset="100%" stop-color="#5e1c2a"/></linearGradient>
+</defs>
+<g id="rekvisit-40" transform="translate(-31.66 -13.42) scale(1.14013)">
+<g id="floejte" transform="rotate(-29 256 256)" >
+<ellipse cx="94" cy="276" rx="51" ry="50" fill="none" stroke="#1b0928" stroke-width="27" opacity="1"/>
+<ellipse cx="94" cy="276" rx="51" ry="50" fill="none" stroke="#ffe960" stroke-width="14" opacity="1"/>
+<path d="M108 242L136 163L244 125L468 158L478 235L343 278Q325 407 193 376Q86 355 108 242Z" fill="url(#red)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M124 209Q133 155 244 125L461 145L395 202L226 183Q168 179 124 209Z" fill="url(#pink)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M243 174L276 136L332 140L296 179Z" fill="#1b0928" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M394 202L461 145L468 225L397 269Z" fill="url(#amber)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M409 207L450 176L453 204L413 238Z" fill="#1b0928" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<ellipse cx="212" cy="277" rx="100" ry="100" fill="url(#red)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<ellipse cx="212" cy="277" rx="76" ry="76" fill="url(#pink)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="212" cy="277" rx="58" ry="58" fill="url(#red)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M131 260Q145 210 198 201M323 203L374 208" fill="none" stroke="#fffafb" stroke-width="7" opacity="1"/>
+<path d="M159 344Q238 391 286 320" fill="none" stroke="#fc52dc" stroke-width="5" opacity="1"/>
+<path d="M49 267Q51 242 80 239" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<path transform="translate(150 251) rotate(11) scale(0.52)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(340 222) rotate(11) scale(0.5)" fill="#81fcff" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

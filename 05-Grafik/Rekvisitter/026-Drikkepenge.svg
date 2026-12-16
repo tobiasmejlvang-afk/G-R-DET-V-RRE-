@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Drikkepenge</title>
+<desc id="d">Drikkepenge på et lille serveringsfad med sedler og gyldne mønter.</desc>
+<defs>
+<linearGradient id="steelY" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#362940"/><stop offset="14%" stop-color="#c190bc"/><stop offset="29%" stop-color="#ffffff"/><stop offset="43%" stop-color="#9982a2"/><stop offset="57%" stop-color="#44335a"/><stop offset="71%" stop-color="#c2effc"/><stop offset="86%" stop-color="#49d9ff"/><stop offset="100%" stop-color="#483671"/></linearGradient>
+<linearGradient id="ice" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="25%" stop-color="#ccfcff"/><stop offset="46%" stop-color="#54ddff"/><stop offset="75%" stop-color="#515ab7"/><stop offset="100%" stop-color="#120e49"/></linearGradient>
+<linearGradient id="dark" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#6e5380"/><stop offset="20%" stop-color="#271737"/><stop offset="40%" stop-color="#130e28"/><stop offset="60%" stop-color="#4b3b64"/><stop offset="80%" stop-color="#201930"/><stop offset="100%" stop-color="#0f0925"/></linearGradient>
+<linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fd8c27"/><stop offset="14%" stop-color="#fff696"/><stop offset="29%" stop-color="#fffff4"/><stop offset="43%" stop-color="#ffd15a"/><stop offset="57%" stop-color="#c44412"/><stop offset="71%" stop-color="#7c271f"/><stop offset="86%" stop-color="#ffb42a"/><stop offset="100%" stop-color="#fff796"/></linearGradient>
+<linearGradient id="glow" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#fffada"/><stop offset="25%" stop-color="#fff59b"/><stop offset="50%" stop-color="#ffb11e"/><stop offset="75%" stop-color="#ff5135"/><stop offset="100%" stop-color="#be0f34"/></linearGradient>
+<linearGradient id="lime" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fffdb6"/><stop offset="20%" stop-color="#93ffce"/><stop offset="40%" stop-color="#12efb7"/><stop offset="60%" stop-color="#009f7e"/><stop offset="80%" stop-color="#005455"/><stop offset="100%" stop-color="#29a4aa"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(-6.90 -2.29) scale(1.02494)">
+<g id="drikkepenge" transform="rotate(-7 256 256)" >
+<ellipse cx="249" cy="326" rx="216" ry="116" fill="url(#dark)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<ellipse cx="249" cy="302" rx="215" ry="112" fill="url(#steelY)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<ellipse cx="252" cy="300" rx="187" ry="86" fill="url(#dark)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<g id="seddel32" transform="rotate(32 256 256)" >
+<rect x="121" y="108" width="190" height="258" rx="9" fill="url(#lime)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<rect x="133" y="121" width="166" height="224" rx="5" fill="none" stroke="#2d2450" stroke-width="4" opacity="1"/>
+<ellipse cx="216" cy="225" rx="62" ry="81" fill="url(#ice)" stroke="#2d2450" stroke-width="5" opacity="1"/>
+<g id="hjerte-216-227" transform="translate(216 227) scale(0.82)" >
+<path d="M0 49 C-14 33 -59 7 -49 -25 Q-38 -61 0 -30 Q31 -61 49 -29 C63 0 18 26 0 49Z" fill="url(#lime)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-37 -20Q-34 -32 -23 -32" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<path d="M147 136h22" fill="none" stroke="#2d2450" stroke-width="5" opacity="1"/>
+<path d="M204 136h22" fill="none" stroke="#2d2450" stroke-width="5" opacity="1"/>
+<path d="M261 136h22" fill="none" stroke="#2d2450" stroke-width="5" opacity="1"/>
+</g>
+<g id="seddel49" transform="rotate(49 256 256)" >
+<rect x="114" y="114" width="190" height="258" rx="9" fill="url(#lime)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<rect x="126" y="127" width="166" height="224" rx="5" fill="none" stroke="#2d2450" stroke-width="4" opacity="1"/>
+<ellipse cx="209" cy="231" rx="62" ry="81" fill="url(#ice)" stroke="#2d2450" stroke-width="5" opacity="1"/>
+<g id="hjerte-209-233" transform="translate(209 233) scale(0.82)" >
+<path d="M0 49 C-14 33 -59 7 -49 -25 Q-38 -61 0 -30 Q31 -61 49 -29 C63 0 18 26 0 49Z" fill="url(#lime)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M-37 -20Q-34 -32 -23 -32" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<path d="M140 142h22" fill="none" stroke="#2d2450" stroke-width="5" opacity="1"/>
+<path d="M197 142h22" fill="none" stroke="#2d2450" stroke-width="5" opacity="1"/>
+<path d="M254 142h22" fill="none" stroke="#2d2450" stroke-width="5" opacity="1"/>
+</g>
+<rect x="271" y="226" width="120" height="31" rx="9" fill="url(#gold)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="331" cy="226" rx="60" ry="31" fill="url(#glow)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="331" cy="226" rx="45" ry="21" fill="url(#gold)" stroke="#d75213" stroke-width="3" opacity="1"/>
+<path d="M296 222q7 -10 36 -11" fill="none" stroke="#fffafb" stroke-width="4" opacity="1"/>
+<rect x="273" y="200" width="120" height="31" rx="9" fill="url(#gold)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="333" cy="200" rx="60" ry="31" fill="url(#glow)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="333" cy="200" rx="45" ry="21" fill="url(#gold)" stroke="#d75213" stroke-width="3" opacity="1"/>
+<path d="M298 196q7 -10 36 -11" fill="none" stroke="#fffafb" stroke-width="4" opacity="1"/>
+<rect x="257" y="177" width="120" height="31" rx="9" fill="url(#gold)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="317" cy="177" rx="60" ry="31" fill="url(#glow)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="317" cy="177" rx="45" ry="21" fill="url(#gold)" stroke="#d75213" stroke-width="3" opacity="1"/>
+<path d="M282 173q7 -10 36 -11" fill="none" stroke="#fffafb" stroke-width="4" opacity="1"/>
+<rect x="135" y="340" width="120" height="31" rx="9" fill="url(#gold)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="195" cy="340" rx="60" ry="31" fill="url(#glow)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="195" cy="340" rx="45" ry="21" fill="url(#gold)" stroke="#d75213" stroke-width="3" opacity="1"/>
+<path d="M160 336q7 -10 36 -11" fill="none" stroke="#fffafb" stroke-width="4" opacity="1"/>
+<rect x="310" y="281" width="120" height="31" rx="9" fill="url(#gold)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="370" cy="281" rx="60" ry="31" fill="url(#glow)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="370" cy="281" rx="45" ry="21" fill="url(#gold)" stroke="#d75213" stroke-width="3" opacity="1"/>
+<path d="M335 277q7 -10 36 -11" fill="none" stroke="#fffafb" stroke-width="4" opacity="1"/>
+<path d="M57 363Q177 440 334 396" fill="none" stroke="#ff57d7" stroke-width="4" opacity="1"/>
+<path transform="translate(296 166) rotate(11) scale(0.46)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(194 332) rotate(11) scale(0.38)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</g>
+</svg>

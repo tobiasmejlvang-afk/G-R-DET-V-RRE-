@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Oplader</title>
+<desc id="d">Stikoplader med lynsymbol, ledning og stik.</desc>
+<defs>
+<linearGradient id="chrome" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#2c1743"/><stop offset="9%" stop-color="#945f92"/><stop offset="19%" stop-color="#fff8fc"/><stop offset="28%" stop-color="#b59aba"/><stop offset="45%" stop-color="#504467"/><stop offset="50%" stop-color="#292442"/><stop offset="65%" stop-color="#977994"/><stop offset="80%" stop-color="#f2fbff"/><stop offset="88%" stop-color="#75dfff"/><stop offset="96%" stop-color="#5d416f"/><stop offset="100%" stop-color="#260f2c"/></linearGradient>
+<linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fffbaa"/><stop offset="20%" stop-color="#ffd665"/><stop offset="40%" stop-color="#ffaa1a"/><stop offset="60%" stop-color="#fbed75"/><stop offset="80%" stop-color="#ba4709"/><stop offset="100%" stop-color="#ff9726"/></linearGradient>
+<linearGradient id="pearl" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff9fd"/><stop offset="25%" stop-color="#fffce3"/><stop offset="50%" stop-color="#d7efff"/><stop offset="75%" stop-color="#9fb2da"/><stop offset="100%" stop-color="#6f6291"/></linearGradient>
+<linearGradient id="violet" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffbcff"/><stop offset="25%" stop-color="#c084ff"/><stop offset="50%" stop-color="#8d40ef"/><stop offset="75%" stop-color="#6822d2"/><stop offset="100%" stop-color="#352166"/></linearGradient>
+</defs>
+<g id="rekvisit-54" transform="translate(-30.25 -72.21) scale(1.21769)">
+<g id="oplader" transform="rotate(-25 256 256)" >
+<path d="M185 309V360C185 447 358 453 358 364L358 276" fill="none" stroke="#1b0928" stroke-width="28" opacity="1"/>
+<path d="M185 309V360C185 447 358 453 358 364L358 276" fill="none" stroke="url(#pearl)" stroke-width="18" opacity="1"/>
+<path d="M185 309V360C185 447 358 453 358 364L358 276" fill="none" stroke="#81fcff" stroke-width="3.42" opacity="0.73"/>
+<rect x="122" y="85" width="29" height="100" rx="14" fill="url(#chrome)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<rect x="209" y="85" width="29" height="100" rx="14" fill="url(#chrome)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<rect x="145" y="277" width="73" height="71" rx="18" fill="url(#violet)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<rect x="79" y="142" width="206" height="175" rx="35" fill="url(#pearl)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<rect x="84" y="150" width="197" height="143" rx="32" fill="url(#pearl)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M93 240V187Q95 162 122 162H240" fill="none" stroke="#fffafb" stroke-width="8" opacity="1"/>
+<path d="M180 169L154 226H180L164 270L218 203L192 206L211 169Z" fill="url(#gold)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<rect x="331" y="162" width="53" height="62" rx="7" fill="url(#chrome)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<rect x="308" y="203" width="99" height="81" rx="12" fill="url(#pearl)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<rect x="328" y="270" width="61" height="39" rx="7" fill="url(#violet)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M317 216H380M320 239V258" fill="none" stroke="#fffafb" stroke-width="7" opacity="1"/>
+<path d="M344 178V187M372 178V187" fill="none" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M245 418Q304 438 347 390" fill="none" stroke="#fc52dc" stroke-width="4" opacity="1"/>
+</g>
+<path transform="translate(174 157) rotate(11) scale(0.48)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

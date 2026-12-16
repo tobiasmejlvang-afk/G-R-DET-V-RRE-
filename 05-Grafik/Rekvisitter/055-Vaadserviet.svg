@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Vådserviet</title>
+<desc id="d">Vådserviet trukket op af en turkis pakke med et dråbesymbol.</desc>
+<defs>
+<linearGradient id="blue" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#99f8ff"/><stop offset="25%" stop-color="#12dbff"/><stop offset="50%" stop-color="#009bf9"/><stop offset="75%" stop-color="#3355db"/><stop offset="100%" stop-color="#16235e"/></linearGradient>
+<linearGradient id="teal" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#dcfff6"/><stop offset="25%" stop-color="#33fdec"/><stop offset="50%" stop-color="#05b9bc"/><stop offset="75%" stop-color="#067f9c"/><stop offset="100%" stop-color="#153c67"/></linearGradient>
+<linearGradient id="pearl" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff9fd"/><stop offset="25%" stop-color="#fffce3"/><stop offset="50%" stop-color="#d7efff"/><stop offset="75%" stop-color="#9fb2da"/><stop offset="100%" stop-color="#6f6291"/></linearGradient>
+<linearGradient id="coal" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#7c6ba1"/><stop offset="20%" stop-color="#3c345d"/><stop offset="40%" stop-color="#312347"/><stop offset="60%" stop-color="#1d1730"/><stop offset="80%" stop-color="#171120"/><stop offset="100%" stop-color="#563450"/></linearGradient>
+</defs>
+<g id="rekvisit-55" transform="translate(1.23 13.54) scale(1.00000)">
+<g id="servietpakke" transform="" >
+<path d="M68 251L39 189L72 202L90 182L141 209L415 178L440 205L469 184L445 240L466 398L443 380L404 412L102 428L78 407L41 418Z" fill="url(#teal)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M66 242L136 205L407 183L450 226L408 301L123 315Z" fill="url(#blue)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M100 306L404 287Q443 315 411 397L98 411Q66 359 100 306Z" fill="url(#teal)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M83 338Q82 310 124 308L388 295" fill="none" stroke="#81fcff" stroke-width="7" opacity="1"/>
+<ellipse cx="256" cy="246" rx="142" ry="39" fill="url(#pearl)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="256" cy="243" rx="108" ry="23" fill="url(#coal)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M176 246Q163 203 93 141L154 111L193 62L251 84L302 58L338 94L387 114L334 241Q264 266 176 246Z" fill="url(#pearl)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M171 104L204 84L252 94L286 215L221 169L215 215Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M339 112L293 238L324 230L374 125Z" fill="#857eb1" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M206 239Q209 194 155 151M300 218L310 140" fill="none" stroke="#afb3df" stroke-width="6" opacity="1"/>
+<path d="M250 315Q196 383 250 389Q304 381 250 315Z" fill="url(#blue)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M238 357Q233 373 247 379" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M120 374H179M325 360H388" fill="none" stroke="#81fcff" stroke-width="7" opacity="1"/>
+</g>
+<path transform="translate(145 307) rotate(11) scale(0.46)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(347 95) rotate(11) scale(0.42)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

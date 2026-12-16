@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Faktura</title>
+<desc id="d">Faktura med en række beløb og et rundt godkendelsesstempel.</desc>
+<defs>
+<linearGradient id="ice" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="25%" stop-color="#ccfcff"/><stop offset="46%" stop-color="#54ddff"/><stop offset="75%" stop-color="#515ab7"/><stop offset="100%" stop-color="#120e49"/></linearGradient>
+<linearGradient id="hot" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ff829d"/><stop offset="17%" stop-color="#ff3650"/><stop offset="33%" stop-color="#ff184a"/><stop offset="50%" stop-color="#a40632"/><stop offset="67%" stop-color="#640530"/><stop offset="83%" stop-color="#e20861"/><stop offset="100%" stop-color="#ff7dd6"/></linearGradient>
+<linearGradient id="white" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fffffe"/><stop offset="25%" stop-color="#fff2fa"/><stop offset="50%" stop-color="#e1deff"/><stop offset="75%" stop-color="#c1c2ed"/><stop offset="100%" stop-color="#a197c6"/></linearGradient>
+<linearGradient id="lime" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fffdb6"/><stop offset="20%" stop-color="#93ffce"/><stop offset="40%" stop-color="#12efb7"/><stop offset="60%" stop-color="#009f7e"/><stop offset="80%" stop-color="#005455"/><stop offset="100%" stop-color="#29a4aa"/></linearGradient>
+<linearGradient id="violet" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ebc7ff"/><stop offset="20%" stop-color="#9e75ff"/><stop offset="40%" stop-color="#7147df"/><stop offset="60%" stop-color="#4f269e"/><stop offset="80%" stop-color="#391053"/><stop offset="100%" stop-color="#b21395"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(32.76 29.08) scale(0.91870)">
+<g id="faktura" transform="rotate(11 256 256)" >
+<path d="M97 58H414V462H97Z" fill="url(#violet)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M69 56Q69 33 93 33H311L407 132V434Q407 451 391 451H84Q69 451 69 436Z" fill="url(#white)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M311 35L407 130H311Z" fill="url(#ice)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<rect x="103" y="71" width="60" height="51" rx="7" fill="url(#hot)" stroke="#420c43" stroke-width="4" opacity="1"/>
+<path d="M114 96L129 112L150 85" fill="none" stroke="#fffafb" stroke-width="6" opacity="1"/>
+<path d="M187 89H277M187 115H247" fill="none" stroke="#2d2450" stroke-width="10" opacity="1"/>
+<rect x="102" y="156" width="278" height="34" rx="4" fill="url(#violet)" stroke="#2d2450" stroke-width="4" opacity="1"/>
+<path d="M109 213h120M305 213h66" fill="none" stroke="#2d2450" stroke-width="8" opacity="1"/>
+<path d="M109 251h145M305 251h66" fill="none" stroke="#2d2450" stroke-width="8" opacity="1"/>
+<path d="M109 289h111M305 289h66" fill="none" stroke="#2d2450" stroke-width="8" opacity="1"/>
+<path d="M109 327h135M305 327h66" fill="none" stroke="#2d2450" stroke-width="8" opacity="1"/>
+<path d="M103 350H383M284 157V345" fill="none" stroke="#2d2450" stroke-width="4" opacity="1"/>
+<path d="M106 387H148M178 387H258" fill="none" stroke="#420c43" stroke-width="13" opacity="1"/>
+<g id="stempel" transform="translate(350 362) rotate(-23)" >
+<ellipse cx="0" cy="0" rx="105" ry="104" fill="url(#hot)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<ellipse cx="0" cy="0" rx="87" ry="87" fill="url(#white)" stroke="#ffe068" stroke-width="5" opacity="1"/>
+<path d="M-66 1L-42 -23L-13 8L41 -49L65 -25L-12 55Z" fill="url(#lime)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+</g>
+<path d="M80 416V77Q80 41 110 43H233" fill="none" stroke="#fffafb" stroke-width="4" opacity="1"/>
+<path transform="translate(291 275) rotate(11) scale(0.46)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(374 123) rotate(11) scale(0.34)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</g>
+</svg>

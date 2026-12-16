@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Pink badekåbe</title>
+<desc id="d">Pink badekåbe med sjalskrave, to lommer og et knyttet bælte.</desc>
+<defs>
+<linearGradient id="rose" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff1f6"/><stop offset="20%" stop-color="#ff91ab"/><stop offset="40%" stop-color="#ff2983"/><stop offset="60%" stop-color="#f30548"/><stop offset="80%" stop-color="#9b073e"/><stop offset="100%" stop-color="#ff4fac"/></linearGradient>
+<linearGradient id="rosex" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#fff1f6"/><stop offset="20%" stop-color="#ff91ab"/><stop offset="40%" stop-color="#ff2983"/><stop offset="60%" stop-color="#f30548"/><stop offset="80%" stop-color="#9b073e"/><stop offset="100%" stop-color="#ff4fac"/></linearGradient>
+<linearGradient id="wine" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ff62e1"/><stop offset="20%" stop-color="#ff2ea7"/><stop offset="40%" stop-color="#dd135a"/><stop offset="60%" stop-color="#8b104b"/><stop offset="80%" stop-color="#501443"/><stop offset="100%" stop-color="#b02998"/></linearGradient>
+<linearGradient id="winey" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ff62e1"/><stop offset="20%" stop-color="#ff2ea7"/><stop offset="40%" stop-color="#dd135a"/><stop offset="60%" stop-color="#8b104b"/><stop offset="80%" stop-color="#501443"/><stop offset="100%" stop-color="#b02998"/></linearGradient>
+</defs>
+<g id="kaabe" transform="" >
+<path d="M97 121L191 76L256 59L321 76L415 121L474 299L394 331L355 245L392 467H120L157 245L118 331L38 299Z" fill="url(#rosex)" stroke="#1b0928" stroke-width="10" opacity="1"/>
+<path d="M189 78Q201 27 256 32Q311 27 323 78L256 209Z" fill="url(#winey)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M190 70L289 228L267 270L161 98Z" fill="url(#rose)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M321 70L205 267L247 292L351 101Z" fill="url(#rose)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<g id="aerme-0" transform="" >
+<path d="M45 258L136 291L120 337L28 303Z" fill="url(#wine)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M152 342H211V399H146Z" fill="url(#wine)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M62 243L110 136L144 119 M154 350H201" fill="none" stroke="#ff73d3" stroke-width="5" opacity="1"/>
+</g>
+<g id="aerme-1" transform="translate(512) scale(-1 1)" >
+<path d="M45 258L136 291L120 337L28 303Z" fill="url(#wine)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M152 342H211V399H146Z" fill="url(#wine)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M62 243L110 136L144 119 M154 350H201" fill="none" stroke="#ff73d3" stroke-width="5" opacity="1"/>
+</g>
+<path d="M207 276L237 464H278L248 263Z" fill="url(#wine)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M146 241Q248 259 367 241L372 294Q252 308 139 294Z" fill="url(#rose)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M242 268L191 379L235 394L266 280L289 393L333 376L276 258Z" fill="url(#wine)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<rect x="226" y="233" width="62" height="69" rx="21" fill="url(#rose)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M240 253Q243 245 258 245 M122 450H210 M305 450H369" fill="none" stroke="#ff73d3" stroke-width="5" opacity="1"/>
+</g>
+<path transform="translate(138 138) rotate(11) scale(0.52)" fill="#fffafb" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(161.4 114.6) rotate(11) scale(0.1924)" fill="#90ffff" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(278 260) rotate(11) scale(0.42)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</svg>

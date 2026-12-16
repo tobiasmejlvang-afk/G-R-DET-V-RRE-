@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Kirsebær</title>
+<desc id="d">To røde kirsebær på grønne stilke med et enkelt blad.</desc>
+<defs>
+<linearGradient id="stilke" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#eeff56"/><stop offset="33%" stop-color="#4fe136"/><stop offset="67%" stop-color="#197245"/><stop offset="100%" stop-color="#63f52b"/></linearGradient>
+<linearGradient id="red" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ff606d"/><stop offset="25%" stop-color="#ff283f"/><stop offset="50%" stop-color="#e40b35"/><stop offset="75%" stop-color="#820331"/><stop offset="100%" stop-color="#ff386c"/></linearGradient>
+<linearGradient id="caramel" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffdf9a"/><stop offset="25%" stop-color="#f8b564"/><stop offset="50%" stop-color="#c97748"/><stop offset="75%" stop-color="#ab4a37"/><stop offset="100%" stop-color="#b2345b"/></linearGradient>
+</defs>
+<g id="kirsebaer" transform="" >
+<path d="M162 293Q165 143 306 56Q344 139 346 255" fill="none" stroke="#1b0928" stroke-width="29" opacity="1"/>
+<path d="M162 293Q165 143 306 56Q344 139 346 255" fill="none" stroke="url(#stilke)" stroke-width="15" opacity="1"/>
+<path d="M294 68Q179 -4 71 135Q213 172 294 68Z" fill="url(#stilke)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M278 73Q183 85 102 124 M189 92L173 76 M145 105L169 120" fill="none" stroke="#ffda67" stroke-width="5" opacity="1"/>
+<path d="M305 58L322 37" fill="none" stroke="#1b0928" stroke-width="31" opacity="1"/>
+<path d="M305 58L322 37" fill="none" stroke="url(#caramel)" stroke-width="16" opacity="1"/>
+<g id="baer-0" transform="translate(211 -23) rotate(8 131 231)" >
+<path d="M131 231C17 181 -31 336 61 410Q152 471 229 386C292 293 221 184 131 231Z" fill="url(#red)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M39 292Q88 246 135 268Q213 289 228 341Q246 204 133 244Q70 205 39 292Z" fill="#ff8182" stroke="none" stroke-width="0" opacity="0.68"/>
+<path d="M96 247Q125 273 164 243" fill="none" stroke="#700b43" stroke-width="8" opacity="1"/>
+<path d="M49 307Q55 272 78 266 M111 412Q180 424 215 362" fill="none" stroke="#fffafb" stroke-width="10" opacity="1"/>
+<ellipse cx="55" cy="331" rx="8" ry="11" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="baer-1" transform="translate(30 34) rotate(-8 131 231)" >
+<path d="M131 231C17 181 -31 336 61 410Q152 471 229 386C292 293 221 184 131 231Z" fill="url(#red)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M39 292Q88 246 135 268Q213 289 228 341Q246 204 133 244Q70 205 39 292Z" fill="#ff8182" stroke="none" stroke-width="0" opacity="0.68"/>
+<path d="M96 247Q125 273 164 243" fill="none" stroke="#700b43" stroke-width="8" opacity="1"/>
+<path d="M49 307Q55 272 78 266 M111 412Q180 424 215 362" fill="none" stroke="#fffafb" stroke-width="10" opacity="1"/>
+<ellipse cx="55" cy="331" rx="8" ry="11" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<path transform="translate(123 306) rotate(11) scale(0.74)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(146.31 280.84) rotate(11) scale(0.24420000000000003)" fill="#72ffff" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(365 213) rotate(11) scale(0.42)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

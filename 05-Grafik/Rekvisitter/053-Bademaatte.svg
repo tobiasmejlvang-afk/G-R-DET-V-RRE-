@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Bademåtte</title>
+<desc id="d">Turkis ribbet bademåtte med to hvide fodspor.</desc>
+<defs>
+<linearGradient id="teal" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#dcfff6"/><stop offset="25%" stop-color="#33fdec"/><stop offset="50%" stop-color="#05b9bc"/><stop offset="75%" stop-color="#067f9c"/><stop offset="100%" stop-color="#153c67"/></linearGradient>
+<linearGradient id="pearl" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff9fd"/><stop offset="25%" stop-color="#fffce3"/><stop offset="50%" stop-color="#d7efff"/><stop offset="75%" stop-color="#9fb2da"/><stop offset="100%" stop-color="#6f6291"/></linearGradient>
+<linearGradient id="coal" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#7c6ba1"/><stop offset="20%" stop-color="#3c345d"/><stop offset="40%" stop-color="#312347"/><stop offset="60%" stop-color="#1d1730"/><stop offset="80%" stop-color="#171120"/><stop offset="100%" stop-color="#563450"/></linearGradient>
+</defs>
+<g id="rekvisit-53" transform="translate(-1.23 -2.46) scale(1.00000)">
+<g id="bademaatte" transform="translate(0 45) skewY(-10)" >
+<path d="M45 125L428 137L472 379L74 397L45 148Z" fill="url(#coal)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M42 110L426 120L472 353L73 372Z" fill="url(#teal)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M68 134L407 143L443 336L94 348Z" fill="none" stroke="#81fcff" stroke-width="7" opacity="1"/>
+<path d="M96 157l21 172" fill="none" stroke="#4ff8e4" stroke-width="9" opacity="0.45"/>
+<path d="M120 157l21 172" fill="none" stroke="#4ff8e4" stroke-width="9" opacity="0.45"/>
+<path d="M144 157l21 172" fill="none" stroke="#4ff8e4" stroke-width="9" opacity="0.45"/>
+<path d="M168 157l21 172" fill="none" stroke="#4ff8e4" stroke-width="9" opacity="0.45"/>
+<path d="M192 157l21 172" fill="none" stroke="#4ff8e4" stroke-width="9" opacity="0.45"/>
+<path d="M216 157l21 172" fill="none" stroke="#4ff8e4" stroke-width="9" opacity="0.45"/>
+<path d="M240 157l21 172" fill="none" stroke="#4ff8e4" stroke-width="9" opacity="0.45"/>
+<path d="M264 157l21 172" fill="none" stroke="#4ff8e4" stroke-width="9" opacity="0.45"/>
+<path d="M288 157l21 172" fill="none" stroke="#4ff8e4" stroke-width="9" opacity="0.45"/>
+<path d="M312 157l21 172" fill="none" stroke="#4ff8e4" stroke-width="9" opacity="0.45"/>
+<path d="M336 157l21 172" fill="none" stroke="#4ff8e4" stroke-width="9" opacity="0.45"/>
+<path d="M360 157l21 172" fill="none" stroke="#4ff8e4" stroke-width="9" opacity="0.45"/>
+<path d="M384 157l21 172" fill="none" stroke="#4ff8e4" stroke-width="9" opacity="0.45"/>
+<g id="fod189" transform="translate(189 218) rotate(-7) scale(-1 1)" >
+<path d="M-16 -23C-17 -59 47 -52 28 -3Q20 21 25 43Q29 88 -10 67Q-24 57 -13 26Z" fill="url(#pearl)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<ellipse cx="-22" cy="-56" rx="11" ry="11" fill="url(#pearl)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="0" cy="-64" rx="8" ry="8" fill="url(#pearl)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="19" cy="-63" rx="7" ry="7" fill="url(#pearl)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="34" cy="-56" rx="6" ry="6" fill="url(#pearl)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="43" cy="-46" rx="5" ry="5" fill="url(#pearl)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+</g>
+<g id="fod304" transform="translate(304 237) rotate(8) scale(1 1)" >
+<path d="M-16 -23C-17 -59 47 -52 28 -3Q20 21 25 43Q29 88 -10 67Q-24 57 -13 26Z" fill="url(#pearl)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<ellipse cx="-22" cy="-56" rx="11" ry="11" fill="url(#pearl)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="0" cy="-64" rx="8" ry="8" fill="url(#pearl)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="19" cy="-63" rx="7" ry="7" fill="url(#pearl)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="34" cy="-56" rx="6" ry="6" fill="url(#pearl)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<ellipse cx="43" cy="-46" rx="5" ry="5" fill="url(#pearl)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+</g>
+</g>
+<path transform="translate(92 169) rotate(11) scale(0.44)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(418 211) rotate(11) scale(0.54)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

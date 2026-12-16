@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Tørresnor</title>
+<desc id="d">Tørresnor med klemmer, en sok og et håndklæde.</desc>
+<defs>
+<linearGradient id="chrome" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#2c1743"/><stop offset="9%" stop-color="#945f92"/><stop offset="19%" stop-color="#fff8fc"/><stop offset="28%" stop-color="#b59aba"/><stop offset="45%" stop-color="#504467"/><stop offset="50%" stop-color="#292442"/><stop offset="65%" stop-color="#977994"/><stop offset="80%" stop-color="#f2fbff"/><stop offset="88%" stop-color="#75dfff"/><stop offset="96%" stop-color="#5d416f"/><stop offset="100%" stop-color="#260f2c"/></linearGradient>
+<linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fffbaa"/><stop offset="20%" stop-color="#ffd665"/><stop offset="40%" stop-color="#ffaa1a"/><stop offset="60%" stop-color="#fbed75"/><stop offset="80%" stop-color="#ba4709"/><stop offset="100%" stop-color="#ff9726"/></linearGradient>
+<linearGradient id="blue" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#99f8ff"/><stop offset="25%" stop-color="#12dbff"/><stop offset="50%" stop-color="#009bf9"/><stop offset="75%" stop-color="#3355db"/><stop offset="100%" stop-color="#16235e"/></linearGradient>
+<linearGradient id="pink" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffb5fa"/><stop offset="25%" stop-color="#ff41c2"/><stop offset="50%" stop-color="#f51274"/><stop offset="75%" stop-color="#b70b58"/><stop offset="100%" stop-color="#721343"/></linearGradient>
+<linearGradient id="pearl" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff9fd"/><stop offset="25%" stop-color="#fffce3"/><stop offset="50%" stop-color="#d7efff"/><stop offset="75%" stop-color="#9fb2da"/><stop offset="100%" stop-color="#6f6291"/></linearGradient>
+</defs>
+<g id="rekvisit-48" transform="translate(19.54 38.00) scale(0.93717)">
+<g id="vask" transform="" >
+<path d="M40 104Q242 185 470 103" fill="none" stroke="#1b0928" stroke-width="25" opacity="1"/>
+<path d="M40 104Q242 185 470 103" fill="none" stroke="url(#gold)" stroke-width="15" opacity="1"/>
+<path d="M40 104Q242 185 470 103" fill="none" stroke="#fffafb" stroke-width="2.85" opacity="0.73"/>
+<g id="vasketoej1" transform="translate(165 141) rotate(7)" >
+<path d="M-42 0H44V169Q48 229 -6 241L-71 249Q-123 241 -116 205Q-116 183 -72 171L-44 157Z" fill="url(#blue)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M-37 12H39V48H-37Z" fill="url(#pearl)" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M-80 177Q-111 187 -110 206Q-109 233 -77 243Q-55 204 -80 177Z" fill="url(#pearl)" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M38 161V193Q30 226 2 232Q-6 193 38 161Z" fill="url(#pearl)" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M-28 68V138" fill="none" stroke="#81fcff" stroke-width="7" opacity="1"/>
+<g id="klemme1x60" transform="rotate(5 0 -3)" >
+<rect x="-12" y="-62" width="26" height="99" rx="4" fill="url(#gold)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="0" cy="2" rx="8" ry="8" fill="url(#chrome)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-5 -51v33" fill="none" stroke="#fffafb" stroke-width="4" opacity="1"/>
+</g>
+</g>
+<g id="vasketoej2" transform="translate(345 137) rotate(-9)" >
+<path d="M-87 0H83Q87 147 99 249L17 237L-87 252Q-71 180 -87 0Z" fill="url(#pink)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M-68 204Q-23 189 80 206M-68 222Q-23 207 80 224" fill="none" stroke="#ffe960" stroke-width="8" opacity="1"/>
+<path d="M-69 29Q-57 105 -60 160" fill="none" stroke="#ffbdfe" stroke-width="7" opacity="1"/>
+<g id="klemme2x1" transform="rotate(6.555555555555555 -59 -3)" >
+<rect x="-71" y="-62" width="26" height="99" rx="4" fill="url(#gold)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="-59" cy="2" rx="8" ry="8" fill="url(#chrome)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-64 -51v33" fill="none" stroke="#fffafb" stroke-width="4" opacity="1"/>
+</g>
+<g id="klemme2x117" transform="rotate(-6.333333333333333 57 -3)" >
+<rect x="45" y="-62" width="26" height="99" rx="4" fill="url(#gold)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="57" cy="2" rx="8" ry="8" fill="url(#chrome)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M52 -51v33" fill="none" stroke="#fffafb" stroke-width="4" opacity="1"/>
+</g>
+</g>
+</g>
+<path transform="translate(195 144) rotate(11) scale(0.44)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(417 283) rotate(11) scale(0.48)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

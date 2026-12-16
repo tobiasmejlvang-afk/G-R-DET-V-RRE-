@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="da" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d">
+<title id="t">Falske tænder</title>
+<desc id="d">Et komisk smil med to rækker blanke tænder i lyserødt gebis.</desc>
+<defs>
+<linearGradient id="hot" x2="1" y2="1"><stop offset="0%" stop-color="#ffcdf3"/><stop offset="14%" stop-color="#ff83d5"/><stop offset="29%" stop-color="#ff3e8e"/><stop offset="43%" stop-color="#ff026b"/><stop offset="57%" stop-color="#c10662"/><stop offset="71%" stop-color="#800951"/><stop offset="86%" stop-color="#560944"/><stop offset="100%" stop-color="#f971dc"/></linearGradient>
+<linearGradient id="coral" x2="0" y2="1"><stop offset="0%" stop-color="#ffe1f2"/><stop offset="17%" stop-color="#ffadbe"/><stop offset="33%" stop-color="#ff51a7"/><stop offset="50%" stop-color="#ed2689"/><stop offset="67%" stop-color="#b2076e"/><stop offset="83%" stop-color="#5e1b54"/><stop offset="100%" stop-color="#ee75a9"/></linearGradient>
+<linearGradient id="paper" x2="1" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="17%" stop-color="#fffef9"/><stop offset="33%" stop-color="#ffe9ee"/><stop offset="50%" stop-color="#f1c6e8"/><stop offset="67%" stop-color="#c2b7e0"/><stop offset="83%" stop-color="#7f93c7"/><stop offset="100%" stop-color="#95dffd"/></linearGradient>
+<linearGradient id="milk" x2="1" y2="0"><stop offset="0%" stop-color="#cea5e4"/><stop offset="17%" stop-color="#fff6fd"/><stop offset="33%" stop-color="#fffef7"/><stop offset="50%" stop-color="#ffdcec"/><stop offset="67%" stop-color="#d9b3cf"/><stop offset="83%" stop-color="#9782bf"/><stop offset="100%" stop-color="#c7ebff"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(256 256) scale(1.00126) translate(-248.32 -249.60)">
+<g id="gebis-1" transform="rotate(-8 256 256)">
+<path d="M41 233Q255 60 471 233Q416 449 256 436Q77 439 41 233Z" fill="url(#hot)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<ellipse cx="256" cy="249" rx="193" ry="113" fill="#55083d" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<ellipse cx="256" cy="291" rx="150" ry="76" fill="url(#coral)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<g id="undertaender-2" transform="translate(88 288) rotate(32) scale(1)">
+<rect x="-23" y="-53" width="46" height="74" rx="16" fill="url(#paper)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-13 -40H10" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<g id="undertaender-3" transform="translate(130 316) rotate(24) scale(1)">
+<rect x="-23" y="-53" width="46" height="74" rx="16" fill="url(#paper)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-13 -40H10" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<g id="undertaender-4" transform="translate(172 336) rotate(16) scale(1)">
+<rect x="-23" y="-53" width="46" height="74" rx="16" fill="url(#paper)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-13 -40H10" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<g id="undertaender-5" transform="translate(214 348) rotate(8) scale(1)">
+<rect x="-23" y="-53" width="46" height="74" rx="16" fill="url(#paper)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-13 -40H10" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<g id="undertaender-6" transform="translate(256 352) rotate(0) scale(1)">
+<rect x="-23" y="-53" width="46" height="74" rx="16" fill="url(#paper)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-13 -40H10" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<g id="undertaender-7" transform="translate(298 348) rotate(-8) scale(1)">
+<rect x="-23" y="-53" width="46" height="74" rx="16" fill="url(#paper)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-13 -40H10" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<g id="undertaender-8" transform="translate(340 336) rotate(-16) scale(1)">
+<rect x="-23" y="-53" width="46" height="74" rx="16" fill="url(#paper)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-13 -40H10" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<g id="undertaender-9" transform="translate(382 316) rotate(-24) scale(1)">
+<rect x="-23" y="-53" width="46" height="74" rx="16" fill="url(#paper)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-13 -40H10" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<g id="undertaender-10" transform="translate(424 288) rotate(-32) scale(1)">
+<rect x="-23" y="-53" width="46" height="74" rx="16" fill="url(#paper)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-13 -40H10" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<path d="M55 274Q259 459 456 274Q423 428 256 436Q86 423 55 274Z" fill="url(#hot)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M105 338Q236 456 390 362" fill="none" stroke="#ff71d0" stroke-width="6" opacity="1"/>
+<g id="overtaender-11" transform="translate(80 164.8) rotate(-24) scale(1)">
+<rect x="-25" y="-47" width="50" height="97" rx="15" fill="url(#milk)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-16 -23V31Q-16 39 -5 39" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<g id="overtaender-12" transform="translate(124 183.7) rotate(-18) scale(1)">
+<rect x="-25" y="-47" width="50" height="97" rx="15" fill="url(#milk)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-16 -23V31Q-16 39 -5 39" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<g id="overtaender-13" transform="translate(168 197.2) rotate(-12) scale(1)">
+<rect x="-25" y="-47" width="50" height="97" rx="15" fill="url(#milk)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-16 -23V31Q-16 39 -5 39" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<g id="overtaender-14" transform="translate(212 205.3) rotate(-6) scale(1)">
+<rect x="-25" y="-47" width="50" height="97" rx="15" fill="url(#milk)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-16 -23V31Q-16 39 -5 39" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<g id="overtaender-15" transform="translate(256 208) rotate(0) scale(1)">
+<rect x="-25" y="-47" width="50" height="97" rx="15" fill="url(#milk)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-16 -23V31Q-16 39 -5 39" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<g id="overtaender-16" transform="translate(300 205.3) rotate(6) scale(1)">
+<rect x="-25" y="-47" width="50" height="97" rx="15" fill="url(#milk)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-16 -23V31Q-16 39 -5 39" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<g id="overtaender-17" transform="translate(344 197.2) rotate(12) scale(1)">
+<rect x="-25" y="-47" width="50" height="97" rx="15" fill="url(#milk)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-16 -23V31Q-16 39 -5 39" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<g id="overtaender-18" transform="translate(388 183.7) rotate(18) scale(1)">
+<rect x="-25" y="-47" width="50" height="97" rx="15" fill="url(#milk)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-16 -23V31Q-16 39 -5 39" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<g id="overtaender-19" transform="translate(432 164.8) rotate(24) scale(1)">
+<rect x="-25" y="-47" width="50" height="97" rx="15" fill="url(#milk)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M-16 -23V31Q-16 39 -5 39" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<path d="M42 195C69 43 159 123 256 77Q451 44 472 195Q374 135 256 179Q146 135 42 195Z" fill="url(#coral)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M71 155Q97 105 170 115M255 94Q373 64 426 128" fill="none" stroke="#fffafb" stroke-width="6" opacity="1"/>
+<g id="glimt-20" transform="translate(245 233) rotate(10) scale(0.7)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="glimt-21" transform="translate(128 334) rotate(10) scale(0.5)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+</g>
+</g>
+</svg>

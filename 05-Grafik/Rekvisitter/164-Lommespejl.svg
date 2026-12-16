@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Lommespejl</title>
+<desc id="d">Rundt lyserødt klapspejl med kromhængsel og to spejlflader.</desc>
+<defs>
+<linearGradient id="chrome" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#2c1743"/><stop offset="9%" stop-color="#945f92"/><stop offset="19%" stop-color="#fff8fc"/><stop offset="28%" stop-color="#b59aba"/><stop offset="45%" stop-color="#504467"/><stop offset="50%" stop-color="#292442"/><stop offset="65%" stop-color="#977994"/><stop offset="80%" stop-color="#f2fbff"/><stop offset="88%" stop-color="#75dfff"/><stop offset="96%" stop-color="#5d416f"/><stop offset="100%" stop-color="#260f2c"/></linearGradient>
+<linearGradient id="velvet" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffabcd"/><stop offset="33%" stop-color="#fe1d70"/><stop offset="67%" stop-color="#b1085f"/><stop offset="100%" stop-color="#680048"/></linearGradient>
+<linearGradient id="night" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#676098"/><stop offset="25%" stop-color="#2b224f"/><stop offset="50%" stop-color="#18132f"/><stop offset="75%" stop-color="#080924"/><stop offset="100%" stop-color="#292050"/></linearGradient>
+<linearGradient id="aqua" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#c5ffff"/><stop offset="25%" stop-color="#48edff"/><stop offset="50%" stop-color="#169fe0"/><stop offset="75%" stop-color="#1654a3"/><stop offset="100%" stop-color="#222059"/></linearGradient>
+<linearGradient id="paper" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="33%" stop-color="#fff1ef"/><stop offset="67%" stop-color="#eadcf3"/><stop offset="100%" stop-color="#b899cb"/></linearGradient>
+<linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff9b8"/><stop offset="25%" stop-color="#ffd341"/><stop offset="50%" stop-color="#ff9d20"/><stop offset="75%" stop-color="#b03c0d"/><stop offset="100%" stop-color="#5d1938"/></linearGradient>
+<linearGradient id="candy" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#861365"/><stop offset="17%" stop-color="#fc4b8c"/><stop offset="33%" stop-color="#ffdafc"/><stop offset="50%" stop-color="#ff4894"/><stop offset="67%" stop-color="#c40861"/><stop offset="83%" stop-color="#6a1344"/><stop offset="100%" stop-color="#da4799"/></linearGradient>
+<clipPath id="spejl"><path d="M98 172a149 115 0 1 0 298 0a149 115 0 1 0-298 0"/></clipPath>
+</defs>
+<g id="lommespejl" transform="rotate(-8 256 256)" >
+<ellipse cx="249" cy="362" rx="202" ry="96" fill="url(#candy)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<ellipse cx="249" cy="341" rx="201" ry="96" fill="url(#velvet)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<ellipse cx="249" cy="340" rx="181" ry="78" fill="url(#night)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="249" cy="338" rx="168" ry="67" fill="url(#paper)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M88 343Q109 286 275 282L163 391Q96 381 88 343Z" fill="#93acdf" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M101 341Q128 285 257 288M85 399Q131 434 224 440" fill="none" stroke="#fffafb" stroke-width="6" opacity="1"/>
+<ellipse cx="241" cy="183" rx="183" ry="147" fill="url(#candy)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<ellipse cx="247" cy="173" rx="179" ry="143" fill="url(#velvet)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<ellipse cx="247" cy="172" rx="156" ry="121" fill="url(#aqua)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="247" cy="172" rx="149" ry="115" fill="#95cde8" stroke="#55f6ff" stroke-width="4" opacity="1"/>
+<g id="gruppe-spejl" transform="" clip-path="url(#spejl)">
+<path d="M71 197L250 36H334L106 242ZM142 259L364 60L380 70L155 269ZM224 308L410 135V327Z" fill="url(#paper)" stroke="none" stroke-width="0" opacity="0.82"/>
+</g>
+<rect x="180" y="287" width="125" height="31" rx="9" fill="url(#chrome)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M207 289v26M272 289v26" fill="none" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<rect x="215" y="421" width="72" height="29" rx="9" fill="url(#gold)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+</g>
+<path transform="translate(116 139) rotate(11) scale(0.64)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(365 237) rotate(11) scale(0.48)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(174 384) rotate(11) scale(0.26)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</svg>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Lup</title>
+<desc id="d">Rund lup med blåtonet linse, kromkant og rødt træskaft.</desc>
+<defs>
+<linearGradient id="chrome" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#2c1743"/><stop offset="9%" stop-color="#945f92"/><stop offset="19%" stop-color="#fff8fc"/><stop offset="28%" stop-color="#b59aba"/><stop offset="45%" stop-color="#504467"/><stop offset="50%" stop-color="#292442"/><stop offset="65%" stop-color="#977994"/><stop offset="80%" stop-color="#f2fbff"/><stop offset="88%" stop-color="#75dfff"/><stop offset="96%" stop-color="#5d416f"/><stop offset="100%" stop-color="#260f2c"/></linearGradient>
+<linearGradient id="ruby" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#ef105d"/><stop offset="17%" stop-color="#ff4947"/><stop offset="33%" stop-color="#ff8c95"/><stop offset="50%" stop-color="#eb003e"/><stop offset="67%" stop-color="#900026"/><stop offset="83%" stop-color="#5c0031"/><stop offset="100%" stop-color="#ff3292"/></linearGradient>
+<linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#ff9231"/><stop offset="14%" stop-color="#ffee67"/><stop offset="29%" stop-color="#fffbcf"/><stop offset="43%" stop-color="#ffb422"/><stop offset="57%" stop-color="#d35a21"/><stop offset="71%" stop-color="#863627"/><stop offset="86%" stop-color="#ffba26"/><stop offset="100%" stop-color="#fff0a6"/></linearGradient>
+<linearGradient id="aqua" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#d1ffff"/><stop offset="25%" stop-color="#45e7ff"/><stop offset="50%" stop-color="#1080f4"/><stop offset="75%" stop-color="#442681"/><stop offset="100%" stop-color="#eb39b1"/></linearGradient>
+</defs>
+<g id="lup" transform="" >
+<g id="skaft" transform="rotate(-42 202 198)" >
+<rect x="168" y="312" width="68" height="124" rx="11" fill="url(#chrome)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<rect x="148" y="381" width="108" height="174" rx="40" fill="url(#ruby)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<rect x="143" y="378" width="118" height="36" rx="13" fill="url(#gold)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M166 427V510Q168 531 186 534" fill="none" stroke="#fffafb" stroke-width="6" opacity="1"/>
+<path d="M240 430V505" fill="none" stroke="#ff57d7" stroke-width="4" opacity="1"/>
+</g>
+<ellipse cx="202" cy="198" rx="162" ry="162" fill="url(#chrome)" stroke="#1b0928" stroke-width="10" opacity="1"/>
+<ellipse cx="202" cy="198" rx="144" ry="144" fill="url(#gold)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="202" cy="198" rx="131" ry="131" fill="url(#aqua)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M83 171Q111 71 215 78L88 221Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="0.73"/>
+<path d="M95 249L259 88L286 106L115 275Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="0.58"/>
+<path d="M138 295Q242 361 311 231" fill="none" stroke="#72ffff" stroke-width="7" opacity="1"/>
+<path d="M64 133Q96 53 198 47" fill="none" stroke="#fffafb" stroke-width="7" opacity="1"/>
+<path transform="translate(297 110) rotate(11) scale(0.76)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(320.94 84.16) rotate(11) scale(0.2508)" fill="#72ffff" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(366 383) rotate(11) scale(0.6)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

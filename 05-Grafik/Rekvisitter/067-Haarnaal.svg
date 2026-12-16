@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Hårnål</title>
+<desc id="d">Sort bølget hårnål med pink hjerte og afrundede spidser.</desc>
+<defs>
+<linearGradient id="pink" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffb5fa"/><stop offset="25%" stop-color="#ff41c2"/><stop offset="50%" stop-color="#f51274"/><stop offset="75%" stop-color="#b70b58"/><stop offset="100%" stop-color="#721343"/></linearGradient>
+<linearGradient id="red" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffb79b"/><stop offset="25%" stop-color="#ff5047"/><stop offset="50%" stop-color="#f40b31"/><stop offset="75%" stop-color="#b5043b"/><stop offset="100%" stop-color="#570832"/></linearGradient>
+<linearGradient id="coal" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#7c6ba1"/><stop offset="20%" stop-color="#3c345d"/><stop offset="40%" stop-color="#312347"/><stop offset="60%" stop-color="#1d1730"/><stop offset="80%" stop-color="#171120"/><stop offset="100%" stop-color="#563450"/></linearGradient>
+</defs>
+<g id="rekvisit-67" transform="translate(-39.13 -25.27) scale(1.12579)">
+<g id="haarnaal" transform="rotate(42 256 256)" >
+<path d="M219 446V71C219 3 293 3 293 64V137C293 163 253 170 268 200S309 231 280 266S260 305 287 328S256 372 284 398L318 425" fill="none" stroke="#1b0928" stroke-width="33" opacity="1"/>
+<path d="M219 446V71C219 3 293 3 293 64V137C293 163 253 170 268 200S309 231 280 266S260 305 287 328S256 372 284 398L318 425" fill="none" stroke="url(#coal)" stroke-width="23" opacity="1"/>
+<path d="M219 446V71C219 3 293 3 293 64V137C293 163 253 170 268 200S309 231 280 266S260 305 287 328S256 372 284 398L318 425" fill="none" stroke="#81fcff" stroke-width="4.37" opacity="0.73"/>
+<path d="M285 65V125M285 339Q280 351 276 364" fill="none" stroke="#fc52dc" stroke-width="6" opacity="1"/>
+<ellipse cx="220" cy="450" rx="15" ry="15" fill="url(#pink)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="320" cy="428" rx="15" ry="15" fill="url(#pink)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<g id="pynt" transform="translate(256 100)" >
+<path d="M0 49C-7 34 -81 1 -62 -41C-51 -66 -17 -70 0 -43C13 -65 46 -68 61 -39C83 0 11 34 0 49Z" fill="url(#pink)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M0 26L-38 -19L4 -14L45 -28Z" fill="url(#red)" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M-49 -26Q-41 -52 -20 -42" fill="none" stroke="#fffafb" stroke-width="7" opacity="1"/>
+</g>
+</g>
+<path transform="translate(379 147) rotate(11) scale(0.46)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(156 317) rotate(11) scale(0.36)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Tusch</title>
+<desc id="d">Tykkere rød tusch med skrå fiberspids og løs hætte.</desc>
+<defs>
+<linearGradient id="rubber" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#130c23"/><stop offset="17%" stop-color="#574968"/><stop offset="33%" stop-color="#262035"/><stop offset="50%" stop-color="#130d25"/><stop offset="67%" stop-color="#30203c"/><stop offset="83%" stop-color="#191121"/><stop offset="100%" stop-color="#402043"/></linearGradient>
+<linearGradient id="hot" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ffaddb"/><stop offset="20%" stop-color="#ff417f"/><stop offset="40%" stop-color="#f3055e"/><stop offset="60%" stop-color="#ad0041"/><stop offset="80%" stop-color="#640c37"/><stop offset="100%" stop-color="#ff3c89"/></linearGradient>
+<linearGradient id="ruby" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#ef105d"/><stop offset="17%" stop-color="#ff4947"/><stop offset="33%" stop-color="#ff8c95"/><stop offset="50%" stop-color="#eb003e"/><stop offset="67%" stop-color="#900026"/><stop offset="83%" stop-color="#5c0031"/><stop offset="100%" stop-color="#ff3292"/></linearGradient>
+<linearGradient id="pink" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ff69ee"/><stop offset="25%" stop-color="#ff1bb5"/><stop offset="50%" stop-color="#a90c77"/><stop offset="75%" stop-color="#57085b"/><stop offset="100%" stop-color="#ff56d8"/></linearGradient>
+<linearGradient id="snow" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fcffff"/><stop offset="25%" stop-color="#ffffee"/><stop offset="50%" stop-color="#ebeaff"/><stop offset="75%" stop-color="#b2b4e9"/><stop offset="100%" stop-color="#ff9cdb"/></linearGradient>
+<linearGradient id="midnight" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#0b163b"/><stop offset="20%" stop-color="#4c4381"/><stop offset="40%" stop-color="#39205a"/><stop offset="60%" stop-color="#1c1031"/><stop offset="80%" stop-color="#26113a"/><stop offset="100%" stop-color="#803b88"/></linearGradient>
+<linearGradient id="velvet" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#39297c"/><stop offset="33%" stop-color="#332055"/><stop offset="67%" stop-color="#1c0c3f"/><stop offset="100%" stop-color="#a53889"/></linearGradient>
+</defs>
+<g id="tusch" transform="translate(0 -38) rotate(42 256 256)" >
+<path d="M230 102V44L282 28V102Z" fill="url(#rubber)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M200 177L219 88H293L312 177Z" fill="url(#midnight)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M240 52L269 43 M231 101L220 153" fill="none" stroke="#72ffff" stroke-width="5" opacity="1"/>
+<rect x="188" y="151" width="136" height="281" rx="18" fill="url(#snow)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<rect x="188" y="157" width="136" height="35" rx="6" fill="url(#ruby)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<rect x="195" y="408" width="122" height="41" rx="12" fill="url(#ruby)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M188 230L324 195V351L188 385Z" fill="url(#velvet)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M200 354L235 257L262 315L303 218L313 246L261 337L233 284L218 353Z" fill="url(#pink)" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M202 169H282 M207 240V315" fill="none" stroke="#fffafb" stroke-width="5" opacity="0.79"/>
+<g id="haette" transform="translate(147 142) rotate(-23 256 256)" >
+<rect x="179" y="135" width="98" height="173" rx="11" fill="url(#ruby)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<rect x="175" y="133" width="106" height="31" rx="9" fill="url(#hot)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<ellipse cx="228" cy="135" rx="51" ry="13" fill="url(#rubber)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M194 179V283" fill="none" stroke="#fffafb" stroke-width="6" opacity="1"/>
+<path d="M257 178V285" fill="none" stroke="#ff57d7" stroke-width="4" opacity="1"/>
+</g>
+<path transform="translate(300 169) rotate(11) scale(0.6)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(318.9 148.6) rotate(11) scale(0.198)" fill="#72ffff" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(213 428) rotate(11) scale(0.4)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

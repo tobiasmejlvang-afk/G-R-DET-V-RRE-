@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="da" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d">
+<title id="t">Nøgleskål</title>
+<desc id="d">Blå glasskål fyldt med nøgler i tre forskellige farver.</desc>
+<defs>
+<linearGradient id="silver" x2="1" y2="1"><stop offset="0%" stop-color="#723671"/><stop offset="13%" stop-color="#f1e7ff"/><stop offset="25%" stop-color="#ffffff"/><stop offset="38%" stop-color="#95c3db"/><stop offset="50%" stop-color="#617099"/><stop offset="63%" stop-color="#38334c"/><stop offset="75%" stop-color="#675a8a"/><stop offset="88%" stop-color="#a3e5ff"/><stop offset="100%" stop-color="#d17ccc"/></linearGradient>
+<linearGradient id="hot" x2="1" y2="1"><stop offset="0%" stop-color="#ffcdf3"/><stop offset="14%" stop-color="#ff83d5"/><stop offset="29%" stop-color="#ff3e8e"/><stop offset="43%" stop-color="#ff026b"/><stop offset="57%" stop-color="#c10662"/><stop offset="71%" stop-color="#800951"/><stop offset="86%" stop-color="#560944"/><stop offset="100%" stop-color="#f971dc"/></linearGradient>
+<linearGradient id="blue" x2="1" y2="1"><stop offset="0%" stop-color="#edfaff"/><stop offset="14%" stop-color="#5ff9ff"/><stop offset="29%" stop-color="#0fd3ff"/><stop offset="43%" stop-color="#0982da"/><stop offset="57%" stop-color="#1d37a4"/><stop offset="71%" stop-color="#251d75"/><stop offset="86%" stop-color="#5718a5"/><stop offset="100%" stop-color="#b499ff"/></linearGradient>
+<linearGradient id="aqua" x2="1" y2="0"><stop offset="0%" stop-color="#304179"/><stop offset="13%" stop-color="#53d4da"/><stop offset="25%" stop-color="#cfffff"/><stop offset="38%" stop-color="#76ffff"/><stop offset="50%" stop-color="#16c1ed"/><stop offset="63%" stop-color="#206dc9"/><stop offset="75%" stop-color="#28378a"/><stop offset="88%" stop-color="#301763"/><stop offset="100%" stop-color="#6fd6ff"/></linearGradient>
+<linearGradient id="gold" x2="1" y2="1"><stop offset="0%" stop-color="#ff9c6e"/><stop offset="13%" stop-color="#ffffa6"/><stop offset="25%" stop-color="#fffde1"/><stop offset="38%" stop-color="#ffd248"/><stop offset="50%" stop-color="#ff9838"/><stop offset="63%" stop-color="#c84c1f"/><stop offset="75%" stop-color="#7d1b32"/><stop offset="88%" stop-color="#ff6c3e"/><stop offset="100%" stop-color="#ffee87"/></linearGradient>
+<linearGradient id="vinyl" x2="1" y2="1"><stop offset="0%" stop-color="#b84a97"/><stop offset="17%" stop-color="#625484"/><stop offset="33%" stop-color="#373256"/><stop offset="50%" stop-color="#1f1a3b"/><stop offset="67%" stop-color="#101529"/><stop offset="83%" stop-color="#332f66"/><stop offset="100%" stop-color="#7aefff"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(256 256) scale(0.99554) translate(-254.72 -240.64)">
+<g id="noegleskaal-1" transform="rotate(-5 256 256)">
+<path d="M37 249Q76 424 190 435Q254 450 321 435Q440 420 475 249Z" fill="url(#blue)" stroke="#1b0928" stroke-width="10" opacity="1"/>
+<ellipse cx="256" cy="251" rx="219" ry="88" fill="url(#aqua)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<ellipse cx="256" cy="245" rx="200" ry="67" fill="url(#vinyl)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<g id="noegle-2" transform="translate(360 112) rotate(32) scale(1)">
+<path d="M-22 31V175L0 197L22 175V144L8 128L22 116L8 91L22 76V31Z" fill="url(#hot)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M-11 60V160" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<ellipse cx="0" cy="0" rx="64" ry="64" fill="url(#hot)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<ellipse cx="0" cy="0" rx="27" ry="27" fill="#1b0928" stroke="#524570" stroke-width="5" opacity="1"/>
+<path d="M-46 -14Q-34 -54 8 -48" fill="none" stroke="#fffafb" stroke-width="7" opacity="1"/>
+<g id="glimt-3" transform="translate(-41 -29) rotate(10) scale(0.42)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+</g>
+<g id="noegle-4" transform="translate(132 130) rotate(-39) scale(1)">
+<path d="M-22 31V175L0 197L22 175V144L8 128L22 116L8 91L22 76V31Z" fill="url(#gold)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M-11 60V160" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<ellipse cx="0" cy="0" rx="64" ry="64" fill="url(#gold)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<ellipse cx="0" cy="0" rx="27" ry="27" fill="#1b0928" stroke="#524570" stroke-width="5" opacity="1"/>
+<path d="M-46 -14Q-34 -54 8 -48" fill="none" stroke="#fffafb" stroke-width="7" opacity="1"/>
+<g id="glimt-5" transform="translate(-41 -29) rotate(10) scale(0.42)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+</g>
+<g id="noegle-6" transform="translate(256 185) rotate(12) scale(1)">
+<path d="M-22 31V175L0 197L22 175V144L8 128L22 116L8 91L22 76V31Z" fill="url(#silver)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M-11 60V160" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<ellipse cx="0" cy="0" rx="64" ry="64" fill="url(#silver)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<ellipse cx="0" cy="0" rx="27" ry="27" fill="#1b0928" stroke="#524570" stroke-width="5" opacity="1"/>
+<path d="M-46 -14Q-34 -54 8 -48" fill="none" stroke="#fffafb" stroke-width="7" opacity="1"/>
+<g id="glimt-7" transform="translate(-41 -29) rotate(10) scale(0.42)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+</g>
+<path d="M37 251Q56 305 256 317Q452 305 475 251Q417 457 256 439Q91 441 37 251Z" fill="url(#blue)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M39 255Q64 310 256 315Q443 307 473 254L459 295Q276 412 52 297Z" fill="url(#aqua)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M75 297Q259 391 438 299" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path d="M132 373Q252 439 376 376" fill="none" stroke="#70faff" stroke-width="5" opacity="1"/>
+<g id="glimt-8" transform="translate(104 311) rotate(10) scale(0.62)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+</g>
+</g>
+</svg>

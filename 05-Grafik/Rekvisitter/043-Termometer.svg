@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Termometer</title>
+<desc id="d">Glastermometer med rød søjle og måleinddeling.</desc>
+<defs>
+<linearGradient id="pearl" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fff9fd"/><stop offset="25%" stop-color="#fffce3"/><stop offset="50%" stop-color="#d7efff"/><stop offset="75%" stop-color="#9fb2da"/><stop offset="100%" stop-color="#6f6291"/></linearGradient>
+<linearGradient id="red" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffb79b"/><stop offset="25%" stop-color="#ff5047"/><stop offset="50%" stop-color="#f40b31"/><stop offset="75%" stop-color="#b5043b"/><stop offset="100%" stop-color="#570832"/></linearGradient>
+</defs>
+<g id="rekvisit-43" transform="translate(-21.72 -20.39) scale(1.08485)">
+<g id="termometer" transform="rotate(42 256 256)" >
+<rect x="203" y="9" width="106" height="389" rx="52" fill="url(#pearl)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<ellipse cx="256" cy="423" rx="71" ry="71" fill="url(#pearl)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M235 38Q222 53 225 93M224 248V320" fill="none" stroke="#fffafb" stroke-width="6" opacity="1"/>
+<path d="M251 61V410" fill="none" stroke="#1b0928" stroke-width="32" opacity="1"/>
+<path d="M251 61V410" fill="none" stroke="#d89eac" stroke-width="22" opacity="1"/>
+<path d="M251 61V410" fill="none" stroke="#fffafb" stroke-width="4.18" opacity="0.73"/>
+<path d="M251 160V415" fill="none" stroke="#ef1144" stroke-width="20" opacity="1"/>
+<path d="M274 66h21" fill="none" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M274 88h11" fill="none" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M274 110h11" fill="none" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M274 132h21" fill="none" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M274 154h11" fill="none" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M274 176h11" fill="none" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M274 198h21" fill="none" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M274 220h11" fill="none" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M274 242h11" fill="none" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M274 264h21" fill="none" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M274 286h11" fill="none" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M274 308h11" fill="none" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M274 330h21" fill="none" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<ellipse cx="256" cy="421" rx="49" ry="49" fill="url(#red)" stroke="#1b0928" stroke-width="4" opacity="1"/>
+<path d="M225 419Q225 394 246 390" fill="none" stroke="#fffafb" stroke-width="7" opacity="1"/>
+<path d="M269 456Q291 451 295 427" fill="none" stroke="#fc52dc" stroke-width="5" opacity="1"/>
+</g>
+<path transform="translate(343 141) rotate(11) scale(0.5)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

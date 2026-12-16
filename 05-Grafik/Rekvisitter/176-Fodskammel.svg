@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Fodskammel</title>
+<desc id="d">Polstret fodskammel med fløjlsbetræk og gyldne ben.</desc>
+<defs>
+<linearGradient id="velvet" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffabcd"/><stop offset="33%" stop-color="#fe1d70"/><stop offset="67%" stop-color="#b1085f"/><stop offset="100%" stop-color="#680048"/></linearGradient>
+<linearGradient id="night" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#676098"/><stop offset="25%" stop-color="#2b224f"/><stop offset="50%" stop-color="#18132f"/><stop offset="75%" stop-color="#080924"/><stop offset="100%" stop-color="#292050"/></linearGradient>
+<linearGradient id="neon" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ff8be6"/><stop offset="33%" stop-color="#f526a5"/><stop offset="67%" stop-color="#90117b"/><stop offset="100%" stop-color="#421450"/></linearGradient>
+<linearGradient id="brass" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#a6432e"/><stop offset="20%" stop-color="#fff293"/><stop offset="40%" stop-color="#ffb01f"/><stop offset="60%" stop-color="#ad4a1b"/><stop offset="80%" stop-color="#ffe55a"/><stop offset="100%" stop-color="#ff9223"/></linearGradient>
+<linearGradient id="candy" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#861365"/><stop offset="17%" stop-color="#fc4b8c"/><stop offset="33%" stop-color="#ffdafc"/><stop offset="50%" stop-color="#ff4894"/><stop offset="67%" stop-color="#c40861"/><stop offset="83%" stop-color="#6a1344"/><stop offset="100%" stop-color="#da4799"/></linearGradient>
+</defs>
+<g id="fodskammel" transform="rotate(-3 256 256)" >
+<g id="ben-152" transform="translate(152 221) rotate(8) scale(1)" >
+<rect x="-24" y="-8" width="48" height="155" rx="22" fill="url(#brass)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<rect x="-20" y="110" width="40" height="23" rx="8" fill="url(#night)" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M-12 21V90" fill="none" stroke="#ffdc60" stroke-width="4" opacity="1"/>
+</g>
+<g id="ben-366" transform="translate(366 216) rotate(-8) scale(1)" >
+<rect x="-24" y="-8" width="48" height="155" rx="22" fill="url(#brass)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<rect x="-20" y="110" width="40" height="23" rx="8" fill="url(#night)" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M-12 21V90" fill="none" stroke="#ffdc60" stroke-width="4" opacity="1"/>
+</g>
+<g id="ben-111" transform="translate(111 281) rotate(10) scale(1)" >
+<rect x="-24" y="-8" width="48" height="155" rx="22" fill="url(#brass)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<rect x="-20" y="110" width="40" height="23" rx="8" fill="url(#night)" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M-12 21V90" fill="none" stroke="#ffdc60" stroke-width="4" opacity="1"/>
+</g>
+<g id="ben-325" transform="translate(325 285) rotate(-10) scale(1)" >
+<rect x="-24" y="-8" width="48" height="155" rx="22" fill="url(#brass)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<rect x="-20" y="110" width="40" height="23" rx="8" fill="url(#night)" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M-12 21V90" fill="none" stroke="#ffdc60" stroke-width="4" opacity="1"/>
+</g>
+<path d="M44 210Q43 171 86 165L335 130Q453 148 459 210V256Q459 292 421 298L161 332Q66 320 44 271Z" fill="url(#velvet)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M49 195Q32 162 95 137L341 97Q376 91 412 122L454 166Q478 209 439 239L188 280Q111 294 49 195Z" fill="url(#neon)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M60 223Q116 297 171 296L439 254" fill="none" stroke="#ff57d7" stroke-width="6" opacity="1"/>
+<path d="M160 203l-42 -19 44 8 26-28-15 33 41 13-39-5-26 29Z" fill="#703d71" stroke="none" stroke-width="0" opacity="0.78"/>
+<ellipse cx="166" cy="201" rx="11" ry="8" fill="url(#candy)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M247 188l-42 -19 44 8 26-28-15 33 41 13-39-5-26 29Z" fill="#703d71" stroke="none" stroke-width="0" opacity="0.78"/>
+<ellipse cx="253" cy="186" rx="11" ry="8" fill="url(#candy)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M334 173l-42 -19 44 8 26-28-15 33 41 13-39-5-26 29Z" fill="#703d71" stroke="none" stroke-width="0" opacity="0.78"/>
+<ellipse cx="340" cy="171" rx="11" ry="8" fill="url(#candy)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M65 190Q58 157 111 149L304 116" fill="none" stroke="#fffafb" stroke-width="8" opacity="1"/>
+<path d="M93 272Q138 314 179 315L390 286" fill="none" stroke="#55f6ff" stroke-width="4" opacity="1"/>
+</g>
+<path transform="translate(104 148) rotate(11) scale(0.54)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(380 286) rotate(11) scale(0.46)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</svg>

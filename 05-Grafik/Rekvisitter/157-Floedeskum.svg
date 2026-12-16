@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Flødeskum</title>
+<desc id="d">Glasblå skål med en høj, hvid spiral af friskpisket flødeskum.</desc>
+<defs>
+<linearGradient id="hot" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ffaddb"/><stop offset="20%" stop-color="#ff417f"/><stop offset="40%" stop-color="#f3055e"/><stop offset="60%" stop-color="#ad0041"/><stop offset="80%" stop-color="#640c37"/><stop offset="100%" stop-color="#ff3c89"/></linearGradient>
+<linearGradient id="cold" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#8cffff"/><stop offset="20%" stop-color="#09d5ff"/><stop offset="40%" stop-color="#067bf2"/><stop offset="60%" stop-color="#253288"/><stop offset="80%" stop-color="#1c1860"/><stop offset="100%" stop-color="#35bfff"/></linearGradient>
+<linearGradient id="lilac" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#f1f1ff"/><stop offset="25%" stop-color="#d9dfff"/><stop offset="50%" stop-color="#978bd3"/><stop offset="75%" stop-color="#514686"/><stop offset="100%" stop-color="#f58bd7"/></linearGradient>
+<linearGradient id="snow" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fcffff"/><stop offset="25%" stop-color="#ffffee"/><stop offset="50%" stop-color="#ebeaff"/><stop offset="75%" stop-color="#b2b4e9"/><stop offset="100%" stop-color="#ff9cdb"/></linearGradient>
+<linearGradient id="aqua" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#d1ffff"/><stop offset="25%" stop-color="#45e7ff"/><stop offset="50%" stop-color="#1080f4"/><stop offset="75%" stop-color="#442681"/><stop offset="100%" stop-color="#eb39b1"/></linearGradient>
+</defs>
+<g id="floedeskum" transform="rotate(-12 256 256)" >
+<path d="M90 321Q34 242 137 206Q104 154 229 125Q305 104 284 44Q369 75 343 160Q420 167 405 256Q458 288 413 337Z" fill="url(#snow)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M127 232Q309 220 315 126Q322 177 291 197Q371 184 381 235Q339 206 289 228Q190 272 127 232Z" fill="url(#lilac)" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M185 182Q157 153 240 129Q297 115 301 88Q312 178 185 182Z" fill="#fffdee" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M137 206Q206 252 299 166 M343 160Q332 192 286 210 M405 256Q346 310 198 308 M97 291Q91 253 123 241" fill="none" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M111 273Q154 326 307 268 M160 170Q188 146 228 141" fill="none" stroke="#fffafb" stroke-width="10" opacity="1"/>
+<path d="M60 311Q256 351 452 311Q419 456 256 456Q93 456 60 311Z" fill="url(#cold)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<path d="M50 302Q256 344 462 302L458 336Q256 383 54 336Z" fill="url(#aqua)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M83 325Q242 358 394 331 M111 363Q141 410 188 421" fill="none" stroke="#72ffff" stroke-width="6" opacity="1"/>
+<g transform="translate(254 404) scale(0.6)">
+<path d="M0 50Q-78 3 -43 -32Q-22 -50 0 -24Q20 -51 43 -32Q79 2 0 50Z" fill="url(#hot)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M-37 -13Q-32 -31 -15 -22" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+</g>
+<path transform="translate(376 332) rotate(11) scale(0.56)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(393.64 312.96) rotate(11) scale(0.1848)" fill="#72ffff" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(298 122) rotate(11) scale(0.44)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</svg>

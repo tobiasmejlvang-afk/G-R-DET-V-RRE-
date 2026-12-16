@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="da" id="start">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GØR DET VÆRRE! · Bjarne Brandvarm og venner</title>
+<meta name="application-version" content="1.1.0">
+<meta name="theme-color" content="#160919">
+<link rel="icon" href="01-Logo/Bjarne-64.png">
+<link rel="stylesheet" href="10-Designsystem/temaer.css">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#160919;--cream:#fff2d6;--yellow:#ffe061;--red:#e81149;--hot:#ff2b7c;--pink:#ff8db3;--dim:#e5bfd1;--max:1360px;font-family:"DM Sans",system-ui,sans-serif;background:var(--ink);color:var(--cream)}
+body,h1,h2,h3,p,figure{margin:0}img{display:block;max-width:100%}a{color:inherit;text-decoration:none;touch-action:manipulation;transition:color .18s ease,transform .18s ease,box-shadow .18s ease}
+a:focus-visible,summary:focus-visible{outline:3px solid #00e3ff;outline-offset:5px;border-radius:4px}svg{display:block;flex-shrink:0}
+.wrap{width:min(88%,var(--max));margin-inline:auto}
+.header{position:relative;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:22px;padding-block:19px;border-bottom:1px solid #fff2d62f}
+.header nav,.stamp,.meta,.ctas,.hero-link,.tag,.taglinks,.card-list a,.library footer,.assets,.oblique,.callouts{display:flex;align-items:center}
+.header nav{gap:clamp(20px,3vw,54px);font-size:clamp(.975rem,1.15vw,1.15rem);font-weight:bold}
+.header a{min-height:44px;display:inline-flex;align-items:center;gap:8px}.header a:hover,.minor:hover,.library footer a:hover{color:var(--yellow)}
+.header nav svg{width:18px;height:18px}
+.stamp,.meta,.tag,.micro,.asset-label{font:400 14px/1.4 "DM Mono",monospace;text-transform:uppercase;letter-spacing:.1em}
+.stamp{gap:12px;color:var(--yellow)}.stamp img{width:34px;height:34px;transform:rotate(-12deg)}.stamp .sep{opacity:.5}.stamp b{font-weight:400}.stage{isolation:isolate;position:relative;background:radial-gradient(ellipse at 74% 66%,#8a0744 0,#410d2a 32%,#1f0a20 55%,#130716 80%);overflow:hidden}
+.hero{position:relative;display:grid;grid-template-columns:48% 52%;align-items:center;padding:clamp(36px,3.8vw,60px) 0 clamp(58px,6.4vw,108px);min-height:min(80svh,750px)}
+.speed{display:block;width:104%;position:absolute;inset:0 auto 0 -3%;height:100%;z-index:-1;pointer-events:none}
+.campaign{position:relative;z-index:3;display:flex;flex-direction:column;align-items:flex-start}
+.meta{gap:16px;font-weight:400;color:#ffe597;letter-spacing:.11em;font-size:clamp(13px,1.1vw,17px)}
+.meta i,.tag i{display:inline-block;width:6px;aspect-ratio:1;background:currentColor;transform:rotate(45deg)}
+h1{width:min(100%,635px);margin:clamp(19px,2.1vw,35px) 0 clamp(22px,2.2vw,40px) -4%;line-height:.9}h1 img{width:100%;filter:drop-shadow(0 11px 1px #0f021978)}
+.tagline{font-size:clamp(22px,2.2vw,35px);line-height:1.13;font-weight:700;letter-spacing:-.03em}.tagline span{display:block;color:var(--pink)}
+.ctas{gap:clamp(20px,2.8vw,50px);margin-top:clamp(28px,3.2vw,52px);flex-wrap:wrap}
+.play{position:relative;isolation:isolate;color:#170815;font:italic 700 clamp(29px,2.35vw,38px)/1 "Barlow Condensed",Impact,sans-serif;text-transform:uppercase;display:flex;align-items:center;justify-content:center;gap:15px;min-height:clamp(62px,5.3vw,79px);padding:8px clamp(36px,3.8vw,69px) 10px  ;margin-left:4px}
+.play::before{content:"";position:absolute;inset:0;transform:skewX(-7deg);border-radius:8px;background:var(--yellow);box-shadow:0 6px 0 #e98226,2px 13px 0 #100313;z-index:-1}
+.play svg{width:.72em;height:.72em}.play:hover{transform:translateY(-3px)}.play:active{transform:translateY(4px)}
+.minor{display:inline-flex;gap:10px;align-items:center;font-size:clamp(16px,1.2vw,20px);font-weight:bold;min-height:48px}.minor svg,.forward{width:24px;height:24px;transition:transform .18s}.minor:hover svg,.card-list a:hover svg{transform:translateX(5px)}
+.hero-link{position:absolute;inset:0 -1% 0 auto;z-index:1;width:56%;justify-content:center;pointer-events:none}
+.hero-link>img{width:105%;height:98%;max-width:none;object-fit:contain;filter:drop-shadow(12px 19px 0 #0f031b96) drop-shadow(0 0 42px #f30c6261);pointer-events:auto}
+.hero-link .age{position:absolute;width:clamp(82px,8.5vw,142px);aspect-ratio:1;right:1%;top:10%;transform:rotate(12deg);display:grid;place-items:center;filter:drop-shadow(4px 6px 0 #130717);color:var(--ink);font:italic 700 clamp(33px,3.6vw,58px)/1 "Barlow Condensed",sans-serif}
+.age::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--yellow);clip-path:polygon(50% 0,58% 10%,69% 4%,73% 16%,86% 14%,84% 27%,96% 31%,89% 42%,100% 50%,90% 58%,96% 69%,84% 73%,86% 86%,73% 84%,69% 96%,58% 90%,50% 100%,42% 90%,31% 96%,27% 84%,14% 86%,16% 73%,4% 69%,10% 58%,0 50%,10% 42%,4% 31%,16% 27%,14% 14%,27% 16%,31% 4%,42% 10%)}
+.angled{position:absolute;bottom:-1px;left:-1%;width:102%;height:clamp(20px,3vw,51px);z-index:2;pointer-events:none}
+.party{position:relative;background:var(--cream);color:var(--ink);padding:clamp(42px,5vw,85px) 0 clamp(56px,6.2vw,102px)}
+.micro{display:block;color:#a60b37;margin-bottom:12px;font-size:14px;letter-spacing:.13em}
+h2,h3{font:italic 700 clamp(48px,5.4vw,86px)/1 "Barlow Condensed",Impact,sans-serif;text-transform:uppercase;letter-spacing:-.02em}
+h2 strong{font-weight:700;color:#c21342}.party-top{display:flex;align-items:center;justify-content:space-between;gap:22px;margin-bottom:36px}
+.oblique{min-height:48px;gap:9px;font-weight:700}.oblique:hover{color:#aa0934;text-decoration:underline;text-underline-offset:5px}
+.callouts{align-items:stretch;gap:22px}.tile{isolation:isolate;position:relative;display:flex;flex-direction:column;justify-content:flex-end;flex:1;min-width:0;min-height:clamp(215px,20vw,310px);background:var(--background);color:var(--text);border:3px solid var(--ink);border-radius:13px;overflow:hidden;padding:clamp(20px,2.15vw,40px);box-shadow:0 6px 0 #170819}
+.tile::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,var(--background) 32%,transparent 84%),radial-gradient(circle at 84% 40%,var(--edge),var(--background));z-index:-3}
+.tile::after{content:"";position:absolute;width:64%;top:-20%;right:-8%;height:150%;transform:rotate(-18deg);background:radial-gradient(#0005 1.6px,transparent 1.8px);background-size:9px 9px;z-index:-2}
+.tile img{position:absolute;max-width:56%;height:103%;right:-4%;bottom:-8%;object-fit:contain;object-position:bottom right;z-index:-1;transition:transform .24s}
+.tile[data-host=connie] img{right:-2%;height:99%}
+.tile h3{font-size:clamp(35px,3.6vw,56px);line-height:.94;margin:0 0 20px;letter-spacing:-.015em}.tile h3 span{color:var(--accent)}
+.tile .tag{font-size:clamp(11px,1vw,15px);letter-spacing:.08em;color:var(--accent);margin-bottom:20px;gap:12px}.tile .oblique{min-height:32px;font-size:16px}
+.tile:hover{transform:translateY(-4px);color:var(--text);text-decoration:none}.tile:hover img{transform:translate(-3%,-1%) rotate(-3deg)}
+.card-list{display:grid;grid-template-columns:1fr 1fr;column-gap:4%;margin-top:54px}.card-list a{gap:18px;padding:24px 6px;border-top:1px solid #39192948}.card-list a:nth-last-child(-n+2){border-bottom:1px solid #39192948}
+.card-list a:hover b{color:#bf0f40}.card-list a>img{width:33px;filter:brightness(.12)}.card-list b{font-size:clamp(18px,1.65vw,25px)}.card-list small{display:block;font-size:clamp(14px,1.1vw,18px);color:#623d47;margin-top:3px}.card-list svg{margin-left:auto}
+.library{background:#180b18;color:var(--cream);padding-top:clamp(50px,6vw,100px)}.library .micro{color:var(--pink)}.library h2{margin-bottom:42px}
+.shelf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;padding-bottom:48px}
+.window{width:100%;position:relative;display:flex;overflow:hidden;isolation:isolate;align-items:center;justify-content:center;aspect-ratio:1.73;border-radius:7px;margin-bottom:17px}
+.logo-window{background:radial-gradient(#91033455 1.5px,transparent 1.8px) 0 0/10px 10px,#dd174d}
+.logo-window img{width:81%;transition:transform .22s}
+.fig-window{background:linear-gradient(155deg,#460e28,#7e1d4d)}.fig-window img{position:absolute;bottom:-19%;width:60%;max-height:120%;object-fit:contain;transition:transform .22s}
+.fig-window img:first-child{transform:translateX(-47%) rotate(-12deg);width:53%;bottom:-3%}.fig-window img:nth-child(2){transform:translateX(47%) rotate(9deg);width:49%;bottom:-8%}
+.type-window{color:var(--ink);background:var(--yellow);gap:4%}.type-window b{font:italic 700 clamp(48px,5.65vw,90px)/1 "Barlow Condensed",Impact,sans-serif;transform:rotate(-8deg)}
+.type-window em{font:700 clamp(43px,4.35vw,72px)/1 Fraunces,Georgia,serif;transform:rotate(7deg);color:#be1038}
+.pic-window img{width:100%;height:100%;object-fit:cover;transition:transform .22s}.window:hover img:last-child{transform:scale(1.055)}
+.shelf h3{font-size:clamp(29px,2.7vw,41px);margin-bottom:13px}.asset-links,.taglinks{display:flex;gap:0 15px;flex-wrap:wrap;align-items:center}
+.asset-links a,.taglinks a,.library footer a{display:inline-flex;align-items:center;min-height:44px;font-size:16px;color:var(--dim);text-decoration:underline;text-decoration-color:#855369;text-underline-offset:5px}.asset-links a:hover,.taglinks a:hover{color:var(--yellow)}
+.tokens{display:flex;align-items:center;gap:2%;border-block:1px solid #6c3e56;padding:20px 0;flex-wrap:wrap}.tokens h3{font-size:clamp(26px,2.8vw,42px);margin-right:auto}.taglinks{gap:19px}.swatch{flex-shrink:0;width:clamp(101px,11vw,200px);aspect-ratio:4;display:block;background:linear-gradient(108deg,#ff367e 22%,#ffe061 22% 41%,#175148 41% 60%,#fac778 60% 79%,#76f4ff 79%);clip-path:polygon(7% 0,100% 0,93% 100%,0 100%)}
+.library footer{padding:27px 0 36px;justify-content:space-between;font-size:15px;color:var(--dim);gap:24px}.library footer a{white-space:nowrap;gap:10px}.library footer svg{transform:rotate(-90deg)}
+@media(max-width:1060px){.wrap{width:90%}.hero{min-height:0}.hero-link{width:55%;right:-2%}.hero-link>img{width:112%;height:95%}.tile{padding:23px 20px}.tile h3{font-size:clamp(32px,3.75vw,39px)}.tile .oblique{font-size:14px}.tile .tag{font-size:11px}.tile img{max-width:54%}.card-list a{gap:12px}.shelf{gap:16px}.header{padding-block:12px}.ctas{gap:22px}.play{padding-inline:31px}}
+@media(max-width:840px){.stamp b,.stamp .sep{display:none}.header nav{gap:19px}.header a{font-size:15px}.ctas{gap:18px}.hero-link .age{right:1%;top:10%;width:70px;font-size:28px}.tile .tag{max-width:65%;font-size:11px}.tile img{right:-7%;bottom:0}.tile .oblique{background:var(--background);align-self:flex-start;border-radius:3px}.shelf{grid-template-columns:1fr 1fr;gap:36px 22px}.type-window b{font-size:10vw}.type-window em{font-size:8vw}.assets a{font-size:16px}.asset-links{gap:0 21px}.hero-link>img{height:92%}.play{padding-inline:24px;font-size:28px;gap:12px}.minor{font-size:15px;gap:6px}.meta{font-size:12px;gap:11px}.tagline{font-size:21px}}
+@media(max-width:700px){.wrap{width:89%}.stamp{font-size:12px;gap:7px}.stamp img{width:25px;height:25px}.header{gap:5px;padding-block:7px}.header nav{gap:17px}.header a{font-size:14px}.header nav a svg{display:none}.header nav a:first-child{display:none}
+.hero{display:flex;flex-direction:column;padding:23px 0 43px;min-height:0}.campaign{display:contents}.meta{order:1;font-size:12px}h1{order:2;width:min(78vw,355px,42svh);margin:15px 0 -8px;position:relative;z-index:3}.hero-link{order:3;position:relative;inset:auto;width:min(98vw,436px,48svh);margin:-7px 0 -3px}.hero-link>img{height:auto;width:100%;filter:drop-shadow(5px 7px 0 #10031866)}.hero-link .age{width:clamp(58px,15vw,79px);top:22%;right:2%;font-size:27px}.tagline{order:4;z-index:3;text-align:center;line-height:1.14;font-size:clamp(19px,5vw,23px)}.ctas{order:5;z-index:3;flex-direction:column;gap:11px;margin-top:21px;width:100%}.play{min-height:56px;width:min(95%,336px);margin-left:0}.minor{font-size:16px}.speed{width:190%;left:-85%}
+.party-top{flex-wrap:wrap;gap:5px;margin-bottom:18px}.callouts{flex-direction:column;gap:22px}.tile{min-height:220px;padding:24px}.tile img{max-width:53%;right:-3%;bottom:-6%}.tile .tag{font-size:12px}.tile .oblique{font-size:15px}.tile h3{font-size:clamp(35px,9vw,50px)}.card-list{grid-template-columns:1fr;margin-top:42px}.card-list a:nth-last-child(2){border-bottom:0}.card-list a{padding:20px 0;gap:13px}.card-list a>img{width:29px}.card-list small{font-size:14px}.micro{font-size:12px}.library h2{margin-bottom:28px}.library footer{flex-direction:column;align-items:flex-start;gap:8px}.tokens{gap:10px 16px}.tokens .taglinks{flex-basis:100%}.shelf{gap:27px 15px}.shelf h3{font-size:26px;margin-bottom:2px}.asset-links{gap:0 14px}.asset-links a{font-size:15px}.window{margin-bottom:14px}.library .micro{letter-spacing:.08em}}
+@media(max-width:390px){.header nav{gap:12px}.stamp{font-size:11px;letter-spacing:.05em}.header a{font-size:13px}.tile .tag{font-size:10px}.tile{padding:20px}.shelf{grid-template-columns:1fr}.type-window b{font-size:16vw}.type-window em{font-size:14vw}.stamp img{width:21px}.tile h3{font-size:32px}.tile img{max-width:49%}}
+@media(max-width:700px) and (max-height:740px){.hero{padding-block:16px 31px}.hero-link{width:min(90vw,39svh)}h1{width:min(72vw,39svh)}.ctas{margin-top:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.case{position:relative;display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:18px;border:2px solid #290a22;background:radial-gradient(ellipse at 75% 65%,#bb1242,#33091e 55%,#1c0918);padding:24px 4%;margin:24px auto;color:#fff4ea;overflow:hidden}.case h3{margin:8px 0 15px;font:italic 700 clamp(38px,4.1vw,80px)/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:-.02em}.case b{color:#ff81ab}.case p{max-width:41ch;font-size:17px}.case img{width:100%;max-height:300px;object-fit:contain}.case div div{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.case a{font-size:16px;display:inline-flex;align-items:center;padding:11px 15px;border:1px solid #ffc151;min-height:48px;color:#ffe061;text-decoration:none;font-weight:bold}.case a:first-child{background:#ffe061;color:#180719}.case a:hover{filter:brightness(1.13)}@media(max-width:700px){.case{display:flex;flex-direction:column-reverse;padding:22px}.case img{max-height:180px}}
+
+body{--ink:var(--background);--yellow:var(--action);--cream:var(--text);--pink:var(--accent)}
+.wrap nav a,.asset-links a,.taglinks a,.case a,.oblique,footer a{min-height:48px;display:inline-flex;align-items:center}
+.paper{margin-top:clamp(38px,5vw,86px);padding-top:32px;border-top:2px solid #401328;scroll-margin-top:12px}
+.paper .intro{margin:12px 0 25px;line-height:1.55;font-size:1.08rem;max-width:62ch}
+.paper-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.paper-grid article{display:flex;align-items:stretch;background:var(--surface);color:var(--text);border-radius:11px;min-width:0}
+.paper-grid article:hover{background:#491236}
+.paper-grid a{display:flex;align-items:center;min-height:48px}
+.openpdf{flex:1;padding:19px 12px 19px 20px;gap:15px;min-width:0}
+.openpdf b,.openpdf small{display:block;overflow-wrap:anywhere}
+.openpdf b{font-size:clamp(17px,1.35vw,22px);line-height:1.2}
+.openpdf small{margin-top:6px;color:var(--muted);font-size:14px;line-height:1.3}
+.paper-grid img{flex:none;width:26px;height:26px}
+.savepdf{min-width:48px;justify-content:center;border-left:1px solid #ffffff26}
+.savepdf img{width:21px}
+.savepdf:hover{background:#ffffff24}.paper-grid a:focus-visible{outline:3px solid #ee1551;outline-offset:0}
+.wrap .paper .oblique{margin:16px 0 0}
+@media(max-width:1090px){.paper-grid{grid-template-columns:1fr 1fr}.openpdf{gap:10px;padding:16px}}
+@media(max-width:700px){.paper-grid{grid-template-columns:1fr}.header nav a:first-child{display:none!important}.hero .meta{flex-wrap:wrap;justify-content:center;letter-spacing:.045em;gap:9px}.paper .intro{font-size:1rem}.paper .oblique{max-width:100%}.wrap .case>img{object-fit:contain}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Betjening 1.1.0 */
+@media screen{a,button,select,input:not([type=checkbox]){min-width:48px;min-height:48px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ffe061;outline-offset:3px}
+.header a,.asset-links a,.taglinks a,.library footer a,.case a{min-height:48px;min-width:48px}
+@media(max-width:700px){.hero .tagline{isolation:isolate;position:relative;text-shadow:0 2px 6px #160514,0 0 12px #160514}.hero .tagline::before{content:"";position:absolute;inset:-1.25rem -.6rem;z-index:-1;background:radial-gradient(ellipse,#180914e8 0%,#18091499 45%,transparent 73%)}.hero .tagline span{color:#ffb6cf}}
+}
+</style></head>
+<body>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true"><symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12H21M13 4L21 12L13 20" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+<main>
+<section class="stage">
+<svg class="speed" viewBox="0 0 1440 820" preserveAspectRatio="none" aria-hidden="true">
+<defs>
+<pattern id="tone" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(22)"><circle cx="5" cy="5" r="2.4" fill="#260520"/></pattern>
+<linearGradient id="hot" x1="0" x2="1" y1=".1" y2=".6"><stop offset="0" stop-color="#f21269" stop-opacity=".02"/><stop offset="1" stop-color="#ff136e" stop-opacity=".95"/></linearGradient>
+<linearGradient id="dim"><stop stop-color="white" stop-opacity="0"/><stop offset=".45" stop-color="white" stop-opacity=".09"/><stop offset=".92" stop-color="white"/></linearGradient><mask id="dots"><rect width="1440" height="820" fill="url(#dim)"/></mask>
+</defs>
+<path d="M496 820L923 570L704 574L919 470L448 353L949 392L557 77L979 337L751 0H932L1018 277L1056 0H1270L1117 304L1387 0H1450V105L1200 349L1440 222V399L1210 449L1440 487V689L1202 574L1439 816L1301 803L1093 616L1181 820L1056 816L998 638L907 820H779L916 595Z" fill="url(#hot)"/>
+<path d="M1402 202L1212 378L1498 266L1436 400L1288 426L1450 455V568L1217 535L1409 807L1127 602L1241 604L1119 467Z" fill="#ff4356" opacity=".8"/>
+<rect width="1440" height="820" fill="url(#tone)" mask="url(#dots)"/>
+</svg>
+<header class="wrap header">
+<div class="stamp"><img src="04-Komponenter/ikoner/chili.svg" alt="">Festspil<span class="sep">/</span><b>1.1.0</b></div>
+<nav aria-label="Genveje">
+<a href="05-Grafik/Rekvisitter.html">Rekvisitkassen</a>
+<a href="06-Kort/Kortvaerksted.html">Kortværksted</a>
+<a href="#materialer">Print og del <svg style="transform:rotate(90deg)" aria-hidden="true"><use href="#arrow"/></svg></a>
+</nav>
+</header>
+<div class="wrap hero">
+<div class="campaign">
+<p class="meta">3–8 spillere <i aria-hidden="true"></i> 144 kort <i aria-hidden="true"></i> 3 værter</p>
+<h1><img src="01-Logo/Gor-det-vaerre-primaer.svg" alt="Gør det værre!" width="1150" height="660" style="height:auto"></h1>
+<p class="tagline">Dårlige forklaringer. <span>Endnu dårligere selskab.</span></p>
+<div class="ctas">
+<a class="play" href="Spil.html"><svg viewBox="0 0 20 24" fill="currentColor" aria-hidden="true"><path d="M2 1Q0 0 0 3V21Q0 24 3 22L19 13Q21 12 19 10Z"/></svg>Spil nu</a>
+<a class="minor" href="05-Grafik/Rekvisitter.html#par">Træk to ting <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+</div>
+</div>
+<figure class="hero-link"><img src="02-Figurer/bjarne.png" width="1199" height="1312" alt="Bjarne Brandvarm med guldtand og fingeren på den glødende kortbunke"><span class="age">18+</span></figure>
+</div>
+<svg class="angled" viewBox="0 0 1400 50" preserveAspectRatio="none" aria-hidden="true"><path d="M0 26L1400 2V50H0Z" fill="#ff1964"/><path d="M0 46L1400 8V50H0Z" fill="#fff2d6"/></svg>
+</section>
+<section class="party" id="vaerksteder">
+<div class="wrap">
+<div class="party-top">
+<div><span class="micro">Før gæsterne kommer</span><h2>Gør det <strong>personligt.</strong></h2></div>
+<a class="oblique" href="Designguide.pdf">Åbn designguiden <svg class="forward" aria-hidden="true"><use href="#arrow"/></svg></a>
+</div>
+<div class="callouts">
+<a class="tile" data-host="finn" href="06-Kort/Kortvaerksted.html">
+<img src="02-Figurer/finn.png" alt="" loading="lazy"><span class="tag">Finn på Is</span>
+<h3>Skriv jeres<br><span>egne kort</span></h3><span class="oblique">Kortværksted <svg class="forward" aria-hidden="true"><use href="#arrow"/></svg></span>
+</a>
+<a class="tile" data-host="connie" href="09-Invitationer/Invitation.html">
+<img src="02-Figurer/connie.png" alt="" loading="lazy"><span class="tag">Connie Cocktail</span>
+<h3>Invitér<br><span>vennerne</span></h3><span class="oblique">Lav invitation <svg class="forward" aria-hidden="true"><use href="#arrow"/></svg></span>
+</a>
+</div>
+<div class="case"><div><b>192 fra kortene · 8 ekstra</b><h3>Bjarnes rekvisitkasse</h3><p>Find de seks ting på et bestemt kort, eller træk to tilfældige ting og se, hvem der kan forklare dem.</p><div><a href="05-Grafik/Rekvisitter.html">Åbn kassen →</a><a href="07-Print/Rekvisitter-A4.pdf">Print alle 200</a><a href="05-Grafik/Bjarnes-rekvisitkasse.png" download>Hent motiv</a></div></div><img src="05-Grafik/Bjarnes-rekvisitkasse.png" alt="Bjarne med mikrofon, pokal og badeand" loading="lazy"></div>
+<section class="paper" id="materialer" aria-label="Print og del">
+<span class="micro">Print og del · PDF</span><h2>Spil på <strong>papir.</strong></h2>
+<p class="intro">Tryk på et ark for at åbne det. Brug pilen for at hente en kopi. Print kortene på A4 i faktisk størrelse, og fold facit ind under kortet.</p>
+<div class="paper-grid"><article><a class="openpdf" href="07-Print/36-kort.pdf"><img alt="" src="04-Komponenter/ikoner/print.svg"><span><b>36 spillekort</b><small>12 ark · 3 kort pr. side</small></span></a><a class="savepdf" title="Hent 36 spillekort" aria-label="Hent 36 spillekort som PDF" href="07-Print/36-kort.pdf" download><img alt="" src="04-Komponenter/ikoner/hent.svg"></a></article>
+<article><a class="openpdf" href="07-Print/Blanke-kort.pdf"><img alt="" src="04-Komponenter/ikoner/skriv.svg"><span><b>Blanke kort</b><small>1 ark til jeres egne idéer</small></span></a><a class="savepdf" title="Hent blanke kort" aria-label="Hent blanke kort som PDF" href="07-Print/Blanke-kort.pdf" download><img alt="" src="04-Komponenter/ikoner/hent.svg"></a></article>
+<article><a class="openpdf" href="07-Print/Pointark.pdf"><img alt="" src="04-Komponenter/ikoner/point.svg"><span><b>Pointark</b><small>2 spil på samme side</small></span></a><a class="savepdf" title="Hent pointark" aria-label="Hent pointark som PDF" href="07-Print/Pointark.pdf" download><img alt="" src="04-Komponenter/ikoner/hent.svg"></a></article>
+<article><a class="openpdf" href="07-Print/Stemmekort.pdf"><img alt="" src="04-Komponenter/ikoner/afstemning.svg"><span><b>Stemmekort</b><small>8 sæt med svar 1, 2 og 3</small></span></a><a class="savepdf" title="Hent stemmekort" aria-label="Hent stemmekort som PDF" href="07-Print/Stemmekort.pdf" download><img alt="" src="04-Komponenter/ikoner/hent.svg"></a></article>
+<article><a class="openpdf" href="07-Print/Rekvisitter-A4.pdf"><img alt="" src="04-Komponenter/ikoner/kasse.svg"><span><b>200 rekvisitbrikker</b><small>8 ark · 25 brikker pr. side</small></span></a><a class="savepdf" title="Hent 200 rekvisitbrikker" aria-label="Hent 200 rekvisitbrikker som PDF" href="07-Print/Rekvisitter-A4.pdf" download><img alt="" src="04-Komponenter/ikoner/hent.svg"></a></article>
+<article><a class="openpdf" href="09-Invitationer/Invitation-A5.pdf"><img alt="" src="04-Komponenter/ikoner/gruppe.svg"><span><b>Invitation</b><small>A5 · udfyld den i hånden</small></span></a><a class="savepdf" title="Hent invitation" aria-label="Hent invitation som PDF" href="09-Invitationer/Invitation-A5.pdf" download><img alt="" src="04-Komponenter/ikoner/hent.svg"></a></article>
+<article><a class="openpdf" href="07-Print/Spilleregler.pdf"><img alt="" src="04-Komponenter/ikoner/hjaelp.svg"><span><b>Spilleregler</b><small>Overblik på én side</small></span></a><a class="savepdf" title="Hent spilleregler" aria-label="Hent spilleregler som PDF" href="07-Print/Spilleregler.pdf" download><img alt="" src="04-Komponenter/ikoner/hent.svg"></a></article>
+<article><a class="openpdf" href="07-Print/Spillekort-A4.pdf"><img alt="" src="04-Komponenter/ikoner/kort.svg"><span><b>Komplet spil</b><small>Alle 16 sider med regler og ark</small></span></a><a class="savepdf" title="Hent komplet spil" aria-label="Hent komplet spil som PDF" href="07-Print/Spillekort-A4.pdf" download><img alt="" src="04-Komponenter/ikoner/hent.svg"></a></article>
+<article><a class="openpdf" href="Designguide.pdf"><img alt="" src="04-Komponenter/ikoner/vis.svg"><span><b>Designguide</b><small>Besøg alle tre universer på 13 sider</small></span></a><a class="savepdf" title="Hent designguide" aria-label="Hent designguide som PDF" href="Designguide.pdf" download><img alt="" src="04-Komponenter/ikoner/hent.svg"></a></article>
+</div><a class="oblique" href="09-Invitationer/Invitation.html">Skriv en invitation <svg class="forward" aria-hidden="true"><use href="#arrow"/></svg></a>
+</section>
+<div class="card-list">
+<a href="11-Skaerme/Skaerme.html"><img src="04-Komponenter/ikoner/fuldskaerm.svg" alt=""><span><b>Skærmgalleri</b><small>Se redigerbare skitser til mobil og tablet.</small></span><svg class="forward" aria-hidden="true"><use href="#arrow"/></svg></a>
+<a href="04-Komponenter/Komponenter.html"><img src="04-Komponenter/ikoner/bland.svg" alt=""><span><b>Komponenter</b><small>Find knapper, ikoner og spillefelter.</small></span><svg class="forward" aria-hidden="true"><use href="#arrow"/></svg></a>
+<a href="08-Lyd/Lyt.html"><img src="04-Komponenter/ikoner/lyd-til.svg" alt=""><span><b>Lydeffekter</b><small>Hør værternes signaler og slutlyden.</small></span><svg class="forward" aria-hidden="true"><use href="#arrow"/></svg></a>
+<a href="12-Bonus/Kvitteringen-tak.html"><img src="04-Komponenter/ikoner/kort.svg" alt=""><span><b>Kvitteringen, tak!</b><small>Spil originalen med Bonnie i kiosken.</small></span><svg class="forward" aria-hidden="true"><use href="#arrow"/></svg></a>
+</div>
+</div>
+</section>
+<section class="library" id="filer">
+<div class="wrap">
+<span class="micro">Visuel identitet</span><h2>Grafik og filer</h2>
+<div class="shelf">
+<article>
+<a class="window logo-window" href="01-Logo/Gor-det-vaerre-primaer.svg" aria-label="Se hovedlogo i SVG"><img src="01-Logo/Gor-det-vaerre-primaer.svg" alt="" loading="lazy"></a>
+<h3>01 · Logo</h3>
+<div class="asset-links"><a href="01-Logo/Gor-det-vaerre-primaer.svg" download>SVG</a><a href="01-Logo/Gor-det-vaerre-primaer.png" download>PNG</a><a href="01-Logo/Bjarne-1024.png" download>Appikon</a></div>
+</article>
+<article>
+<div class="window fig-window"><img src="02-Figurer/finn.png" alt="" loading="lazy"><img src="02-Figurer/connie.png" alt="" loading="lazy"><img src="02-Figurer/bjarne.png" alt="" loading="lazy"></div>
+<h3>02 · Figurer</h3>
+<div class="asset-links"><a href="02-Figurer/bjarne.png" download>Bjarne</a><a href="02-Figurer/finn.png" download>Finn</a><a href="02-Figurer/connie.png" download>Connie</a></div>
+<div class="asset-links"><a href="02-Figurer/Portraetter/bjarne.svg" download>Bjarne · SVG</a><a href="02-Figurer/Portraetter/finn.svg" download>Finn · SVG</a><a href="02-Figurer/Portraetter/connie.svg" download>Connie · SVG</a></div>
+</article>
+<article>
+<div class="window type-window" aria-hidden="true"><b>ÆØ</b><em>å!</em></div>
+<h3>03 · Skrifter</h3>
+<div class="asset-links"><a href="03-Skrifter/BarlowCondensed_700Bold_Italic.ttf" download>Barlow</a><a href="03-Skrifter/DMSans_400Regular.ttf" download>DM Sans</a><a href="03-Skrifter/DMMono_400Regular.ttf" download>DM Mono</a><a href="03-Skrifter/Fraunces_700Bold.ttf" download>Fraunces</a><a href="03-Skrifter/Jost_700Bold_Italic.ttf" download>Jost</a></div>
+</article>
+<article>
+<a class="window pic-window" href="05-Grafik/Neonkort.webp" aria-label="Se de lysende kort"><img src="05-Grafik/Neonkort.webp" alt="" loading="lazy"></a>
+<h3>05 · Grafik</h3>
+<div class="asset-links"><a href="05-Grafik/Tre-omslag.png" download>Omslag</a><a href="05-Grafik/Rekvisitter.png" download>Motivark</a><a href="05-Grafik/Rekvisitter.html">Alle 200</a><a href="05-Grafik/Neonbar.webp" download>Bar</a><a href="05-Grafik/Diskotek.webp" download>Diskotek</a><a href="05-Grafik/Guldramme.webp" download>Ramme</a></div>
+</article>
+</div>
+<div class="tokens"><span class="swatch" aria-hidden="true"></span><h3>10 · Designsystem</h3><div class="taglinks"><a href="10-Designsystem/temaer.json" download>Farver i JSON</a><a href="10-Designsystem/temaer.css" download>Temaer i CSS</a><a href="06-Kort/kort.json" download>36 kort i JSON</a></div></div>
+<div class="tokens"><span class="swatch" aria-hidden="true"></span><h3>Under disken · 18+</h3><div class="taglinks"><a href="06-Kort/Under-disken-18plus.json" download>Hent 108 voksenkort</a><a href="Spil.html">Vælg pakke i spillet</a></div></div>
+<footer><span>GØR DET VÆRRE! · 1.1.0 · 36 grundkort og 108 valgfrie voksenkort</span><a href="#start">Til toppen <svg class="forward" aria-hidden="true"><use href="#arrow"/></svg></a></footer>
+</div></section>
+</main>
+</body></html>

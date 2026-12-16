@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Sugekop</title>
+<desc id="d">Turkis sugekop med krog og brede gennemsigtige blå ringe.</desc>
+<defs>
+<linearGradient id="ice" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="25%" stop-color="#ccfcff"/><stop offset="46%" stop-color="#54ddff"/><stop offset="75%" stop-color="#515ab7"/><stop offset="100%" stop-color="#120e49"/></linearGradient>
+<linearGradient id="dark" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#6e5380"/><stop offset="20%" stop-color="#271737"/><stop offset="40%" stop-color="#130e28"/><stop offset="60%" stop-color="#4b3b64"/><stop offset="80%" stop-color="#201930"/><stop offset="100%" stop-color="#0f0925"/></linearGradient>
+<linearGradient id="cyan" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#097ba9"/><stop offset="14%" stop-color="#2feaff"/><stop offset="29%" stop-color="#c3fcff"/><stop offset="43%" stop-color="#43daff"/><stop offset="57%" stop-color="#2688ee"/><stop offset="71%" stop-color="#24429a"/><stop offset="86%" stop-color="#132751"/><stop offset="100%" stop-color="#3e77ff"/></linearGradient>
+<linearGradient id="blue" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#c9ffff"/><stop offset="20%" stop-color="#48dafe"/><stop offset="40%" stop-color="#2585f3"/><stop offset="60%" stop-color="#162590"/><stop offset="80%" stop-color="#0a143d"/><stop offset="100%" stop-color="#5559cb"/></linearGradient>
+<linearGradient id="glass" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#82efff"/><stop offset="20%" stop-color="#caecff"/><stop offset="40%" stop-color="#9796e4"/><stop offset="60%" stop-color="#5c60b3"/><stop offset="80%" stop-color="#162557"/><stop offset="100%" stop-color="#14244f"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(-56.96 -11.27) scale(0.98261)">
+<g id="sugekop" transform="rotate(-28 256 256)" >
+<path d="M177 250V162Q177 118 218 109V74Q218 42 261 42H281Q332 42 332 86Q332 104 314 111L281 116V134Q326 148 331 199V259Z" fill="url(#cyan)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<rect x="167" y="189" width="175" height="63" rx="29" fill="url(#ice)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<path d="M195 230Q183 311 66 356C-55 422 447 506 473 391Q478 358 379 318Q331 292 313 230Z" fill="url(#blue)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<ellipse cx="256" cy="389" rx="217" ry="79" fill="url(#ice)" stroke="#1b0928" stroke-width="9" opacity="1"/>
+<ellipse cx="256" cy="385" rx="198" ry="62" fill="url(#glass)" stroke="#2d2450" stroke-width="4" opacity="1"/>
+<ellipse cx="256" cy="386" rx="141" ry="42" fill="url(#blue)" stroke="#42f7ff" stroke-width="3" opacity="1"/>
+<ellipse cx="256" cy="382" rx="76" ry="23" fill="url(#dark)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M80 359Q176 314 345 341M213 208H269M254 64Q224 69 231 119M164 308L192 277" fill="none" stroke="#fffafb" stroke-width="7" opacity="1"/>
+<path d="M63 401Q145 473 364 441M305 249Q326 300 396 336" fill="none" stroke="#42f7ff" stroke-width="5" opacity="1"/>
+<path transform="translate(151 349) rotate(11) scale(0.5)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(291 191) rotate(11) scale(0.4)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</g>
+</svg>

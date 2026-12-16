@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="da" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d">
+<title id="t">Navneskilt</title>
+<desc id="d">Blankt navneskilt med metalclips, portrætfelt og plads til navn.</desc>
+<defs>
+<linearGradient id="silver" x2="1" y2="1"><stop offset="0%" stop-color="#723671"/><stop offset="13%" stop-color="#f1e7ff"/><stop offset="25%" stop-color="#ffffff"/><stop offset="38%" stop-color="#95c3db"/><stop offset="50%" stop-color="#617099"/><stop offset="63%" stop-color="#38334c"/><stop offset="75%" stop-color="#675a8a"/><stop offset="88%" stop-color="#a3e5ff"/><stop offset="100%" stop-color="#d17ccc"/></linearGradient>
+<linearGradient id="rod" x2="1" y2="0"><stop offset="0%" stop-color="#43174f"/><stop offset="11%" stop-color="#91679a"/><stop offset="22%" stop-color="#fffafb"/><stop offset="33%" stop-color="#cedaff"/><stop offset="44%" stop-color="#807099"/><stop offset="56%" stop-color="#2b1d45"/><stop offset="67%" stop-color="#60557e"/><stop offset="78%" stop-color="#f7fdff"/><stop offset="89%" stop-color="#7ceaff"/><stop offset="100%" stop-color="#3b2757"/></linearGradient>
+<linearGradient id="hot" x2="1" y2="1"><stop offset="0%" stop-color="#ffcdf3"/><stop offset="14%" stop-color="#ff83d5"/><stop offset="29%" stop-color="#ff3e8e"/><stop offset="43%" stop-color="#ff026b"/><stop offset="57%" stop-color="#c10662"/><stop offset="71%" stop-color="#800951"/><stop offset="86%" stop-color="#560944"/><stop offset="100%" stop-color="#f971dc"/></linearGradient>
+<linearGradient id="blue" x2="1" y2="1"><stop offset="0%" stop-color="#edfaff"/><stop offset="14%" stop-color="#5ff9ff"/><stop offset="29%" stop-color="#0fd3ff"/><stop offset="43%" stop-color="#0982da"/><stop offset="57%" stop-color="#1d37a4"/><stop offset="71%" stop-color="#251d75"/><stop offset="86%" stop-color="#5718a5"/><stop offset="100%" stop-color="#b499ff"/></linearGradient>
+<linearGradient id="paper" x2="1" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="17%" stop-color="#fffef9"/><stop offset="33%" stop-color="#ffe9ee"/><stop offset="50%" stop-color="#f1c6e8"/><stop offset="67%" stop-color="#c2b7e0"/><stop offset="83%" stop-color="#7f93c7"/><stop offset="100%" stop-color="#95dffd"/></linearGradient>
+<linearGradient id="blackv" x2="0" y2="1"><stop offset="0%" stop-color="#915285"/><stop offset="20%" stop-color="#50486a"/><stop offset="40%" stop-color="#302946"/><stop offset="60%" stop-color="#22173b"/><stop offset="80%" stop-color="#0b0c1e"/><stop offset="100%" stop-color="#584779"/></linearGradient>
+<linearGradient id="vinyl" x2="1" y2="1"><stop offset="0%" stop-color="#b84a97"/><stop offset="17%" stop-color="#625484"/><stop offset="33%" stop-color="#373256"/><stop offset="50%" stop-color="#1f1a3b"/><stop offset="67%" stop-color="#101529"/><stop offset="83%" stop-color="#332f66"/><stop offset="100%" stop-color="#7aefff"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(256 256) scale(0.96788) translate(-253.44 -238.08)">
+<g id="navneskilt-1" transform="rotate(9 256 256)">
+<rect x="46" y="125" width="420" height="297" rx="38" fill="url(#hot)" stroke="#1b0928" stroke-width="10" opacity="1"/>
+<rect x="59" y="139" width="394" height="269" rx="26" fill="none" stroke="#ff71d0" stroke-width="4" opacity="1"/>
+<rect x="67" y="205" width="378" height="171" rx="15" fill="url(#paper)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<rect x="177" y="154" width="158" height="24" rx="12" fill="url(#vinyl)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<rect x="217" y="28" width="78" height="143" rx="18" fill="url(#rod)" stroke="#1b0928" stroke-width="7" opacity="1"/>
+<rect x="227" y="40" width="58" height="50" rx="11" fill="url(#blackv)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="256" cy="131" rx="15" ry="15" fill="url(#silver)" stroke="#1b0928" stroke-width="3" opacity="1"/>
+<path d="M248.5 138.5l15 -15" fill="none" stroke="#1b0928" stroke-width="2.4" opacity="1"/>
+<ellipse cx="150" cy="290" rx="67" ry="67" fill="url(#blue)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<ellipse cx="150" cy="267" rx="27" ry="27" fill="url(#paper)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M103 328Q116 297 148 297Q183 297 197 328Q148 377 103 328Z" fill="url(#paper)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M247 262H411M247 296H366" fill="none" stroke="#524570" stroke-width="12" opacity="1"/>
+<path d="M248 332H386" fill="none" stroke="#55083d" stroke-width="5" opacity="1"/>
+<path d="M83 391H398" fill="none" stroke="#ff71d0" stroke-width="5" opacity="1"/>
+<g id="glimt-2" transform="translate(405 197) rotate(10) scale(0.62)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<g id="glimt-3" transform="translate(79 262) rotate(10) scale(0.32)">
+<path d="M0 -50Q2 -3 43 0Q2 3 0 50Q-2 3 -43 0Q-2 -3 0 -50Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="t d" xml:lang="da">
+<title id="t">Beskyttelsesbriller</title>
+<desc id="d">Blåt buet beskyttelsesvisir med røde ventilationshuller og elastik.</desc>
+<defs>
+<linearGradient id="dark" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#6e5380"/><stop offset="20%" stop-color="#271737"/><stop offset="40%" stop-color="#130e28"/><stop offset="60%" stop-color="#4b3b64"/><stop offset="80%" stop-color="#201930"/><stop offset="100%" stop-color="#0f0925"/></linearGradient>
+<linearGradient id="hot" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ff829d"/><stop offset="17%" stop-color="#ff3650"/><stop offset="33%" stop-color="#ff184a"/><stop offset="50%" stop-color="#a40632"/><stop offset="67%" stop-color="#640530"/><stop offset="83%" stop-color="#e20861"/><stop offset="100%" stop-color="#ff7dd6"/></linearGradient>
+<linearGradient id="blue" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#c9ffff"/><stop offset="20%" stop-color="#48dafe"/><stop offset="40%" stop-color="#2585f3"/><stop offset="60%" stop-color="#162590"/><stop offset="80%" stop-color="#0a143d"/><stop offset="100%" stop-color="#5559cb"/></linearGradient>
+<linearGradient id="glass" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#82efff"/><stop offset="20%" stop-color="#caecff"/><stop offset="40%" stop-color="#9796e4"/><stop offset="60%" stop-color="#5c60b3"/><stop offset="80%" stop-color="#162557"/><stop offset="100%" stop-color="#14244f"/></linearGradient>
+</defs>
+<g id="motiv" transform="translate(-1.42 13.78) scale(1.01345)">
+<g id="beskyttelsesbriller" transform="rotate(-13 256 256)" >
+<path d="M44 210Q53 129 158 116L325 106L435 179L437 235L341 173L169 175L51 254Z" fill="url(#dark)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M81 160Q152 116 314 122L395 176" fill="none" stroke="#42f7ff" stroke-width="6" opacity="1"/>
+</g>
+<g id="visir" transform="rotate(-12 256 256)" >
+<path d="M43 198 Q87 148 242 174 Q371 142 462 192L466 296L434 336Q409 362 321 361 Q298 364 277 317 Q260 288 240 317 L220 346 Q206 365 138 360 Q89 355 68 334L46 302Z" fill="url(#blue)" stroke="#1b0928" stroke-width="8" opacity="1"/>
+<path d="M78 219Q89 183 240 202Q389 177 426 207L431 305Q421 341 323 335Q314 335 289 297Q261 256 217 303Q194 346 142 335Q89 328 84 306Z" fill="url(#glass)" stroke="#1b0928" stroke-width="6" opacity="1"/>
+<path d="M51 235L62 297L94 332L130 343M181 346L209 342L240 301Q266 266 307 335L331 350L393 340M352 172L427 187" fill="none" stroke="#42f7ff" stroke-width="5" opacity="1"/>
+<path d="M91 245L137 205L178 203L96 286ZM126 317L210 204L226 207L151 321ZM301 268L354 202L401 204L321 302ZM339 319L411 222L414 249L364 317Z" fill="#fffafb" stroke="none" stroke-width="0" opacity="0.7"/>
+<rect x="37" y="212" width="40" height="67" rx="9" fill="url(#hot)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M47 227h18" fill="none" stroke="#420c43" stroke-width="6" opacity="1"/>
+<path d="M47 242h18" fill="none" stroke="#420c43" stroke-width="6" opacity="1"/>
+<path d="M47 257h18" fill="none" stroke="#420c43" stroke-width="6" opacity="1"/>
+<rect x="436" y="212" width="40" height="67" rx="9" fill="url(#hot)" stroke="#1b0928" stroke-width="5" opacity="1"/>
+<path d="M446 227h18" fill="none" stroke="#420c43" stroke-width="6" opacity="1"/>
+<path d="M446 242h18" fill="none" stroke="#420c43" stroke-width="6" opacity="1"/>
+<path d="M446 257h18" fill="none" stroke="#420c43" stroke-width="6" opacity="1"/>
+<path d="M95 209Q125 189 231 199M278 196L337 191" fill="none" stroke="#fffafb" stroke-width="5" opacity="1"/>
+<path transform="translate(144 193) rotate(11) scale(0.5)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+<path transform="translate(403 298) rotate(11) scale(0.28)" fill="#fffef9" stroke="none" stroke-width="0" opacity="1" d="M0 -50 C3 -8 6 -4 40 0 C5 4 3 6 0 50 C-3 6 -5 4 -40 0 C-6 -4 -3 -8 0 -50Z"/>
+</g>
+</g>
+</svg>
